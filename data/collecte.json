@@ -1,12 +1,12 @@
 {
- "execution": "2026-11-28T12:58:33Z",
+ "execution": "2026-11-29T13:22:39Z",
  "series": {
   "dette_trimestrielle_FR": {
    "nom": "Dette publique, % du PIB (trimestrielle)",
    "lie": "SI-01-01",
    "source": "Eurostat gov_10q_ggdebt",
    "statut": "ok",
-   "maj": "2026-11-28T12:58:33Z",
+   "maj": "2026-11-29T13:22:39Z",
    "donnees": [
     [
      "2024-Q3",
@@ -47,7 +47,7 @@
    "lie": "SI-01-05",
    "source": "BCE IRS.M.FR.L.L40.CI.0000.EUR.N.Z",
    "statut": "ok",
-   "maj": "2026-11-28T12:58:33Z",
+   "maj": "2026-11-29T13:22:39Z",
    "donnees": [
     [
      "2024-11",
@@ -152,7 +152,7 @@
    "lie": "SI-01-04",
    "source": "BCE IRS.M.DE.L.L40.CI.0000.EUR.N.Z",
    "statut": "ok",
-   "maj": "2026-11-28T12:58:33Z",
+   "maj": "2026-11-29T13:22:39Z",
    "donnees": [
     [
      "2024-11",
@@ -257,7 +257,7 @@
    "lie": null,
    "source": "Eurostat HICP (jeu le plus récent disponible)",
    "statut": "ok",
-   "maj": "2026-11-28T12:58:33Z",
+   "maj": "2026-11-29T13:22:39Z",
    "donnees": [
     [
      "2025-11",
@@ -314,12 +314,8 @@
    "lie": null,
    "source": "BCE FM.D.U2.EUR.4F.KR.DFR.LEV",
    "statut": "ok",
-   "maj": "2026-11-28T12:58:33Z",
+   "maj": "2026-11-29T13:22:39Z",
    "donnees": [
-    [
-     "2026-11-24",
-     2.5
-    ],
     [
      "2026-11-25",
      2.5
@@ -335,6 +331,10 @@
     [
      "2026-11-28",
      2.5
+    ],
+    [
+     "2026-11-29",
+     2.5
     ]
    ]
   },
@@ -343,16 +343,16 @@
    "lie": "Q-PV02-A",
    "source": "Polymarket (API publique)",
    "statut": "ok",
-   "maj": "2026-11-28T12:58:33Z",
+   "maj": "2026-11-29T13:22:39Z",
    "donnees": [
     {
      "evenement": "2027 French Presidential Election: who will be on the ballot?",
      "marche": "Will Marine Le Pen be on the ballot for the 2027 French presidential election?",
      "issues": {
-      "Yes": 90.0,
-      "No": 10.0
+      "Yes": 89.5,
+      "No": 10.5
      },
-     "volume": "50501.52313",
+     "volume": "51547.355363999995",
      "url": "https://polymarket.com/event/2027-french-presidential-election-who-will-be-on-the-ballot"
     },
     {
@@ -360,7 +360,7 @@
      "marche": "Will Jordan Bardella be on the ballot for the 2027 French presidential election?",
      "issues": {
       "Yes": 6.9,
-      "No": 93.1
+      "No": 93.2
      },
      "volume": "35139.380823",
      "url": "https://polymarket.com/event/2027-french-presidential-election-who-will-be-on-the-ballot"
@@ -369,10 +369,10 @@
      "evenement": "2027 French Presidential Election: who will be on the ballot?",
      "marche": "Will Éric Zemmour be on the ballot for the 2027 French presidential election?",
      "issues": {
-      "Yes": 61.5,
-      "No": 38.5
+      "Yes": 57.5,
+      "No": 42.5
      },
-     "volume": "29565.580185000006",
+     "volume": "29979.586376000003",
      "url": "https://polymarket.com/event/2027-french-presidential-election-who-will-be-on-the-ballot"
     },
     {
@@ -382,15 +382,15 @@
       "Yes": 54.5,
       "No": 45.5
      },
-     "volume": "33116.514635",
+     "volume": "33186.514635",
      "url": "https://polymarket.com/event/2027-french-presidential-election-who-will-be-on-the-ballot"
     },
     {
      "evenement": "2027 French Presidential Election: who will be on the ballot?",
      "marche": "Will David Lisnard be on the ballot for the 2027 French presidential election?",
      "issues": {
-      "Yes": 86.0,
-      "No": 14.0
+      "Yes": 86.5,
+      "No": 13.5
      },
      "volume": "43596.074133",
      "url": "https://polymarket.com/event/2027-french-presidential-election-who-will-be-on-the-ballot"
@@ -399,8 +399,8 @@
      "evenement": "2027 French Presidential Election: who will be on the ballot?",
      "marche": "Will Xavier Bertrand be on the ballot for the 2027 French presidential election?",
      "issues": {
-      "Yes": 10.5,
-      "No": 89.5
+      "Yes": 10.1,
+      "No": 89.9
      },
      "volume": "17662.298245",
      "url": "https://polymarket.com/event/2027-french-presidential-election-who-will-be-on-the-ballot"
@@ -429,10 +429,10 @@
      "evenement": "2027 French Presidential Election: who will be on the ballot?",
      "marche": "Will Gabriel Attal be on the ballot for the 2027 French presidential election?",
      "issues": {
-      "Yes": 13.5,
-      "No": 86.5
+      "Yes": 12.5,
+      "No": 87.5
      },
-     "volume": "29288.565774000002",
+     "volume": "29613.265773999996",
      "url": "https://polymarket.com/event/2027-french-presidential-election-who-will-be-on-the-ballot"
     },
     {
@@ -442,27 +442,27 @@
       "Yes": 18.5,
       "No": 81.5
      },
-     "volume": "27612.260414",
+     "volume": "27789.274761999997",
      "url": "https://polymarket.com/event/2027-french-presidential-election-who-will-be-on-the-ballot"
     },
     {
      "evenement": "2027 French Presidential Election: who will be on the ballot?",
      "marche": "Will François Hollande be on the ballot for the 2027 French presidential election?",
      "issues": {
-      "Yes": 40.0,
-      "No": 60.0
+      "Yes": 44.5,
+      "No": 55.5
      },
-     "volume": "60266.90621500001",
+     "volume": "61496.07633099998",
      "url": "https://polymarket.com/event/2027-french-presidential-election-who-will-be-on-the-ballot"
     },
     {
      "evenement": "2027 French Presidential Election: who will be on the ballot?",
      "marche": "Will Raphaël Glucksmann be on the ballot for the 2027 French presidential election?",
      "issues": {
-      "Yes": 85.5,
-      "No": 14.5
+      "Yes": 62.5,
+      "No": 37.5
      },
-     "volume": "39911.463857999996",
+     "volume": "52895.39183900001",
      "url": "https://polymarket.com/event/2027-french-presidential-election-who-will-be-on-the-ballot"
     },
     {
@@ -472,17 +472,17 @@
       "Yes": 97.0,
       "No": 3.0
      },
-     "volume": "34512.697112",
+     "volume": "34512.697112000016",
      "url": "https://polymarket.com/event/2027-french-presidential-election-who-will-be-on-the-ballot"
     },
     {
      "evenement": "2027 French Presidential Election: who will be on the ballot?",
      "marche": "Will Marine Tondelier be on the ballot for the 2027 French presidential election?",
      "issues": {
-      "Yes": 13.5,
-      "No": 86.5
+      "Yes": 11.5,
+      "No": 88.5
      },
-     "volume": "25492.011677000002",
+     "volume": "25512.011677",
      "url": "https://polymarket.com/event/2027-french-presidential-election-who-will-be-on-the-ballot"
     },
     {
@@ -502,7 +502,7 @@
    "lie": "SI-01-04",
    "source": "Calcul à partir des séries BCE",
    "statut": "ok",
-   "maj": "2026-11-28T12:58:33Z",
+   "maj": "2026-11-29T13:22:39Z",
    "donnees": [
     [
      "2024-11",
