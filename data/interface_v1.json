@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-11-29",
+ "genere_le": "2026-11-30",
  "registre": "registre/v0.jsonl",
  "cycle": "2026-11",
  "version_structure": "structure v0.11 (16 octobre 2026, décisions de Nathan : état « serré » de VE-SOND, pivot PV-SOUTIEN relié au duel et aux sondages) ; structure v0.10.1 (16 octobre 2026, revue de Nathan : définition de l'hypothèse principale de VE-SOND et VE-RN écrite, justification fausse de la feuille PV-GAUCHE corrigée, dérogations déclarées aux contrôles de vraisemblance) ; structure v0.10 (11 octobre 2026, étape 13 : sous-réseau mouvements et ordre public — VE-LYCEE décalé parent de VE-MOBIL, pivot PV-CASSEURS, satellites EV-48, EV-49, EV-03, EV-44, EV-23, EV-14b) ; structure v0.9 (10 octobre 2026, étape 10 : profils de risque élicités sur tranches de dates réelles pour huit pivots « à tout moment », départ immédiat du Premier ministre après censure) ; structure v0.8 (10 octobre 2026, étape 9 : points d'entrée des chocs, nœud rare PV-VACANCE) ; structure v0.7.1 (10 octobre 2026, étape 5 : issue « autre candidat RN », PV-RNAUTRE, hypothèse H-01) ; v0.6 : calendrier sourcé ; v0.5 : verrous de l'article 12 ; v0.7.1 : sens attendus de liens, feuilles assumées, anciens identifiants (étape 7)",
@@ -2151,7 +2151,7 @@
    },
    "niveau": 2,
    "type": "aval",
-   "statut": "en cours",
+   "statut": "observé",
    "a": 0.324,
    "b": 0.1,
    "rapport": 3.24,
@@ -6945,7 +6945,7 @@
      "Q-EV-46"
     ],
     "stade": null,
-    "statut": "fait public non vérifié, en observation",
+    "statut": "retombé",
     "type": "fait public",
     "allegation": false,
     "vigilance": "modéré"
@@ -7176,7 +7176,7 @@
     "statut": "fait public non vérifié, en observation",
     "type": "fait public",
     "allegation": false,
-    "vigilance": "élevé"
+    "vigilance": "modéré"
    },
    {
     "fait": "budget-2027-debat-senat",
@@ -7269,7 +7269,7 @@
     "statut": "retombé",
     "type": "fait public",
     "allegation": false,
-    "vigilance": "élevé"
+    "vigilance": "modéré"
    },
    {
     "fait": "budget-securite-sociale-2027-senat",
@@ -7937,7 +7937,7 @@
      "Q-EV-40a"
     ],
     "stade": null,
-    "statut": "fait public non vérifié, en observation",
+    "statut": "retombé",
     "type": "fait public",
     "allegation": false,
     "vigilance": "modéré"
@@ -8600,7 +8600,7 @@
      "Q-EV-38"
     ],
     "stade": null,
-    "statut": "fait public non vérifié, prolongé",
+    "statut": "retombé",
     "type": "fait public",
     "allegation": false,
     "vigilance": "modéré"
@@ -8832,7 +8832,7 @@
      "Q-EV-42"
     ],
     "stade": null,
-    "statut": "fait public non vérifié, en observation",
+    "statut": "retombé",
     "type": "fait public",
     "allegation": false,
     "vigilance": "modéré"
@@ -8944,7 +8944,7 @@
      "Q-EV-28"
     ],
     "stade": null,
-    "statut": "fait public non vérifié, en observation",
+    "statut": "retombé",
     "type": "fait public",
     "allegation": false,
     "vigilance": "modéré"
@@ -8976,7 +8976,7 @@
      "Q-EV-41"
     ],
     "stade": "allégation",
-    "statut": "en observation",
+    "statut": "retombé",
     "type": "mise en cause",
     "allegation": true,
     "vigilance": "modéré"
@@ -9007,7 +9007,7 @@
      "Q-EV-01"
     ],
     "stade": null,
-    "statut": "fait public non vérifié, en observation",
+    "statut": "retombé",
     "type": "fait public",
     "allegation": false,
     "vigilance": "modéré"
@@ -9037,7 +9037,7 @@
      "Q-EV-05"
     ],
     "stade": null,
-    "statut": "fait public non vérifié, en observation",
+    "statut": "retombé",
     "type": "fait public",
     "allegation": false,
     "vigilance": "modéré"
@@ -9053,7 +9053,7 @@
      "Q-EV-40g"
     ],
     "stade": null,
-    "statut": "fait public non vérifié, en observation",
+    "statut": "retombé",
     "type": "fait public",
     "allegation": false,
     "vigilance": "modéré"
@@ -9068,7 +9068,7 @@
      "Q-EV-06"
     ],
     "stade": null,
-    "statut": "fait public non vérifié, en observation",
+    "statut": "retombé",
     "type": "fait public",
     "allegation": false,
     "vigilance": "modéré"
@@ -9100,7 +9100,7 @@
      "Q-EV-40a"
     ],
     "stade": "allégation",
-    "statut": "en observation",
+    "statut": "retombé",
     "type": "mise en cause",
     "allegation": true,
     "vigilance": "modéré"
@@ -9863,61 +9863,61 @@
    {
     "fait": "societe-divers",
     "titres": 130,
-    "titres_7_derniers_jours": 37,
+    "titres_7_derniers_jours": 24,
     "sources_distinctes": 6,
     "premier_jour": "2026-10-15",
     "dernier_jour": "2026-11-27",
     "emergence": false
    },
    {
-    "fait": "economie-entreprises-divers",
-    "titres": 93,
-    "titres_7_derniers_jours": 21,
-    "sources_distinctes": 4,
-    "premier_jour": "2026-10-21",
-    "dernier_jour": "2026-11-26",
-    "emergence": false
-   },
-   {
-    "fait": "emissions-public-senat-programmes",
-    "titres": 119,
-    "titres_7_derniers_jours": 20,
-    "sources_distinctes": 1,
-    "premier_jour": "2026-09-28",
-    "dernier_jour": "2026-11-23",
-    "emergence": false
-   },
-   {
     "fait": "international-divers",
     "titres": 120,
-    "titres_7_derniers_jours": 19,
+    "titres_7_derniers_jours": 14,
     "sources_distinctes": 6,
     "premier_jour": "2026-10-13",
     "dernier_jour": "2026-11-27",
     "emergence": false
    },
    {
-    "fait": "emissions-programmes-audiovisuels-public-senat",
-    "titres": 147,
-    "titres_7_derniers_jours": 15,
-    "sources_distinctes": 1,
-    "premier_jour": "2026-10-12",
+    "fait": "economie-entreprises-divers",
+    "titres": 93,
+    "titres_7_derniers_jours": 14,
+    "sources_distinctes": 4,
+    "premier_jour": "2026-10-21",
     "dernier_jour": "2026-11-26",
     "emergence": false
    },
    {
     "fait": "congres-maires-2026-debats",
     "titres": 14,
-    "titres_7_derniers_jours": 14,
+    "titres_7_derniers_jours": 13,
     "sources_distinctes": 3,
     "premier_jour": "2026-11-23",
     "dernier_jour": "2026-11-27",
     "emergence": false
    },
    {
+    "fait": "tech-divers",
+    "titres": 32,
+    "titres_7_derniers_jours": 7,
+    "sources_distinctes": 4,
+    "premier_jour": "2026-10-16",
+    "dernier_jour": "2026-11-27",
+    "emergence": false
+   },
+   {
+    "fait": "societe-sante",
+    "titres": 34,
+    "titres_7_derniers_jours": 7,
+    "sources_distinctes": 5,
+    "premier_jour": "2026-10-16",
+    "dernier_jour": "2026-11-27",
+    "emergence": false
+   },
+   {
     "fait": "culture-medias-divers",
     "titres": 44,
-    "titres_7_derniers_jours": 11,
+    "titres_7_derniers_jours": 7,
     "sources_distinctes": 5,
     "premier_jour": "2026-11-04",
     "dernier_jour": "2026-11-27",
@@ -9926,70 +9926,70 @@
    {
     "fait": "affaire-nvidia-demission",
     "titres": 22,
-    "titres_7_derniers_jours": 11,
+    "titres_7_derniers_jours": 7,
     "sources_distinctes": 2,
     "premier_jour": "2026-11-13",
     "dernier_jour": "2026-11-26",
     "emergence": false
    },
    {
-    "fait": "societe-justice-faits-divers",
-    "titres": 44,
-    "titres_7_derniers_jours": 10,
+    "fait": "double-candidature-association-maires-polemique",
+    "titres": 8,
+    "titres_7_derniers_jours": 7,
     "sources_distinctes": 4,
-    "premier_jour": "2026-10-12",
-    "dernier_jour": "2026-11-27",
-    "emergence": false
-   },
-   {
-    "fait": "sommet-choose-france-2026",
-    "titres": 11,
-    "titres_7_derniers_jours": 10,
-    "sources_distinctes": 4,
-    "premier_jour": "2026-11-19",
-    "dernier_jour": "2026-11-23",
+    "premier_jour": "2026-11-23",
+    "dernier_jour": "2026-11-25",
     "emergence": false
    },
    {
     "fait": "espagne-elections-anticipees",
     "titres": 15,
-    "titres_7_derniers_jours": 9,
+    "titres_7_derniers_jours": 6,
     "sources_distinctes": 6,
     "premier_jour": "2026-10-05",
     "dernier_jour": "2026-11-27",
     "emergence": false
    },
    {
+    "fait": "emissions-franceinfo-podcasts",
+    "titres": 28,
+    "titres_7_derniers_jours": 6,
+    "sources_distinctes": 1,
+    "premier_jour": "2026-11-03",
+    "dernier_jour": "2026-11-27",
+    "emergence": false
+   },
+   {
+    "fait": "societe-justice-faits-divers",
+    "titres": 44,
+    "titres_7_derniers_jours": 5,
+    "sources_distinctes": 4,
+    "premier_jour": "2026-10-12",
+    "dernier_jour": "2026-11-27",
+    "emergence": false
+   },
+   {
     "fait": "transports-mobilite-divers",
     "titres": 28,
-    "titres_7_derniers_jours": 9,
+    "titres_7_derniers_jours": 5,
     "sources_distinctes": 3,
     "premier_jour": "2026-10-14",
     "dernier_jour": "2026-11-27",
     "emergence": false
    },
    {
-    "fait": "societe-sante",
-    "titres": 34,
-    "titres_7_derniers_jours": 9,
-    "sources_distinctes": 5,
+    "fait": "bilan-maintien-ordre-17-octobre",
+    "titres": 46,
+    "titres_7_derniers_jours": 5,
+    "sources_distinctes": 7,
     "premier_jour": "2026-10-16",
-    "dernier_jour": "2026-11-27",
-    "emergence": false
-   },
-   {
-    "fait": "fiscalite-milliardaires",
-    "titres": 23,
-    "titres_7_derniers_jours": 9,
-    "sources_distinctes": 6,
-    "premier_jour": "2026-10-18",
     "dernier_jour": "2026-11-27",
     "emergence": false
    },
    {
     "fait": "proces-assises-divers",
     "titres": 19,
-    "titres_7_derniers_jours": 8,
+    "titres_7_derniers_jours": 5,
     "sources_distinctes": 4,
     "premier_jour": "2026-11-04",
     "dernier_jour": "2026-11-27",
