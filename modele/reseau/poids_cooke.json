@@ -13,9 +13,9 @@
    ],
    "actif": false,
    "graines": {
-    "E13": 0,
-    "E14": 0,
-    "E15": 0
+    "E13": 2,
+    "E14": 2,
+    "E15": 2
    }
   },
   {
@@ -37,9 +37,9 @@
    ],
    "actif": false,
    "graines": {
-    "E16": 0,
-    "E17": 0,
-    "E18": 0
+    "E16": 1,
+    "E17": 1,
+    "E18": 1
    }
   },
   {
@@ -58,9 +58,9 @@
    ],
    "actif": false,
    "graines": {
-    "E19": 0,
-    "E20": 0,
-    "E21": 0
+    "E19": 1,
+    "E20": 1,
+    "E21": 1
    }
   },
   {
@@ -110,9 +110,9 @@
    ],
    "actif": false,
    "graines": {
-    "E31": 0,
-    "E32": 0,
-    "E33": 0
+    "E31": 1,
+    "E32": 1,
+    "E33": 1
    }
   },
   {
@@ -126,14 +126,29 @@
     "PV-DUEL",
     "PV-ECOLO",
     "PV-GAUCHE",
-    "PV-SOUTIEN",
-    "VE-SOND"
+    "PV-SOUTIEN"
    ],
    "actif": false,
    "graines": {
     "E34": 0,
     "E35": 0,
     "E36": 0
+   }
+  },
+  {
+   "evaluateurs": [
+    "E37",
+    "E38",
+    "E39"
+   ],
+   "noeuds": [
+    "VE-SOND"
+   ],
+   "actif": false,
+   "graines": {
+    "E37": 0,
+    "E38": 0,
+    "E39": 0
    }
   }
  ]
