@@ -1,0 +1,553 @@
+{
+ "cycle": "2026-12",
+ "gel": "2026-12-01",
+ "series": [
+  {
+   "serie": "brent_journalier",
+   "libelle": "Prix spot du Brent, quotidien (EIA)",
+   "unite": "$/baril",
+   "derniere": {
+    "periode": "2026-11-24",
+    "valeur": 91.8
+   },
+   "il_y_a_1_mois": {
+    "periode": "2026-10-23",
+    "valeur": 128.3
+   },
+   "il_y_a_3_mois": {
+    "periode": "2026-08-25",
+    "valeur": 88.24
+   },
+   "il_y_a_12_mois": {
+    "periode": "2025-11-24",
+    "valeur": 64.83
+   }
+  },
+  {
+   "serie": "brent_mensuel",
+   "libelle": "Prix spot du Brent, moyenne mensuelle (EIA)",
+   "unite": "$/baril",
+   "derniere": {
+    "periode": "2026-10",
+    "valeur": 123.93
+   },
+   "il_y_a_1_mois": {
+    "periode": "2026-09",
+    "valeur": 114.16
+   },
+   "il_y_a_3_mois": {
+    "periode": "2026-07",
+    "valeur": 83.76
+   },
+   "il_y_a_12_mois": {
+    "periode": "2025-10",
+    "valeur": 64.54
+   }
+  },
+  {
+   "serie": "bund_10a_journalier_DE",
+   "libelle": "Taux allemand 10 ans, quotidien (Bundesbank, courbe Svensson)",
+   "unite": "%",
+   "derniere": {
+    "periode": "2026-11-30",
+    "valeur": 3.34
+   },
+   "il_y_a_1_mois": {
+    "periode": "2026-10-30",
+    "valeur": 3.4
+   },
+   "il_y_a_3_mois": {
+    "periode": "2026-08-31",
+    "valeur": 3.37
+   },
+   "il_y_a_12_mois": {
+    "periode": "2025-11-28",
+    "valeur": 2.77
+   }
+  },
+  {
+   "serie": "chomage_FR",
+   "libelle": "Taux de chômage France, mensuel CVS (Eurostat)",
+   "unite": "%",
+   "derniere": {
+    "periode": "2026-09",
+    "valeur": 8.5
+   },
+   "il_y_a_1_mois": {
+    "periode": "2026-08",
+    "valeur": 8.3
+   },
+   "il_y_a_3_mois": {
+    "periode": "2026-06",
+    "valeur": 8.3
+   },
+   "il_y_a_12_mois": {
+    "periode": "2025-09",
+    "valeur": 7.9
+   }
+  },
+  {
+   "serie": "confiance_menages_FR",
+   "libelle": "Indicateur synthétique de confiance des ménages (Insee, CVS)",
+   "unite": "points",
+   "derniere": {
+    "periode": "2026-11",
+    "valeur": 82.0
+   },
+   "il_y_a_1_mois": {
+    "periode": "2026-10",
+    "valeur": 81.0
+   },
+   "il_y_a_3_mois": {
+    "periode": "2026-08",
+    "valeur": 85.0
+   },
+   "il_y_a_12_mois": {
+    "periode": "2025-11",
+    "valeur": 90.0
+   }
+  },
+  {
+   "serie": "dette_pib_FR",
+   "libelle": "Dette publique France, % du PIB, trimestrielle",
+   "unite": "%",
+   "derniere": {
+    "periode": "2026-Q2",
+    "valeur": 119.1
+   },
+   "il_y_a_1_mois": {
+    "periode": "2026-Q1",
+    "valeur": 117.7
+   },
+   "il_y_a_3_mois": {
+    "periode": "2026-Q1",
+    "valeur": 117.7
+   },
+   "il_y_a_12_mois": {
+    "periode": "2025-Q2",
+    "valeur": 115.4
+   }
+  },
+  {
+   "serie": "ecart_FR_DE_journalier_pb",
+   "libelle": "Écart de taux 10 ans France-Allemagne, quotidien (TEC 10 Banque de France moins Bund Bundesbank ; environ 9 pb sous la série BCE)",
+   "unite": "pb",
+   "derniere": {
+    "periode": "2026-11-30",
+    "valeur": 131.1
+   },
+   "il_y_a_1_mois": {
+    "periode": "2026-10-30",
+    "valeur": 153.0
+   },
+   "il_y_a_3_mois": {
+    "periode": "2026-08-31",
+    "valeur": 74.4
+   },
+   "il_y_a_12_mois": {
+    "periode": "2025-11-28",
+    "valeur": 64.0
+   }
+  },
+  {
+   "serie": "ecart_FR_DE_pb",
+   "libelle": "Écart de taux 10 ans France-Allemagne, moyenne mensuelle (BCE)",
+   "unite": "pb",
+   "derniere": {
+    "periode": "2026-10",
+    "valeur": 147.0
+   },
+   "il_y_a_1_mois": {
+    "periode": "2026-09",
+    "valeur": 97.0
+   },
+   "il_y_a_3_mois": {
+    "periode": "2026-07",
+    "valeur": 78.0
+   },
+   "il_y_a_12_mois": {
+    "periode": "2025-10",
+    "valeur": 82.0
+   }
+  },
+  {
+   "serie": "inflation_energie_FR",
+   "libelle": "Inflation IPCH énergie, France, sur un an (Eurostat)",
+   "unite": "%",
+   "derniere": {
+    "periode": "2026-10",
+    "valeur": 23.9
+   },
+   "il_y_a_1_mois": {
+    "periode": "2026-09",
+    "valeur": 21.1
+   },
+   "il_y_a_3_mois": {
+    "periode": "2026-07",
+    "valeur": 12.5
+   },
+   "il_y_a_12_mois": {
+    "periode": "2025-10",
+    "valeur": -5.5
+   }
+  },
+  {
+   "serie": "inflation_ipch_FR",
+   "libelle": "Inflation IPCH France sur un an",
+   "unite": "%",
+   "derniere": {
+    "periode": "2026-10",
+    "valeur": 3.7
+   },
+   "il_y_a_1_mois": {
+    "periode": "2026-09",
+    "valeur": 3.4
+   },
+   "il_y_a_3_mois": {
+    "periode": "2026-07",
+    "valeur": 2.4
+   },
+   "il_y_a_12_mois": {
+    "periode": "2025-10",
+    "valeur": 0.8
+   }
+  },
+  {
+   "serie": "oat_tec10_journalier_FR",
+   "libelle": "Taux de l'État à échéance constante 10 ans, quotidien (Banque de France)",
+   "unite": "%",
+   "derniere": {
+    "periode": "2026-11-30",
+    "valeur": 4.651
+   },
+   "il_y_a_1_mois": {
+    "periode": "2026-10-30",
+    "valeur": 4.93
+   },
+   "il_y_a_3_mois": {
+    "periode": "2026-08-31",
+    "valeur": 4.114
+   },
+   "il_y_a_12_mois": {
+    "periode": "2025-11-28",
+    "valeur": 3.41
+   }
+  },
+  {
+   "serie": "pib_croissance_ga_FR",
+   "libelle": "Croissance du PIB réel France sur un an",
+   "unite": "%",
+   "derniere": {
+    "periode": "2026-Q3",
+    "valeur": -0.2
+   },
+   "il_y_a_1_mois": {
+    "periode": "2026-Q2",
+    "valeur": 0.5
+   },
+   "il_y_a_3_mois": {
+    "periode": "2026-Q2",
+    "valeur": 0.5
+   },
+   "il_y_a_12_mois": {
+    "periode": "2025-Q3",
+    "valeur": 0.8
+   }
+  },
+  {
+   "serie": "pib_croissance_trim_FR",
+   "libelle": "Croissance du PIB réel France sur un trimestre",
+   "unite": "%",
+   "derniere": {
+    "periode": "2026-Q3",
+    "valeur": -0.2
+   },
+   "il_y_a_1_mois": {
+    "periode": "2026-Q2",
+    "valeur": 0.0
+   },
+   "il_y_a_3_mois": {
+    "periode": "2026-Q2",
+    "valeur": 0.0
+   },
+   "il_y_a_12_mois": {
+    "periode": "2025-Q3",
+    "valeur": 0.5
+   }
+  },
+  {
+   "serie": "taux_10a_DE",
+   "libelle": "Taux souverain 10 ans Allemagne, moyenne mensuelle (BCE)",
+   "unite": "%",
+   "derniere": {
+    "periode": "2026-10",
+    "valeur": 3.416
+   },
+   "il_y_a_1_mois": {
+    "periode": "2026-09",
+    "valeur": 3.473
+   },
+   "il_y_a_3_mois": {
+    "periode": "2026-07",
+    "valeur": 3.07
+   },
+   "il_y_a_12_mois": {
+    "periode": "2025-10",
+    "valeur": 2.617
+   }
+  },
+  {
+   "serie": "taux_10a_FR",
+   "libelle": "Taux souverain 10 ans France, moyenne mensuelle (BCE)",
+   "unite": "%",
+   "derniere": {
+    "periode": "2026-10",
+    "valeur": 4.89
+   },
+   "il_y_a_1_mois": {
+    "periode": "2026-09",
+    "valeur": 4.44
+   },
+   "il_y_a_3_mois": {
+    "periode": "2026-07",
+    "valeur": 3.85
+   },
+   "il_y_a_12_mois": {
+    "periode": "2025-10",
+    "valeur": 3.44
+   }
+  },
+  {
+   "serie": "webstat_climat_affaires_industrie",
+   "libelle": "Climat des affaires, industrie manufacturière (Banque de France)",
+   "unite": "indice",
+   "derniere": {
+    "periode": "2026-10",
+    "valeur": 100.0
+   },
+   "il_y_a_1_mois": {
+    "periode": "2026-09",
+    "valeur": 99.0
+   },
+   "il_y_a_3_mois": {
+    "periode": "2026-07",
+    "valeur": 99.0
+   },
+   "il_y_a_12_mois": {
+    "periode": "2025-10",
+    "valeur": 99.0
+   }
+  },
+  {
+   "serie": "webstat_climat_affaires_services",
+   "libelle": "Climat des affaires, services marchands (Banque de France)",
+   "unite": "indice",
+   "derniere": {
+    "periode": "2026-10",
+    "valeur": 97.0
+   },
+   "il_y_a_1_mois": {
+    "periode": "2026-09",
+    "valeur": 99.0
+   },
+   "il_y_a_3_mois": {
+    "periode": "2026-07",
+    "valeur": 95.0
+   },
+   "il_y_a_12_mois": {
+    "periode": "2025-10",
+    "valeur": 100.0
+   }
+  },
+  {
+   "serie": "webstat_defaillances_12m_FR",
+   "libelle": "Défaillances d'entreprises cumulées sur 12 mois, France",
+   "unite": "nombre",
+   "derniere": {
+    "periode": "2026-09",
+    "valeur": 71139.0
+   },
+   "il_y_a_1_mois": {
+    "periode": "2026-08",
+    "valeur": 70768.0
+   },
+   "il_y_a_3_mois": {
+    "periode": "2026-06",
+    "valeur": 70852.0
+   },
+   "il_y_a_12_mois": {
+    "periode": "2025-09",
+    "valeur": 68125.0
+   }
+  },
+  {
+   "serie": "webstat_ecart_IT_DE_pb",
+   "libelle": "Écart de taux 10 ans Italie-Allemagne, mensuel",
+   "unite": "pb",
+   "derniere": {
+    "periode": "2026-10",
+    "valeur": 113.9
+   },
+   "il_y_a_1_mois": {
+    "periode": "2026-09",
+    "valeur": 89.2
+   },
+   "il_y_a_3_mois": {
+    "periode": "2026-07",
+    "valeur": 81.3
+   },
+   "il_y_a_12_mois": {
+    "periode": "2025-10",
+    "valeur": 80.8
+   }
+  },
+  {
+   "serie": "webstat_eur_usd_journalier",
+   "libelle": "Cours de l'euro en dollars, quotidien",
+   "unite": "USD",
+   "derniere": {
+    "periode": "2026-11-27",
+    "valeur": 1.0957
+   },
+   "il_y_a_1_mois": {
+    "periode": "2026-10-28",
+    "valeur": 1.1133
+   },
+   "il_y_a_3_mois": {
+    "periode": "2026-08-28",
+    "valeur": 1.1643
+   },
+   "il_y_a_12_mois": {
+    "periode": "2025-11-27",
+    "valeur": 1.1586
+   }
+  },
+  {
+   "serie": "webstat_oat_tec2_journalier",
+   "libelle": "Taux de l'État à échéance constante 2 ans, quotidien",
+   "unite": "%",
+   "derniere": {
+    "periode": "2026-11-30",
+    "valeur": 3.466
+   },
+   "il_y_a_1_mois": {
+    "periode": "2026-10-30",
+    "valeur": 3.681
+   },
+   "il_y_a_3_mois": {
+    "periode": "2026-08-31",
+    "valeur": 3.07
+   },
+   "il_y_a_12_mois": {
+    "periode": "2025-11-28",
+    "valeur": 2.21
+   }
+  },
+  {
+   "serie": "webstat_oat_tec30_journalier",
+   "libelle": "Taux de l'État à échéance constante 30 ans, quotidien",
+   "unite": "%",
+   "derniere": {
+    "periode": "2026-11-30",
+    "valeur": 5.234
+   },
+   "il_y_a_1_mois": {
+    "periode": "2026-10-30",
+    "valeur": 5.427
+   },
+   "il_y_a_3_mois": {
+    "periode": "2026-08-31",
+    "valeur": 4.896
+   },
+   "il_y_a_12_mois": {
+    "periode": "2025-11-28",
+    "valeur": 4.32
+   }
+  },
+  {
+   "serie": "webstat_pente_FR_2_10_pb",
+   "libelle": "Pente de la courbe française 10 ans moins 2 ans, quotidienne",
+   "unite": "pb",
+   "derniere": {
+    "periode": "2026-11-30",
+    "valeur": 118.5
+   },
+   "il_y_a_1_mois": {
+    "periode": "2026-10-30",
+    "valeur": 124.9
+   },
+   "il_y_a_3_mois": {
+    "periode": "2026-08-31",
+    "valeur": 104.4
+   },
+   "il_y_a_12_mois": {
+    "periode": "2025-11-28",
+    "valeur": 120.0
+   }
+  },
+  {
+   "serie": "webstat_taux_10a_DE_mensuel",
+   "libelle": "Taux 10 ans Allemagne, mensuel (Banque de France)",
+   "unite": "%",
+   "derniere": {
+    "periode": "2026-10",
+    "valeur": 3.4244
+   },
+   "il_y_a_1_mois": {
+    "periode": "2026-09",
+    "valeur": 3.4855
+   },
+   "il_y_a_3_mois": {
+    "periode": "2026-07",
+    "valeur": 3.0846
+   },
+   "il_y_a_12_mois": {
+    "periode": "2025-10",
+    "valeur": 2.6315
+   }
+  },
+  {
+   "serie": "webstat_taux_10a_IT_mensuel",
+   "libelle": "Taux 10 ans Italie, mensuel (Banque de France)",
+   "unite": "%",
+   "derniere": {
+    "periode": "2026-10",
+    "valeur": 4.563
+   },
+   "il_y_a_1_mois": {
+    "periode": "2026-09",
+    "valeur": 4.3772
+   },
+   "il_y_a_3_mois": {
+    "periode": "2026-07",
+    "valeur": 3.898
+   },
+   "il_y_a_12_mois": {
+    "periode": "2025-10",
+    "valeur": 3.4399
+   }
+  },
+  {
+   "serie": "webstat_teg_credit_habitat",
+   "libelle": "Taux effectif global des nouveaux crédits à l'habitat",
+   "unite": "%",
+   "derniere": {
+    "periode": "2026-09",
+    "valeur": 3.7977
+   },
+   "il_y_a_1_mois": {
+    "periode": "2026-08",
+    "valeur": 3.8407
+   },
+   "il_y_a_3_mois": {
+    "periode": "2026-06",
+    "valeur": 3.7293
+   },
+   "il_y_a_12_mois": {
+    "periode": "2025-09",
+    "valeur": 3.6099
+   }
+  }
+ ],
+ "note": "Données gelées du cycle, collectées sans IA. Les questions sur des séries se résolvent sur la série citée dans le texte de la question."
+}
