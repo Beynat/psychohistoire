@@ -1,0 +1,839 @@
+{
+ "etabli_le": "2026-12-01T08:15:53+01:00",
+ "registre": "registre/v0.jsonl",
+ "reference": "ensemble direct",
+ "questions_resolues": 14,
+ "auteurs": {
+  "comparateur : 50 %": {
+   "questions": 11,
+   "calibration_8_6": {
+    "questions": 0,
+    "p_moyenne": null,
+    "verdict": "trop peu de questions"
+   },
+   "calibration_8_6_sans_ajouts": {
+    "questions": 0,
+    "p_moyenne": null,
+    "verdict": "trop peu de questions"
+   },
+   "pools": {
+    "P2a": {
+     "n": 3,
+     "brier": 0.25,
+     "log": 0.6931,
+     "brier_temps": 0.123,
+     "murphy": {
+      "fiabilite": 0.25,
+      "resolution": 0.0,
+      "incertitude": 0.0
+     }
+    },
+    "PR": {
+     "n": 8,
+     "brier": 0.3177,
+     "log": 1.0338,
+     "brier_temps": 0.3132,
+     "murphy": {
+      "fiabilite": 0.0,
+      "resolution": 0.0,
+      "incertitude": 0.25
+     }
+    }
+   }
+  },
+  "comparateur : persistance": {
+   "questions": 3,
+   "calibration_8_6": {
+    "questions": 0,
+    "p_moyenne": null,
+    "verdict": "trop peu de questions"
+   },
+   "calibration_8_6_sans_ajouts": {
+    "questions": 0,
+    "p_moyenne": null,
+    "verdict": "trop peu de questions"
+   },
+   "pools": {
+    "P2a": {
+     "n": 3,
+     "brier": 0.2563,
+     "log": 0.7091,
+     "brier_temps": 0.126,
+     "murphy": {
+      "fiabilite": 0.2563,
+      "resolution": 0.0,
+      "incertitude": 0.0
+     }
+    }
+   }
+  },
+  "ensemble : P1": {
+   "questions": 11,
+   "calibration_8_6": {
+    "questions": 0,
+    "p_moyenne": null,
+    "verdict": "trop peu de questions"
+   },
+   "calibration_8_6_sans_ajouts": {
+    "questions": 0,
+    "p_moyenne": null,
+    "verdict": "trop peu de questions"
+   },
+   "pools": {
+    "P2a": {
+     "n": 3,
+     "brier": 0.3183,
+     "log": 0.8472,
+     "brier_temps": 0.1452,
+     "murphy": {
+      "fiabilite": 0.3183,
+      "resolution": 0.0,
+      "incertitude": 0.0
+     }
+    },
+    "PR": {
+     "n": 8,
+     "brier": 0.2284,
+     "log": 0.6847,
+     "brier_temps": 0.2199,
+     "murphy": {
+      "fiabilite": 0.2225,
+      "resolution": 0.25,
+      "incertitude": 0.25
+     }
+    }
+   }
+  },
+  "ensemble : P2": {
+   "questions": 11,
+   "calibration_8_6": {
+    "questions": 0,
+    "p_moyenne": null,
+    "verdict": "trop peu de questions"
+   },
+   "calibration_8_6_sans_ajouts": {
+    "questions": 0,
+    "p_moyenne": null,
+    "verdict": "trop peu de questions"
+   },
+   "pools": {
+    "P2a": {
+     "n": 3,
+     "brier": 0.3378,
+     "log": 0.8994,
+     "brier_temps": 0.1541,
+     "murphy": {
+      "fiabilite": 0.3378,
+      "resolution": 0.0,
+      "incertitude": 0.0
+     }
+    },
+    "PR": {
+     "n": 8,
+     "brier": 0.2288,
+     "log": 0.6914,
+     "brier_temps": 0.2203,
+     "murphy": {
+      "fiabilite": 0.2225,
+      "resolution": 0.25,
+      "incertitude": 0.25
+     }
+    }
+   }
+  },
+  "ensemble : P3": {
+   "questions": 11,
+   "calibration_8_6": {
+    "questions": 0,
+    "p_moyenne": null,
+    "verdict": "trop peu de questions"
+   },
+   "calibration_8_6_sans_ajouts": {
+    "questions": 0,
+    "p_moyenne": null,
+    "verdict": "trop peu de questions"
+   },
+   "pools": {
+    "P2a": {
+     "n": 3,
+     "brier": 0.3442,
+     "log": 0.9215,
+     "brier_temps": 0.157,
+     "murphy": {
+      "fiabilite": 0.3442,
+      "resolution": 0.0,
+      "incertitude": 0.0
+     }
+    },
+    "PR": {
+     "n": 8,
+     "brier": 0.2632,
+     "log": 0.8413,
+     "brier_temps": 0.2547,
+     "murphy": {
+      "fiabilite": 0.0306,
+      "resolution": 0.0,
+      "incertitude": 0.25
+     }
+    }
+   }
+  },
+  "ensemble : P4": {
+   "questions": 11,
+   "calibration_8_6": {
+    "questions": 0,
+    "p_moyenne": null,
+    "verdict": "trop peu de questions"
+   },
+   "calibration_8_6_sans_ajouts": {
+    "questions": 0,
+    "p_moyenne": null,
+    "verdict": "trop peu de questions"
+   },
+   "pools": {
+    "P2a": {
+     "n": 3,
+     "brier": 0.3008,
+     "log": 0.812,
+     "brier_temps": 0.1372,
+     "murphy": {
+      "fiabilite": 0.3008,
+      "resolution": 0.0,
+      "incertitude": 0.0
+     }
+    },
+    "PR": {
+     "n": 8,
+     "brier": 0.3011,
+     "log": 1.046,
+     "brier_temps": 0.2898,
+     "murphy": {
+      "fiabilite": 0.0552,
+      "resolution": 0.0,
+      "incertitude": 0.25
+     }
+    }
+   }
+  },
+  "ensemble : P5": {
+   "questions": 11,
+   "calibration_8_6": {
+    "questions": 0,
+    "p_moyenne": null,
+    "verdict": "trop peu de questions"
+   },
+   "calibration_8_6_sans_ajouts": {
+    "questions": 0,
+    "p_moyenne": null,
+    "verdict": "trop peu de questions"
+   },
+   "pools": {
+    "P2a": {
+     "n": 3,
+     "brier": 0.3735,
+     "log": 1.031,
+     "brier_temps": 0.1704,
+     "murphy": {
+      "fiabilite": 0.3735,
+      "resolution": 0.0,
+      "incertitude": 0.0
+     }
+    },
+    "PR": {
+     "n": 8,
+     "brier": 0.2971,
+     "log": 0.9875,
+     "brier_temps": 0.288,
+     "murphy": {
+      "fiabilite": 0.2486,
+      "resolution": 0.25,
+      "incertitude": 0.25
+     }
+    }
+   }
+  },
+  "ensemble direct": {
+   "questions": 11,
+   "calibration_8_6": {
+    "questions": 0,
+    "p_moyenne": null,
+    "verdict": "trop peu de questions"
+   },
+   "calibration_8_6_sans_ajouts": {
+    "questions": 0,
+    "p_moyenne": null,
+    "verdict": "trop peu de questions"
+   },
+   "pools": {
+    "P2a": {
+     "n": 3,
+     "brier": 0.3336,
+     "log": 0.8898,
+     "brier_temps": 0.1522,
+     "murphy": {
+      "fiabilite": 0.3336,
+      "resolution": 0.0,
+      "incertitude": 0.0
+     }
+    },
+    "PR": {
+     "n": 8,
+     "brier": 0.2285,
+     "log": 0.723,
+     "brier_temps": 0.22,
+     "murphy": {
+      "fiabilite": 0.2355,
+      "resolution": 0.25,
+      "incertitude": 0.25
+     }
+    }
+   }
+  },
+  "réseau v0": {
+   "questions": 8,
+   "calibration_8_6": {
+    "questions": 0,
+    "p_moyenne": null,
+    "verdict": "trop peu de questions"
+   },
+   "calibration_8_6_sans_ajouts": {
+    "questions": 0,
+    "p_moyenne": null,
+    "verdict": "trop peu de questions"
+   },
+   "pools": {
+    "PR": {
+     "n": 8,
+     "brier": 0.2409,
+     "log": 0.7182,
+     "brier_temps": 0.2314,
+     "murphy": {
+      "fiabilite": 0.3496,
+      "resolution": 0.25,
+      "incertitude": 0.25
+     }
+    }
+   }
+  }
+ },
+ "comparaisons": {
+  "comparateur : 50 %": {
+   "verdict_8_6": "non concluant",
+   "critere_8_6": {
+    "grappes": 0,
+    "t": null,
+    "p_unilaterale": null,
+    "p_unilaterale_autre": null,
+    "verdict": "non concluant",
+    "reference": "ensemble direct",
+    "autre": "comparateur : 50 %",
+    "cycles_retires_non_communs": 0,
+    "questions_sans_cycle_commun": 0
+   },
+   "critere_8_6_sans_ajouts": {
+    "grappes": 0,
+    "t": null,
+    "p_unilaterale": null,
+    "p_unilaterale_autre": null,
+    "verdict": "non concluant",
+    "reference": "ensemble direct",
+    "autre": "comparateur : 50 %",
+    "cycles_retires_non_communs": 0,
+    "questions_sans_cycle_commun": 0
+   },
+   "toutes_questions_descriptif": {
+    "grappes": 1,
+    "questions": 1,
+    "t": -1.0,
+    "p_unilaterale": 0.5,
+    "p_unilaterale_autre": 1.0,
+    "verdict": "non concluant",
+    "ecart_moyen": -0.2016,
+    "intervalle_80": [
+     -0.2016,
+     -0.2016
+    ],
+    "reference": "ensemble direct",
+    "autre": "comparateur : 50 %",
+    "cycles_retires_non_communs": 0,
+    "questions_sans_cycle_commun": 0
+   },
+   "mises_a_jour_continues_descriptif": {
+    "grappes": 0,
+    "t": null,
+    "p_unilaterale": null,
+    "p_unilaterale_autre": null,
+    "verdict": "non concluant",
+    "reference": "ensemble direct",
+    "autre": "comparateur : 50 %",
+    "cycles_retires_non_communs": 0,
+    "questions_sans_cycle_commun": 0
+   }
+  },
+  "comparateur : persistance": {
+   "verdict_8_6": "non concluant",
+   "critere_8_6": {
+    "grappes": 0,
+    "t": null,
+    "p_unilaterale": null,
+    "p_unilaterale_autre": null,
+    "verdict": "non concluant",
+    "reference": "ensemble direct",
+    "autre": "comparateur : persistance",
+    "cycles_retires_non_communs": 0,
+    "questions_sans_cycle_commun": 0
+   },
+   "critere_8_6_sans_ajouts": {
+    "grappes": 0,
+    "t": null,
+    "p_unilaterale": null,
+    "p_unilaterale_autre": null,
+    "verdict": "non concluant",
+    "reference": "ensemble direct",
+    "autre": "comparateur : persistance",
+    "cycles_retires_non_communs": 0,
+    "questions_sans_cycle_commun": 0
+   },
+   "toutes_questions_descriptif": {
+    "grappes": 0,
+    "t": null,
+    "p_unilaterale": null,
+    "p_unilaterale_autre": null,
+    "verdict": "non concluant",
+    "reference": "ensemble direct",
+    "autre": "comparateur : persistance",
+    "cycles_retires_non_communs": 0,
+    "questions_sans_cycle_commun": 0
+   },
+   "mises_a_jour_continues_descriptif": {
+    "grappes": 0,
+    "t": null,
+    "p_unilaterale": null,
+    "p_unilaterale_autre": null,
+    "verdict": "non concluant",
+    "reference": "ensemble direct",
+    "autre": "comparateur : persistance",
+    "cycles_retires_non_communs": 0,
+    "questions_sans_cycle_commun": 0
+   }
+  },
+  "ensemble : P1": {
+   "verdict_8_6": "non concluant",
+   "critere_8_6": {
+    "grappes": 0,
+    "t": null,
+    "p_unilaterale": null,
+    "p_unilaterale_autre": null,
+    "verdict": "non concluant",
+    "reference": "ensemble direct",
+    "autre": "ensemble : P1",
+    "cycles_retires_non_communs": 0,
+    "questions_sans_cycle_commun": 0
+   },
+   "critere_8_6_sans_ajouts": {
+    "grappes": 0,
+    "t": null,
+    "p_unilaterale": null,
+    "p_unilaterale_autre": null,
+    "verdict": "non concluant",
+    "reference": "ensemble direct",
+    "autre": "ensemble : P1",
+    "cycles_retires_non_communs": 0,
+    "questions_sans_cycle_commun": 0
+   },
+   "toutes_questions_descriptif": {
+    "grappes": 1,
+    "questions": 1,
+    "t": 1.0,
+    "p_unilaterale": 1.0,
+    "p_unilaterale_autre": 0.5,
+    "verdict": "non concluant",
+    "ecart_moyen": 0.0259,
+    "intervalle_80": [
+     0.0259,
+     0.0259
+    ],
+    "reference": "ensemble direct",
+    "autre": "ensemble : P1",
+    "cycles_retires_non_communs": 0,
+    "questions_sans_cycle_commun": 0
+   },
+   "mises_a_jour_continues_descriptif": {
+    "grappes": 0,
+    "t": null,
+    "p_unilaterale": null,
+    "p_unilaterale_autre": null,
+    "verdict": "non concluant",
+    "reference": "ensemble direct",
+    "autre": "ensemble : P1",
+    "cycles_retires_non_communs": 0,
+    "questions_sans_cycle_commun": 0
+   }
+  },
+  "ensemble : P2": {
+   "verdict_8_6": "non concluant",
+   "critere_8_6": {
+    "grappes": 0,
+    "t": null,
+    "p_unilaterale": null,
+    "p_unilaterale_autre": null,
+    "verdict": "non concluant",
+    "reference": "ensemble direct",
+    "autre": "ensemble : P2",
+    "cycles_retires_non_communs": 0,
+    "questions_sans_cycle_commun": 0
+   },
+   "critere_8_6_sans_ajouts": {
+    "grappes": 0,
+    "t": null,
+    "p_unilaterale": null,
+    "p_unilaterale_autre": null,
+    "verdict": "non concluant",
+    "reference": "ensemble direct",
+    "autre": "ensemble : P2",
+    "cycles_retires_non_communs": 0,
+    "questions_sans_cycle_commun": 0
+   },
+   "toutes_questions_descriptif": {
+    "grappes": 1,
+    "questions": 1,
+    "t": 1.0,
+    "p_unilaterale": 1.0,
+    "p_unilaterale_autre": 0.5,
+    "verdict": "non concluant",
+    "ecart_moyen": 0.0259,
+    "intervalle_80": [
+     0.0259,
+     0.0259
+    ],
+    "reference": "ensemble direct",
+    "autre": "ensemble : P2",
+    "cycles_retires_non_communs": 0,
+    "questions_sans_cycle_commun": 0
+   },
+   "mises_a_jour_continues_descriptif": {
+    "grappes": 0,
+    "t": null,
+    "p_unilaterale": null,
+    "p_unilaterale_autre": null,
+    "verdict": "non concluant",
+    "reference": "ensemble direct",
+    "autre": "ensemble : P2",
+    "cycles_retires_non_communs": 0,
+    "questions_sans_cycle_commun": 0
+   }
+  },
+  "ensemble : P3": {
+   "verdict_8_6": "non concluant",
+   "critere_8_6": {
+    "grappes": 0,
+    "t": null,
+    "p_unilaterale": null,
+    "p_unilaterale_autre": null,
+    "verdict": "non concluant",
+    "reference": "ensemble direct",
+    "autre": "ensemble : P3",
+    "cycles_retires_non_communs": 0,
+    "questions_sans_cycle_commun": 0
+   },
+   "critere_8_6_sans_ajouts": {
+    "grappes": 0,
+    "t": null,
+    "p_unilaterale": null,
+    "p_unilaterale_autre": null,
+    "verdict": "non concluant",
+    "reference": "ensemble direct",
+    "autre": "ensemble : P3",
+    "cycles_retires_non_communs": 0,
+    "questions_sans_cycle_commun": 0
+   },
+   "toutes_questions_descriptif": {
+    "grappes": 1,
+    "questions": 1,
+    "t": -1.0,
+    "p_unilaterale": 0.5,
+    "p_unilaterale_autre": 1.0,
+    "verdict": "non concluant",
+    "ecart_moyen": -0.0416,
+    "intervalle_80": [
+     -0.0416,
+     -0.0416
+    ],
+    "reference": "ensemble direct",
+    "autre": "ensemble : P3",
+    "cycles_retires_non_communs": 0,
+    "questions_sans_cycle_commun": 0
+   },
+   "mises_a_jour_continues_descriptif": {
+    "grappes": 0,
+    "t": null,
+    "p_unilaterale": null,
+    "p_unilaterale_autre": null,
+    "verdict": "non concluant",
+    "reference": "ensemble direct",
+    "autre": "ensemble : P3",
+    "cycles_retires_non_communs": 0,
+    "questions_sans_cycle_commun": 0
+   }
+  },
+  "ensemble : P4": {
+   "verdict_8_6": "non concluant",
+   "critere_8_6": {
+    "grappes": 0,
+    "t": null,
+    "p_unilaterale": null,
+    "p_unilaterale_autre": null,
+    "verdict": "non concluant",
+    "reference": "ensemble direct",
+    "autre": "ensemble : P4",
+    "cycles_retires_non_communs": 0,
+    "questions_sans_cycle_commun": 0
+   },
+   "critere_8_6_sans_ajouts": {
+    "grappes": 0,
+    "t": null,
+    "p_unilaterale": null,
+    "p_unilaterale_autre": null,
+    "verdict": "non concluant",
+    "reference": "ensemble direct",
+    "autre": "ensemble : P4",
+    "cycles_retires_non_communs": 0,
+    "questions_sans_cycle_commun": 0
+   },
+   "toutes_questions_descriptif": {
+    "grappes": 1,
+    "questions": 1,
+    "t": -1.0,
+    "p_unilaterale": 0.5,
+    "p_unilaterale_autre": 1.0,
+    "verdict": "non concluant",
+    "ecart_moyen": -0.03,
+    "intervalle_80": [
+     -0.03,
+     -0.03
+    ],
+    "reference": "ensemble direct",
+    "autre": "ensemble : P4",
+    "cycles_retires_non_communs": 0,
+    "questions_sans_cycle_commun": 0
+   },
+   "mises_a_jour_continues_descriptif": {
+    "grappes": 0,
+    "t": null,
+    "p_unilaterale": null,
+    "p_unilaterale_autre": null,
+    "verdict": "non concluant",
+    "reference": "ensemble direct",
+    "autre": "ensemble : P4",
+    "cycles_retires_non_communs": 0,
+    "questions_sans_cycle_commun": 0
+   }
+  },
+  "ensemble : P5": {
+   "verdict_8_6": "non concluant",
+   "critere_8_6": {
+    "grappes": 0,
+    "t": null,
+    "p_unilaterale": null,
+    "p_unilaterale_autre": null,
+    "verdict": "non concluant",
+    "reference": "ensemble direct",
+    "autre": "ensemble : P5",
+    "cycles_retires_non_communs": 0,
+    "questions_sans_cycle_commun": 0
+   },
+   "critere_8_6_sans_ajouts": {
+    "grappes": 0,
+    "t": null,
+    "p_unilaterale": null,
+    "p_unilaterale_autre": null,
+    "verdict": "non concluant",
+    "reference": "ensemble direct",
+    "autre": "ensemble : P5",
+    "cycles_retires_non_communs": 0,
+    "questions_sans_cycle_commun": 0
+   },
+   "toutes_questions_descriptif": {
+    "grappes": 1,
+    "t": null,
+    "p_unilaterale": null,
+    "p_unilaterale_autre": null,
+    "verdict": "non concluant",
+    "reference": "ensemble direct",
+    "autre": "ensemble : P5",
+    "cycles_retires_non_communs": 0,
+    "questions_sans_cycle_commun": 0
+   },
+   "mises_a_jour_continues_descriptif": {
+    "grappes": 0,
+    "t": null,
+    "p_unilaterale": null,
+    "p_unilaterale_autre": null,
+    "verdict": "non concluant",
+    "reference": "ensemble direct",
+    "autre": "ensemble : P5",
+    "cycles_retires_non_communs": 0,
+    "questions_sans_cycle_commun": 0
+   }
+  },
+  "réseau v0": {
+   "verdict_8_6": "non concluant",
+   "critere_8_6": {
+    "grappes": 0,
+    "t": null,
+    "p_unilaterale": null,
+    "p_unilaterale_autre": null,
+    "verdict": "non concluant",
+    "reference": "ensemble direct",
+    "autre": "réseau v0",
+    "cycles_retires_non_communs": 0,
+    "questions_sans_cycle_commun": 0
+   },
+   "critere_8_6_sans_ajouts": {
+    "grappes": 0,
+    "t": null,
+    "p_unilaterale": null,
+    "p_unilaterale_autre": null,
+    "verdict": "non concluant",
+    "reference": "ensemble direct",
+    "autre": "réseau v0",
+    "cycles_retires_non_communs": 0,
+    "questions_sans_cycle_commun": 0
+   },
+   "toutes_questions_descriptif": {
+    "grappes": 1,
+    "questions": 1,
+    "t": -1.0,
+    "p_unilaterale": 0.5,
+    "p_unilaterale_autre": 1.0,
+    "verdict": "non concluant",
+    "ecart_moyen": -0.1339,
+    "intervalle_80": [
+     -0.1339,
+     -0.1339
+    ],
+    "reference": "ensemble direct",
+    "autre": "réseau v0",
+    "cycles_retires_non_communs": 0,
+    "questions_sans_cycle_commun": 0
+   },
+   "mises_a_jour_continues_descriptif": {
+    "grappes": 0,
+    "t": null,
+    "p_unilaterale": null,
+    "p_unilaterale_autre": null,
+    "verdict": "non concluant",
+    "reference": "ensemble direct",
+    "autre": "réseau v0",
+    "cycles_retires_non_communs": 0,
+    "questions_sans_cycle_commun": 0
+   }
+  }
+ },
+ "date_du_test": "2026-12-01",
+ "echues_non_resolues": [
+  "Q-EV-01-2026-11",
+  "Q-EV-04-2026-11",
+  "Q-EV-07-2026-11",
+  "Q-EV-08-2026-11",
+  "Q-EV-16a-2026-11",
+  "Q-EV-28-2026-11",
+  "Q-EV-29-2026-11",
+  "Q-EV-32-2026-11",
+  "Q-EV-33-2026-11",
+  "Q-EV-39-2026-11",
+  "Q-EV-42-2026-11",
+  "Q-EV-46-2026-11",
+  "Q-EV-50-2026-11",
+  "Q-EV-C2-2026-11"
+ ],
+ "bilan_8_6_modele": null,
+ "exclues": [
+  {
+   "auteur": "comparateur : taux de base",
+   "question": "Q-EV-39",
+   "motif": "émise après l'échéance ou la résolution"
+  },
+  {
+   "auteur": "comparateur : 50 %",
+   "question": "Q-EV-39",
+   "motif": "émise après l'échéance ou la résolution"
+  },
+  {
+   "auteur": "comparateur : 50 %",
+   "question": "Q-2026-11-J-010",
+   "motif": "émise après l'échéance ou la résolution"
+  },
+  {
+   "auteur": "réseau v0",
+   "question": "Q-EV-39",
+   "motif": "émise après l'échéance ou la résolution"
+  },
+  {
+   "auteur": "réseau v0",
+   "question": "Q-2026-11-J-010",
+   "motif": "émise après l'échéance ou la résolution"
+  },
+  {
+   "auteur": "ensemble : P1",
+   "question": "Q-EV-39",
+   "motif": "émise après l'échéance ou la résolution"
+  },
+  {
+   "auteur": "ensemble : P2",
+   "question": "Q-EV-39",
+   "motif": "émise après l'échéance ou la résolution"
+  },
+  {
+   "auteur": "ensemble : P3",
+   "question": "Q-EV-39",
+   "motif": "émise après l'échéance ou la résolution"
+  },
+  {
+   "auteur": "ensemble : P4",
+   "question": "Q-EV-39",
+   "motif": "émise après l'échéance ou la résolution"
+  },
+  {
+   "auteur": "ensemble : P5",
+   "question": "Q-EV-39",
+   "motif": "émise après l'échéance ou la résolution"
+  },
+  {
+   "auteur": "ensemble direct",
+   "question": "Q-EV-39",
+   "motif": "émise après l'échéance ou la résolution"
+  },
+  {
+   "auteur": "ensemble : P1",
+   "question": "Q-2026-11-J-010",
+   "motif": "émise après l'échéance ou la résolution"
+  },
+  {
+   "auteur": "ensemble : P2",
+   "question": "Q-2026-11-J-010",
+   "motif": "émise après l'échéance ou la résolution"
+  },
+  {
+   "auteur": "ensemble : P3",
+   "question": "Q-2026-11-J-010",
+   "motif": "émise après l'échéance ou la résolution"
+  },
+  {
+   "auteur": "ensemble : P4",
+   "question": "Q-2026-11-J-010",
+   "motif": "émise après l'échéance ou la résolution"
+  },
+  {
+   "auteur": "ensemble : P5",
+   "question": "Q-2026-11-J-010",
+   "motif": "émise après l'échéance ou la résolution"
+  },
+  {
+   "auteur": "ensemble direct",
+   "question": "Q-2026-11-J-010",
+   "motif": "émise après l'échéance ou la résolution"
+  }
+ ],
+ "lignes_illisibles": []
+}
