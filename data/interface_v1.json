@@ -1,7 +1,7 @@
 {
- "genere_le": "2026-11-30",
+ "genere_le": "2026-12-01",
  "registre": "registre/v0.jsonl",
- "cycle": "2026-11",
+ "cycle": "2026-12",
  "version_structure": "structure v0.11 (16 octobre 2026, décisions de Nathan : état « serré » de VE-SOND, pivot PV-SOUTIEN relié au duel et aux sondages) ; structure v0.10.1 (16 octobre 2026, revue de Nathan : définition de l'hypothèse principale de VE-SOND et VE-RN écrite, justification fausse de la feuille PV-GAUCHE corrigée, dérogations déclarées aux contrôles de vraisemblance) ; structure v0.10 (11 octobre 2026, étape 13 : sous-réseau mouvements et ordre public — VE-LYCEE décalé parent de VE-MOBIL, pivot PV-CASSEURS, satellites EV-48, EV-49, EV-03, EV-44, EV-23, EV-14b) ; structure v0.9 (10 octobre 2026, étape 10 : profils de risque élicités sur tranches de dates réelles pour huit pivots « à tout moment », départ immédiat du Premier ministre après censure) ; structure v0.8 (10 octobre 2026, étape 9 : points d'entrée des chocs, nœud rare PV-VACANCE) ; structure v0.7.1 (10 octobre 2026, étape 5 : issue « autre candidat RN », PV-RNAUTRE, hypothèse H-01) ; v0.6 : calendrier sourcé ; v0.5 : verrous de l'article 12 ; v0.7.1 : sens attendus de liens, feuilles assumées, anciens identifiants (étape 7)",
  "version_tables": "tables v0.12 (23 novembre 2026, question de Nathan sur le duel figé, lot L9 : persistance de VE-SOND réélicitée sur dossier sourcé, E37 et E38 Opus, E39 Sonnet, deux rondes IDEA ; VE-SOND seul)",
  "codes_candidats": {
@@ -472,7 +472,8 @@
    ],
    "definition": "moyenne mensuelle de l'écart (série BCE collectée)",
    "observe": {
-    "2026-10": "120-160 pb"
+    "2026-10": "120-160 pb",
+    "2026-11": "120-160 pb"
    },
    "questions": []
   },
@@ -486,7 +487,8 @@
    ],
    "definition": "part de satisfaits dans le baromètre mensuel de référence (data/etat/popularite.jsonl)",
    "observe": {
-    "2026-10": "< 25 %"
+    "2026-10": "< 25 %",
+    "2026-11": "< 25 %"
    },
    "questions": []
   },
@@ -500,7 +502,8 @@
    ],
    "definition": "plus haut chiffre du ministère de l'Intérieur pour une journée du mois : calme sous 200 000, modérée de 200 000 à 500 000, forte au-delà de 500 000",
    "observe": {
-    "2026-10": "forte"
+    "2026-10": "forte",
+    "2026-11": "forte"
    },
    "questions": [
     "EV-13",
@@ -520,7 +523,8 @@
    ],
    "definition": "plus haut nombre d'établissements perturbés selon l'Éducation nationale pour une journée du mois (règles d'EV-10) : calme sous 300, modérée de 300 à 999, forte à partir de 1 000",
    "observe": {
-    "2026-10": "forte"
+    "2026-10": "forte",
+    "2026-11": "calme"
    },
    "questions": [
     "EV-10",
@@ -541,7 +545,8 @@
    ],
    "definition": "hypothèses de premier tour du mois qui testent Édouard Philippe, chaque bloc (centre, gauche, droite) compté par son candidat le mieux placé, moyenne du mois sans correction de l'erreur historique (scripts/etat.py) : « serré » si les deux premiers blocs derrière le RN sont à 2 points ou moins l'un de l'autre ; sinon le bloc deuxième, devant le troisième de plus de 2 points",
    "observe": {
-    "2026-10": "gauche"
+    "2026-10": "gauche",
+    "2026-11": "gauche"
    },
    "questions": []
   },
@@ -555,7 +560,8 @@
    ],
    "definition": "moyenne des sondages du mois pour le candidat du RN ; hypothèse principale : les hypothèses de premier tour du mois qui testent Édouard Philippe (scripts/etat.py), sans correction de l'erreur historique",
    "observe": {
-    "2026-10": "30-35 %"
+    "2026-10": "30-35 %",
+    "2026-11": "30-35 %"
    },
    "questions": []
   }
@@ -1171,7 +1177,7 @@
    },
    "niveau": 2,
    "type": "aval",
-   "statut": "attendu",
+   "statut": "en cours",
    "a": 0.442,
    "b": 0.295,
    "rapport": 1.5,
@@ -2449,7 +2455,15 @@
      "i80": null
     }
    },
-   "resolution": null
+   "resolution": {
+    "issue": "non",
+    "date_fait": "2026-11-20"
+   },
+   "brier": {
+    "comparateur : 50 %": 0.5,
+    "réseau v0": 0.3647,
+    "ensemble direct": 0.0968
+   }
   },
   {
    "id": "Q-EV-01-2026-11",
@@ -3073,7 +3087,15 @@
      "i80": null
     }
    },
-   "resolution": null
+   "resolution": {
+    "issue": "oui",
+    "date_fait": "2026-11-27"
+   },
+   "brier": {
+    "comparateur : 50 %": 0.5,
+    "réseau v0": 1.0339,
+    "ensemble direct": 0.845
+   }
   },
   {
    "id": "Q-2026-11-J-030",
@@ -3156,6 +3178,108 @@
    "resolution": null
   },
   {
+   "id": "Q-2026-12-J-030",
+   "texte": "Le fait suivant est-il observé entre le 2026-11-14 et le 2026-12-09 ? Le texte soumis au vote des adhérents des Écologistes comporte une option de soutien à une personne nommément désignée, issue d'une autre formation.",
+   "pool": "PR",
+   "issues": [
+    "oui",
+    "non"
+   ],
+   "echeance": "2026-12-09",
+   "auteurs": {
+    "comparateur : 50 %": {
+     "p": {
+      "oui": 50.0,
+      "non": 50.0
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "ensemble direct": {
+     "p": {
+      "oui": 60.0,
+      "non": 40.0
+     },
+     "emise": "2026-12-01T08:10:15+01:00",
+     "i80": null
+    },
+    "réseau v0": {
+     "p": {
+      "oui": 59.6,
+      "non": 40.4
+     },
+     "emise": "2026-12-01T08:12:46+01:00",
+     "i80": [
+      56.1,
+      63.0
+     ]
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 59.6,
+      "non": 40.4
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      55.0,
+      63.7
+     ]
+    }
+   },
+   "resolution": null
+  },
+  {
+   "id": "Q-2026-12-J-031",
+   "texte": "Le fait suivant est-il observé entre le 2026-11-14 et le 2026-12-09 ? La direction des Écologistes (bureau exécutif ou conseil fédéral) appelle à voter pour l'option de candidature autonome.",
+   "pool": "PR",
+   "issues": [
+    "oui",
+    "non"
+   ],
+   "echeance": "2026-12-09",
+   "auteurs": {
+    "comparateur : 50 %": {
+     "p": {
+      "oui": 50.0,
+      "non": 50.0
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "ensemble direct": {
+     "p": {
+      "oui": 33.0,
+      "non": 67.0
+     },
+     "emise": "2026-12-01T08:10:15+01:00",
+     "i80": null
+    },
+    "réseau v0": {
+     "p": {
+      "oui": 39.9,
+      "non": 60.1
+     },
+     "emise": "2026-12-01T08:12:46+01:00",
+     "i80": [
+      36.8,
+      43.0
+     ]
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 40.1,
+      "non": 59.9
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      35.5,
+      44.9
+     ]
+    }
+   },
+   "resolution": null
+  },
+  {
    "id": "Q-2026-11-J-014",
    "texte": "Le fait suivant est-il observé entre le 2026-10-27 et le 2026-12-10 ? Le Gouvernement dépose un amendement au projet de loi de finances pour 2027 qui augmente d'au moins 500 millions d'euros les crédits de la mission « Enseignement scolaire ».",
    "pool": "PR",
@@ -3191,6 +3315,57 @@
      },
      "emise": "2026-11-05T08:04:19+01:00",
      "i80": null
+    }
+   },
+   "resolution": null
+  },
+  {
+   "id": "Q-2026-12-J-014",
+   "texte": "Le fait suivant est-il observé entre le 2026-10-27 et le 2026-12-10 ? Le Gouvernement dépose un amendement au projet de loi de finances pour 2027 qui augmente d'au moins 500 millions d'euros les crédits de la mission « Enseignement scolaire ».",
+   "pool": "PR",
+   "issues": [
+    "oui",
+    "non"
+   ],
+   "echeance": "2026-12-10",
+   "auteurs": {
+    "comparateur : 50 %": {
+     "p": {
+      "oui": 50.0,
+      "non": 50.0
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "ensemble direct": {
+     "p": {
+      "oui": 30.0,
+      "non": 70.0
+     },
+     "emise": "2026-12-01T08:10:15+01:00",
+     "i80": null
+    },
+    "réseau v0": {
+     "p": {
+      "oui": 20.1,
+      "non": 79.9
+     },
+     "emise": "2026-12-01T08:12:46+01:00",
+     "i80": [
+      19.4,
+      20.7
+     ]
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 20.2,
+      "non": 79.8
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      19.2,
+      21.3
+     ]
     }
    },
    "resolution": null
@@ -3317,7 +3492,15 @@
      "i80": null
     }
    },
-   "resolution": null
+   "resolution": {
+    "issue": "120-160 pb",
+    "date_fait": "2026-12-01"
+   },
+   "brier": {
+    "comparateur : 50 %": 0.6667,
+    "réseau v0": 0.0915,
+    "ensemble direct": 0.5124
+   }
   },
   {
    "id": "Q-2026-11-VE-POP-2026-11",
@@ -3361,7 +3544,15 @@
      "i80": null
     }
    },
-   "resolution": null
+   "resolution": {
+    "issue": "< 25 %",
+    "date_fait": "2026-12-01"
+   },
+   "brier": {
+    "comparateur : 50 %": 0.6667,
+    "réseau v0": 0.0062,
+    "ensemble direct": 0.0701
+   }
   },
   {
    "id": "Q-2026-11-VE-MOBIL-2026-11",
@@ -3405,7 +3596,15 @@
      "i80": null
     }
    },
-   "resolution": null
+   "resolution": {
+    "issue": "forte",
+    "date_fait": "2026-12-01"
+   },
+   "brier": {
+    "comparateur : 50 %": 0.6667,
+    "réseau v0": 0.5767,
+    "ensemble direct": 0.585
+   }
   },
   {
    "id": "Q-2026-11-VE-LYCEE-2026-11",
@@ -3449,7 +3648,15 @@
      "i80": null
     }
    },
-   "resolution": null
+   "resolution": {
+    "issue": "calme",
+    "date_fait": "2026-12-01"
+   },
+   "brier": {
+    "comparateur : 50 %": 0.6667,
+    "réseau v0": 0.5403,
+    "ensemble direct": 0.4088
+   }
   },
   {
    "id": "Q-2026-11-VE-SOND-2026-11",
@@ -3497,7 +3704,15 @@
      "i80": null
     }
    },
-   "resolution": null
+   "resolution": {
+    "issue": "gauche",
+    "date_fait": "2026-12-01"
+   },
+   "brier": {
+    "comparateur : 50 %": 0.75,
+    "réseau v0": 0.6345,
+    "ensemble direct": 0.7997
+   }
   },
   {
    "id": "Q-2026-11-VE-RN-2026-11",
@@ -3541,11 +3756,121 @@
      "i80": null
     }
    },
+   "resolution": {
+    "issue": "30-35 %",
+    "date_fait": "2026-12-01"
+   },
+   "brier": {
+    "comparateur : 50 %": 0.6667,
+    "réseau v0": 0.6066,
+    "ensemble direct": 0.3379
+   }
+  },
+  {
+   "id": "Q-2026-12-J-007",
+   "texte": "Le fait suivant est-il observé entre le 2026-10-20 et le 2026-12-15 ? Le Gouvernement engage sa responsabilité (article 49, alinéa 3) sur le projet de loi de financement de la sécurité sociale pour 2027 devant l'Assemblée nationale.",
+   "pool": "PR",
+   "issues": [
+    "oui",
+    "non"
+   ],
+   "echeance": "2026-12-15",
+   "auteurs": {
+    "comparateur : 50 %": {
+     "p": {
+      "oui": 50.0,
+      "non": 50.0
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "ensemble direct": {
+     "p": {
+      "oui": 24.0,
+      "non": 76.0
+     },
+     "emise": "2026-12-01T08:10:15+01:00",
+     "i80": null
+    },
+    "réseau v0": {
+     "p": {
+      "oui": 39.0,
+      "non": 61.0
+     },
+     "emise": "2026-12-01T08:12:46+01:00",
+     "i80": [
+      36.8,
+      41.2
+     ]
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 38.0,
+      "non": 62.0
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      36.1,
+      39.7
+     ]
+    }
+   },
+   "resolution": null
+  },
+  {
+   "id": "Q-2026-12-J-049",
+   "texte": "Le fait suivant est-il observé entre le 2026-11-15 et le 2026-12-15 ? La Commission européenne, dans son avis sur le projet de plan budgétaire 2027 de la France, juge celui-ci « non conforme » ou « présentant un risque de non-conformité » avec la recommandation au titre de la procédure de déficit excessif.",
+   "pool": "PR",
+   "issues": [
+    "oui",
+    "non"
+   ],
+   "echeance": "2026-12-15",
+   "auteurs": {
+    "comparateur : 50 %": {
+     "p": {
+      "oui": 50.0,
+      "non": 50.0
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "ensemble direct": {
+     "p": {
+      "oui": 35.0,
+      "non": 65.0
+     },
+     "emise": "2026-12-01T08:10:15+01:00",
+     "i80": null
+    },
+    "réseau v0": {
+     "p": {
+      "oui": 35.1,
+      "non": 64.9
+     },
+     "emise": "2026-12-01T08:12:46+01:00",
+     "i80": [
+      33.9,
+      36.3
+     ]
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 34.8,
+      "non": 65.2
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      32.4,
+      37.4
+     ]
+    }
+   },
    "resolution": null
   },
   {
    "id": "Q-EV-10",
-   "texte": "Reprise du mouvement lycéen après la Toussaint : le critère est-il rempli ? (fenêtre du 2026-11-02 au 2026-12-18)",
+   "texte": "Reprise du mouvement lycéen après la Toussaint : le critère est-il rempli ? (fenêtre du 2026-12-01 au 2026-12-18)",
    "pool": "P2b",
    "issues": [
     "oui",
@@ -3555,10 +3880,10 @@
    "auteurs": {
     "comparateur : taux de base": {
      "p": {
-      "oui": 25.0,
-      "non": 75.0
+      "oui": 10.1,
+      "non": 89.9
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -3566,27 +3891,38 @@
       "oui": 50.0,
       "non": 50.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "réseau v0": {
      "p": {
-      "oui": 61.7,
-      "non": 38.4
+      "oui": 16.0,
+      "non": 84.0
      },
-     "emise": "2026-11-02T10:03:53+01:00",
+     "emise": "2026-12-01T08:12:46+01:00",
      "i80": [
-      55.7,
-      67.4
+      12.0,
+      20.6
      ]
     },
     "ensemble direct": {
      "p": {
-      "oui": 50.0,
-      "non": 50.0
+      "oui": 15.0,
+      "non": 85.0
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 24.6,
+      "non": 75.4
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      21.1,
+      28.0
+     ]
     }
    },
    "resolution": null
@@ -3672,6 +4008,108 @@
    "resolution": null
   },
   {
+   "id": "Q-2026-12-J-004",
+   "texte": "Le fait suivant est-il observé entre le 2026-11-25 et le 2026-12-20 ? La commission mixte paritaire sur le projet de loi de finances pour 2027 aboutit à un texte commun.",
+   "pool": "PR",
+   "issues": [
+    "oui",
+    "non"
+   ],
+   "echeance": "2026-12-20",
+   "auteurs": {
+    "comparateur : 50 %": {
+     "p": {
+      "oui": 50.0,
+      "non": 50.0
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "ensemble direct": {
+     "p": {
+      "oui": 25.0,
+      "non": 75.0
+     },
+     "emise": "2026-12-01T08:10:15+01:00",
+     "i80": null
+    },
+    "réseau v0": {
+     "p": {
+      "oui": 31.4,
+      "non": 68.6
+     },
+     "emise": "2026-12-01T08:12:46+01:00",
+     "i80": [
+      27.1,
+      35.4
+     ]
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 32.1,
+      "non": 67.9
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      25.6,
+      39.3
+     ]
+    }
+   },
+   "resolution": null
+  },
+  {
+   "id": "Q-2026-12-J-005",
+   "texte": "Le fait suivant est-il observé entre le 2026-12-08 et le 2026-12-20 ? Le délai de 70 jours de l'article 47 de la Constitution expire sans adoption définitive du projet de loi de finances pour 2027 par le Parlement.",
+   "pool": "PR",
+   "issues": [
+    "oui",
+    "non"
+   ],
+   "echeance": "2026-12-20",
+   "auteurs": {
+    "comparateur : 50 %": {
+     "p": {
+      "oui": 50.0,
+      "non": 50.0
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "ensemble direct": {
+     "p": {
+      "oui": 78.0,
+      "non": 22.0
+     },
+     "emise": "2026-12-01T08:10:15+01:00",
+     "i80": null
+    },
+    "réseau v0": {
+     "p": {
+      "oui": 60.3,
+      "non": 39.7
+     },
+     "emise": "2026-12-01T08:12:46+01:00",
+     "i80": [
+      55.9,
+      64.4
+     ]
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 59.5,
+      "non": 40.5
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      50.9,
+      65.9
+     ]
+    }
+   },
+   "resolution": null
+  },
+  {
    "id": "Q-2026-11-J-001",
    "texte": "Le fait suivant est-il observé entre le 2026-10-20 et le 2026-12-23 ? Le Gouvernement engage sa responsabilité (article 49, alinéa 3) sur tout ou partie du projet de loi de finances pour 2027 devant l'Assemblée nationale.",
    "pool": "PR",
@@ -3712,8 +4150,59 @@
    "resolution": null
   },
   {
+   "id": "Q-2026-12-J-001",
+   "texte": "Le fait suivant est-il observé entre le 2026-10-20 et le 2026-12-23 ? Le Gouvernement engage sa responsabilité (article 49, alinéa 3) sur tout ou partie du projet de loi de finances pour 2027 devant l'Assemblée nationale.",
+   "pool": "PR",
+   "issues": [
+    "oui",
+    "non"
+   ],
+   "echeance": "2026-12-23",
+   "auteurs": {
+    "comparateur : 50 %": {
+     "p": {
+      "oui": 50.0,
+      "non": 50.0
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "ensemble direct": {
+     "p": {
+      "oui": 40.0,
+      "non": 60.0
+     },
+     "emise": "2026-12-01T08:10:15+01:00",
+     "i80": null
+    },
+    "réseau v0": {
+     "p": {
+      "oui": 43.1,
+      "non": 56.9
+     },
+     "emise": "2026-12-01T08:12:46+01:00",
+     "i80": [
+      40.4,
+      45.7
+     ]
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 41.8,
+      "non": 58.2
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      39.7,
+      43.9
+     ]
+    }
+   },
+   "resolution": null
+  },
+  {
    "id": "Q-EV-02",
-   "texte": "Pas de loi de finances pour 2027 au 31 décembre 2026 : le critère est-il rempli ? (fenêtre du 2026-11-01 au 2026-12-31)",
+   "texte": "Pas de loi de finances pour 2027 au 31 décembre 2026 : le critère est-il rempli ? (fenêtre du 2026-12-01 au 2026-12-31)",
    "pool": "P2b",
    "issues": [
     "oui",
@@ -3726,7 +4215,7 @@
       "oui": 50.0,
       "non": 50.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -3734,34 +4223,45 @@
       "oui": 50.0,
       "non": 50.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "réseau v0": {
      "p": {
-      "oui": 68.6,
-      "non": 31.4
+      "oui": 73.2,
+      "non": 26.8
      },
-     "emise": "2026-11-02T10:03:53+01:00",
+     "emise": "2026-12-01T08:12:46+01:00",
      "i80": [
-      66.7,
-      70.1
+      67.3,
+      78.8
      ]
     },
     "ensemble direct": {
      "p": {
-      "oui": 62.0,
-      "non": 38.0
+      "oui": 78.0,
+      "non": 22.0
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 72.2,
+      "non": 27.8
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      60.5,
+      80.9
+     ]
     }
    },
    "resolution": null
   },
   {
    "id": "Q-EV-49",
-   "texte": "Départ du ministre de l'Éducation nationale : le critère est-il rempli ? (fenêtre du 2026-11-01 au 2026-12-31)",
+   "texte": "Départ du ministre de l'Éducation nationale : le critère est-il rempli ? (fenêtre du 2026-12-01 au 2026-12-31)",
    "pool": "P2b",
    "issues": [
     "oui",
@@ -3771,10 +4271,10 @@
    "auteurs": {
     "comparateur : taux de base": {
      "p": {
-      "oui": 15.8,
-      "non": 84.2
+      "oui": 8.3,
+      "non": 91.7
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -3782,159 +4282,192 @@
       "oui": 50.0,
       "non": 50.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "réseau v0": {
      "p": {
-      "oui": 25.7,
-      "non": 74.3
+      "oui": 26.7,
+      "non": 73.3
      },
-     "emise": "2026-11-02T10:03:53+01:00",
+     "emise": "2026-12-01T08:12:46+01:00",
      "i80": [
-      22.0,
-      28.8
+      20.4,
+      32.1
      ]
-    },
-    "ensemble direct": {
-     "p": {
-      "oui": 20.0,
-      "non": 80.0
-     },
-     "emise": "2026-11-05T08:04:19+01:00",
-     "i80": null
-    }
-   },
-   "resolution": null
-  },
-  {
-   "id": "Q-EV-13",
-   "texte": "Grève massive dans la fonction publique : le critère est-il rempli ? (fenêtre du 2026-11-01 au 2026-12-31)",
-   "pool": "P2b",
-   "issues": [
-    "oui",
-    "non"
-   ],
-   "echeance": "2026-12-31",
-   "auteurs": {
-    "comparateur : taux de base": {
-     "p": {
-      "oui": 13.1,
-      "non": 86.9
-     },
-     "emise": "2026-11-01T08:01:01+01:00",
-     "i80": null
-    },
-    "comparateur : 50 %": {
-     "p": {
-      "oui": 50.0,
-      "non": 50.0
-     },
-     "emise": "2026-11-01T08:01:01+01:00",
-     "i80": null
-    },
-    "réseau v0": {
-     "p": {
-      "oui": 24.9,
-      "non": 75.1
-     },
-     "emise": "2026-11-02T10:03:53+01:00",
-     "i80": [
-      21.1,
-      28.8
-     ]
-    },
-    "ensemble direct": {
-     "p": {
-      "oui": 35.0,
-      "non": 65.0
-     },
-     "emise": "2026-11-05T08:04:19+01:00",
-     "i80": null
-    }
-   },
-   "resolution": null
-  },
-  {
-   "id": "Q-EV-15",
-   "texte": "Censure du gouvernement avant fin 2026 : le critère est-il rempli ? (fenêtre du 2026-11-01 au 2026-12-31)",
-   "pool": "P2b",
-   "issues": [
-    "oui",
-    "non"
-   ],
-   "echeance": "2026-12-31",
-   "auteurs": {
-    "comparateur : taux de base": {
-     "p": {
-      "oui": 17.6,
-      "non": 82.4
-     },
-     "emise": "2026-11-01T08:01:01+01:00",
-     "i80": null
-    },
-    "comparateur : 50 %": {
-     "p": {
-      "oui": 50.0,
-      "non": 50.0
-     },
-     "emise": "2026-11-01T08:01:01+01:00",
-     "i80": null
-    },
-    "réseau v0": {
-     "p": {
-      "oui": 26.9,
-      "non": 73.1
-     },
-     "emise": "2026-11-02T10:03:53+01:00",
-     "i80": [
-      21.7,
-      31.6
-     ]
-    },
-    "ensemble direct": {
-     "p": {
-      "oui": 22.0,
-      "non": 78.0
-     },
-     "emise": "2026-11-05T08:04:19+01:00",
-     "i80": null
-    }
-   },
-   "resolution": null
-  },
-  {
-   "id": "Q-EV-C3a",
-   "texte": "Accord sur le cadre financier européen avant fin 2026 : le critère est-il rempli ? (fenêtre du 2026-11-01 au 2026-12-31)",
-   "pool": "P2b",
-   "issues": [
-    "oui",
-    "non"
-   ],
-   "echeance": "2026-12-31",
-   "auteurs": {
-    "comparateur : taux de base": {
-     "p": {
-      "oui": 23.9,
-      "non": 76.1
-     },
-     "emise": "2026-11-01T08:01:01+01:00",
-     "i80": null
-    },
-    "comparateur : 50 %": {
-     "p": {
-      "oui": 50.0,
-      "non": 50.0
-     },
-     "emise": "2026-11-01T08:01:01+01:00",
-     "i80": null
     },
     "ensemble direct": {
      "p": {
       "oui": 15.0,
       "non": 85.0
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
+     "i80": null
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 16.2,
+      "non": 83.8
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      14.2,
+      18.1
+     ]
+    }
+   },
+   "resolution": null
+  },
+  {
+   "id": "Q-EV-13",
+   "texte": "Grève massive dans la fonction publique : le critère est-il rempli ? (fenêtre du 2026-12-01 au 2026-12-31)",
+   "pool": "P2b",
+   "issues": [
+    "oui",
+    "non"
+   ],
+   "echeance": "2026-12-31",
+   "auteurs": {
+    "comparateur : taux de base": {
+     "p": {
+      "oui": 6.8,
+      "non": 93.2
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "comparateur : 50 %": {
+     "p": {
+      "oui": 50.0,
+      "non": 50.0
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "réseau v0": {
+     "p": {
+      "oui": 15.8,
+      "non": 84.2
+     },
+     "emise": "2026-12-01T08:12:46+01:00",
+     "i80": [
+      12.7,
+      19.2
+     ]
+    },
+    "ensemble direct": {
+     "p": {
+      "oui": 4.0,
+      "non": 96.0
+     },
+     "emise": "2026-12-01T08:10:15+01:00",
+     "i80": null
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 18.1,
+      "non": 81.9
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      15.1,
+      20.9
+     ]
+    }
+   },
+   "resolution": null
+  },
+  {
+   "id": "Q-EV-15",
+   "texte": "Censure du gouvernement avant fin 2026 : le critère est-il rempli ? (fenêtre du 2026-12-01 au 2026-12-31)",
+   "pool": "P2b",
+   "issues": [
+    "oui",
+    "non"
+   ],
+   "echeance": "2026-12-31",
+   "auteurs": {
+    "comparateur : taux de base": {
+     "p": {
+      "oui": 9.2,
+      "non": 90.8
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "comparateur : 50 %": {
+     "p": {
+      "oui": 50.0,
+      "non": 50.0
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "réseau v0": {
+     "p": {
+      "oui": 30.2,
+      "non": 69.8
+     },
+     "emise": "2026-12-01T08:12:46+01:00",
+     "i80": [
+      22.8,
+      37.2
+     ]
+    },
+    "ensemble direct": {
+     "p": {
+      "oui": 14.0,
+      "non": 86.0
+     },
+     "emise": "2026-12-01T08:10:15+01:00",
+     "i80": null
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 26.7,
+      "non": 73.3
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      20.7,
+      32.4
+     ]
+    }
+   },
+   "resolution": null
+  },
+  {
+   "id": "Q-EV-C3a",
+   "texte": "Accord sur le cadre financier européen avant fin 2026 : le critère est-il rempli ? (fenêtre du 2026-12-01 au 2026-12-31)",
+   "pool": "P2b",
+   "issues": [
+    "oui",
+    "non"
+   ],
+   "echeance": "2026-12-31",
+   "auteurs": {
+    "comparateur : taux de base": {
+     "p": {
+      "oui": 12.8,
+      "non": 87.2
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "comparateur : 50 %": {
+     "p": {
+      "oui": 50.0,
+      "non": 50.0
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "ensemble direct": {
+     "p": {
+      "oui": 6.0,
+      "non": 94.0
+     },
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
     }
    },
@@ -3957,7 +4490,7 @@
       "soutien à un autre candidat": 20.0,
       "autre ou vote non tenu": 10.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -3966,36 +4499,48 @@
       "soutien à un autre candidat": 33.3,
       "autre ou vote non tenu": 33.3
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "réseau v0": {
      "p": {
-      "candidature autonome": 48.5,
-      "soutien à un autre candidat": 41.7,
-      "autre ou vote non tenu": 9.8
+      "candidature autonome": 45.7,
+      "soutien à un autre candidat": 44.5,
+      "autre ou vote non tenu": 9.9
      },
-     "emise": "2026-11-02T10:03:53+01:00",
+     "emise": "2026-12-01T08:12:46+01:00",
      "i80": [
-      43.3,
-      53.1
+      39.6,
+      51.5
      ]
     },
     "ensemble direct": {
      "p": {
-      "candidature autonome": 50.0,
-      "soutien à un autre candidat": 38.0,
-      "autre ou vote non tenu": 12.0
+      "candidature autonome": 48.0,
+      "soutien à un autre candidat": 42.0,
+      "autre ou vote non tenu": 10.0
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "candidature autonome": 46.2,
+      "soutien à un autre candidat": 44.4,
+      "autre ou vote non tenu": 9.4
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      36.0,
+      56.1
+     ]
     }
    },
    "resolution": null
   },
   {
    "id": "Q-EV-30",
-   "texte": "Chambre des représentants aux démocrates : le critère est-il rempli ? (fenêtre du 2026-11-01 au 2026-12-31)",
+   "texte": "Chambre des représentants aux démocrates : le critère est-il rempli ? (fenêtre du 2026-12-01 au 2026-12-31)",
    "pool": "P2e",
    "issues": [
     "oui",
@@ -4008,7 +4553,7 @@
       "oui": 58.3,
       "non": 41.7
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -4016,15 +4561,15 @@
       "oui": 50.0,
       "non": 50.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "ensemble direct": {
      "p": {
-      "oui": 82.0,
-      "non": 18.0
+      "oui": 97.0,
+      "non": 3.0
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
     }
    },
@@ -4148,7 +4693,15 @@
      "i80": null
     }
    },
-   "resolution": null
+   "resolution": {
+    "issue": "oui",
+    "date_fait": "2026-10-24"
+   },
+   "brier": {
+    "comparateur : 50 %": 0.5,
+    "réseau v0": 0.8581,
+    "ensemble direct": 0.18
+   }
   },
   {
    "id": "Q-2026-11-J-012",
@@ -4272,7 +4825,7 @@
   },
   {
    "id": "Q-CJ-03",
-   "texte": "Censure avant fin 2026 et départ du ministre de l'Éducation nationale : les deux critères sont-ils remplis, chacun dans sa fenêtre ? (Censure du gouvernement avant fin 2026, du 2026-11-01 au 2026-12-31 ; Départ du ministre de l'Éducation nationale, du 2026-11-01 au 2026-12-31)",
+   "texte": "Censure avant fin 2026 et départ du ministre de l'Éducation nationale : les deux critères sont-ils remplis, chacun dans sa fenêtre ? (Censure du gouvernement avant fin 2026, du 2026-12-01 au 2026-12-31 ; Départ du ministre de l'Éducation nationale, du 2026-12-01 au 2026-12-31)",
    "pool": "P2c",
    "issues": [
     "oui",
@@ -4282,10 +4835,10 @@
    "auteurs": {
     "comparateur : taux de base": {
      "p": {
-      "oui": 2.8,
-      "non": 97.2
+      "oui": 0.8,
+      "non": 99.2
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -4293,34 +4846,1559 @@
       "oui": 50.0,
       "non": 50.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "réseau v0": {
      "p": {
-      "oui": 19.0,
-      "non": 81.0
+      "oui": 21.1,
+      "non": 78.9
      },
-     "emise": "2026-11-02T10:03:53+01:00",
+     "emise": "2026-12-01T08:12:46+01:00",
      "i80": [
-      14.8,
-      23.0
+      15.0,
+      26.8
      ]
     },
     "ensemble direct": {
      "p": {
-      "oui": 14.0,
-      "non": 86.0
+      "oui": 12.0,
+      "non": 88.0
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
+     "i80": null
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 8.1,
+      "non": 91.9
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      6.4,
+      9.8
+     ]
+    }
+   },
+   "resolution": null
+  },
+  {
+   "id": "Q-EV-01-2026-12",
+   "texte": "Dégradation de la note souveraine : le critère est-il rempli entre le 2026-12-01 et le 2026-12-31 ?",
+   "pool": "P2b",
+   "issues": [
+    "oui",
+    "non"
+   ],
+   "echeance": "2026-12-31",
+   "auteurs": {
+    "comparateur : taux de base": {
+     "p": {
+      "oui": 1.3,
+      "non": 98.7
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "comparateur : 50 %": {
+     "p": {
+      "oui": 50.0,
+      "non": 50.0
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "ensemble direct": {
+     "p": {
+      "oui": 4.0,
+      "non": 96.0
+     },
+     "emise": "2026-12-01T08:10:15+01:00",
+     "i80": null
+    },
+    "réseau v0": {
+     "p": {
+      "oui": 27.1,
+      "non": 72.9
+     },
+     "emise": "2026-12-01T08:12:46+01:00",
+     "i80": [
+      24.6,
+      29.5
+     ]
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 18.2,
+      "non": 81.8
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      15.6,
+      21.2
+     ]
+    }
+   },
+   "resolution": null
+  },
+  {
+   "id": "Q-EV-04-2026-12",
+   "texte": "Durcissement de la procédure de déficit excessif : le critère est-il rempli entre le 2026-12-01 et le 2026-12-31 ?",
+   "pool": "P2b",
+   "issues": [
+    "oui",
+    "non"
+   ],
+   "echeance": "2026-12-31",
+   "auteurs": {
+    "comparateur : taux de base": {
+     "p": {
+      "oui": 0.6,
+      "non": 99.4
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "comparateur : 50 %": {
+     "p": {
+      "oui": 50.0,
+      "non": 50.0
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "ensemble direct": {
+     "p": {
+      "oui": 1.0,
+      "non": 99.0
+     },
+     "emise": "2026-12-01T08:10:15+01:00",
+     "i80": null
+    },
+    "réseau v0": {
+     "p": {
+      "oui": 2.7,
+      "non": 97.3
+     },
+     "emise": "2026-12-01T08:12:46+01:00",
+     "i80": [
+      2.6,
+      2.8
+     ]
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 2.6,
+      "non": 97.4
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      1.4,
+      3.7
+     ]
+    }
+   },
+   "resolution": null
+  },
+  {
+   "id": "Q-EV-07-2026-12",
+   "texte": "Cyberattaque majeure contre un service essentiel : le critère est-il rempli entre le 2026-12-01 et le 2026-12-31 ?",
+   "pool": "P2b",
+   "issues": [
+    "oui",
+    "non"
+   ],
+   "echeance": "2026-12-31",
+   "auteurs": {
+    "comparateur : taux de base": {
+     "p": {
+      "oui": 0.1,
+      "non": 99.9
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "comparateur : 50 %": {
+     "p": {
+      "oui": 50.0,
+      "non": 50.0
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "ensemble direct": {
+     "p": {
+      "oui": 1.0,
+      "non": 99.0
+     },
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
     }
    },
    "resolution": null
   },
   {
+   "id": "Q-EV-08-2026-12",
+   "texte": "Ingérence étrangère visant la présidentielle : le critère est-il rempli entre le 2026-12-01 et le 2026-12-31 ?",
+   "pool": "P2b",
+   "issues": [
+    "oui",
+    "non"
+   ],
+   "echeance": "2026-12-31",
+   "auteurs": {
+    "comparateur : taux de base": {
+     "p": {
+      "oui": 3.7,
+      "non": 96.3
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "comparateur : 50 %": {
+     "p": {
+      "oui": 50.0,
+      "non": 50.0
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "ensemble direct": {
+     "p": {
+      "oui": 5.0,
+      "non": 95.0
+     },
+     "emise": "2026-12-01T08:10:15+01:00",
+     "i80": null
+    }
+   },
+   "resolution": null
+  },
+  {
+   "id": "Q-EV-47-2026-12",
+   "texte": "Nouvelle journée lycéenne à plus de 1 000 établissements : le critère est-il rempli entre le 2026-12-01 et le 2026-12-31 ?",
+   "pool": "P2b",
+   "issues": [
+    "oui",
+    "non"
+   ],
+   "echeance": "2026-12-31",
+   "auteurs": {
+    "comparateur : taux de base": {
+     "p": {
+      "oui": 1.2,
+      "non": 98.8
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "comparateur : 50 %": {
+     "p": {
+      "oui": 50.0,
+      "non": 50.0
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "ensemble direct": {
+     "p": {
+      "oui": 3.0,
+      "non": 97.0
+     },
+     "emise": "2026-12-01T08:10:15+01:00",
+     "i80": null
+    },
+    "réseau v0": {
+     "p": {
+      "oui": 2.4,
+      "non": 97.6
+     },
+     "emise": "2026-12-01T08:12:46+01:00",
+     "i80": [
+      1.2,
+      3.7
+     ]
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 7.8,
+      "non": 92.2
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      5.9,
+      9.9
+     ]
+    }
+   },
+   "resolution": null
+  },
+  {
+   "id": "Q-EV-16a-2026-12",
+   "texte": "Dissolution avant le second tour : le critère est-il rempli entre le 2026-12-01 et le 2026-12-31 ?",
+   "pool": "P2b",
+   "issues": [
+    "oui",
+    "non"
+   ],
+   "echeance": "2026-12-31",
+   "auteurs": {
+    "comparateur : taux de base": {
+     "p": {
+      "oui": 0.7,
+      "non": 99.3
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "comparateur : 50 %": {
+     "p": {
+      "oui": 50.0,
+      "non": 50.0
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "ensemble direct": {
+     "p": {
+      "oui": 1.5,
+      "non": 98.5
+     },
+     "emise": "2026-12-01T08:10:15+01:00",
+     "i80": null
+    },
+    "réseau v0": {
+     "p": {
+      "oui": 1.3,
+      "non": 98.7
+     },
+     "emise": "2026-12-01T08:12:46+01:00",
+     "i80": [
+      0.8,
+      1.9
+     ]
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 3.1,
+      "non": 96.9
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      2.4,
+      4.0
+     ]
+    }
+   },
+   "resolution": null
+  },
+  {
+   "id": "Q-EV-C2-2026-12",
+   "texte": "Crise d'ordre public grave outre-mer : le critère est-il rempli entre le 2026-12-01 et le 2026-12-31 ?",
+   "pool": "P2b",
+   "issues": [
+    "oui",
+    "non"
+   ],
+   "echeance": "2026-12-31",
+   "auteurs": {
+    "comparateur : taux de base": {
+     "p": {
+      "oui": 0.9,
+      "non": 99.1
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "comparateur : 50 %": {
+     "p": {
+      "oui": 50.0,
+      "non": 50.0
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "ensemble direct": {
+     "p": {
+      "oui": 3.0,
+      "non": 97.0
+     },
+     "emise": "2026-12-01T08:10:15+01:00",
+     "i80": null
+    }
+   },
+   "resolution": null
+  },
+  {
+   "id": "Q-EV-42-2026-12",
+   "texte": "Baisse générale du prix des carburants : le critère est-il rempli entre le 2026-12-01 et le 2026-12-31 ?",
+   "pool": "P2b",
+   "issues": [
+    "oui",
+    "non"
+   ],
+   "echeance": "2026-12-31",
+   "auteurs": {
+    "comparateur : taux de base": {
+     "p": {
+      "oui": 2.7,
+      "non": 97.3
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "comparateur : 50 %": {
+     "p": {
+      "oui": 50.0,
+      "non": 50.0
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "ensemble direct": {
+     "p": {
+      "oui": 4.0,
+      "non": 96.0
+     },
+     "emise": "2026-12-01T08:10:15+01:00",
+     "i80": null
+    }
+   },
+   "resolution": null
+  },
+  {
+   "id": "Q-EV-29-2026-12",
+   "texte": "Militaires français en Ukraine : le critère est-il rempli entre le 2026-12-01 et le 2026-12-31 ?",
+   "pool": "P2b",
+   "issues": [
+    "oui",
+    "non"
+   ],
+   "echeance": "2026-12-31",
+   "auteurs": {
+    "comparateur : taux de base": {
+     "p": {
+      "oui": 0.7,
+      "non": 99.3
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "comparateur : 50 %": {
+     "p": {
+      "oui": 50.0,
+      "non": 50.0
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "ensemble direct": {
+     "p": {
+      "oui": 1.0,
+      "non": 99.0
+     },
+     "emise": "2026-12-01T08:10:15+01:00",
+     "i80": null
+    }
+   },
+   "resolution": null
+  },
+  {
+   "id": "Q-EV-46-2026-12",
+   "texte": "Achats ciblés de la BCE (TPI ou OMT) pour la France : le critère est-il rempli entre le 2026-12-01 et le 2026-12-31 ?",
+   "pool": "P2b",
+   "issues": [
+    "oui",
+    "non"
+   ],
+   "echeance": "2026-12-31",
+   "auteurs": {
+    "comparateur : taux de base": {
+     "p": {
+      "oui": 0.2,
+      "non": 99.8
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "comparateur : 50 %": {
+     "p": {
+      "oui": 50.0,
+      "non": 50.0
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "ensemble direct": {
+     "p": {
+      "oui": 1.0,
+      "non": 99.0
+     },
+     "emise": "2026-12-01T08:10:15+01:00",
+     "i80": null
+    },
+    "réseau v0": {
+     "p": {
+      "oui": 0.5,
+      "non": 99.5
+     },
+     "emise": "2026-12-01T08:12:46+01:00",
+     "i80": [
+      0.4,
+      0.9
+     ]
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 0.6,
+      "non": 99.4
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      0.4,
+      1.1
+     ]
+    }
+   },
+   "resolution": null
+  },
+  {
+   "id": "Q-EV-28-2026-12",
+   "texte": "Cessez-le-feu en Ukraine : le critère est-il rempli entre le 2026-12-01 et le 2026-12-31 ?",
+   "pool": "P2e",
+   "issues": [
+    "oui",
+    "non"
+   ],
+   "echeance": "2026-12-31",
+   "auteurs": {
+    "comparateur : taux de base": {
+     "p": {
+      "oui": 1.9,
+      "non": 98.1
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "comparateur : 50 %": {
+     "p": {
+      "oui": 50.0,
+      "non": 50.0
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "ensemble direct": {
+     "p": {
+      "oui": 4.0,
+      "non": 96.0
+     },
+     "emise": "2026-12-01T08:10:15+01:00",
+     "i80": null
+    }
+   },
+   "resolution": null
+  },
+  {
+   "id": "Q-EV-32-2026-12",
+   "texte": "Restrictions chinoises sur les terres rares visant l'UE : le critère est-il rempli entre le 2026-12-01 et le 2026-12-31 ?",
+   "pool": "P2e",
+   "issues": [
+    "oui",
+    "non"
+   ],
+   "echeance": "2026-12-31",
+   "auteurs": {
+    "comparateur : taux de base": {
+     "p": {
+      "oui": 4.4,
+      "non": 95.6
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "comparateur : 50 %": {
+     "p": {
+      "oui": 50.0,
+      "non": 50.0
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "ensemble direct": {
+     "p": {
+      "oui": 3.0,
+      "non": 97.0
+     },
+     "emise": "2026-12-01T08:10:15+01:00",
+     "i80": null
+    }
+   },
+   "resolution": null
+  },
+  {
+   "id": "Q-EV-33-2026-12",
+   "texte": "Suspension de l'accord UE-Israël : le critère est-il rempli entre le 2026-12-01 et le 2026-12-31 ?",
+   "pool": "P2e",
+   "issues": [
+    "oui",
+    "non"
+   ],
+   "echeance": "2026-12-31",
+   "auteurs": {
+    "comparateur : taux de base": {
+     "p": {
+      "oui": 0.2,
+      "non": 99.8
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "comparateur : 50 %": {
+     "p": {
+      "oui": 50.0,
+      "non": 50.0
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "ensemble direct": {
+     "p": {
+      "oui": 2.0,
+      "non": 98.0
+     },
+     "emise": "2026-12-01T08:10:15+01:00",
+     "i80": null
+    }
+   },
+   "resolution": null
+  },
+  {
+   "id": "Q-EV-50-2026-12",
+   "texte": "Fin des fonctions du Premier ministre : le critère est-il rempli entre le 2026-12-01 et le 2026-12-31 ?",
+   "pool": "P2b",
+   "issues": [
+    "oui",
+    "non"
+   ],
+   "echeance": "2026-12-31",
+   "auteurs": {
+    "comparateur : taux de base": {
+     "p": {
+      "oui": 3.6,
+      "non": 96.4
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "comparateur : 50 %": {
+     "p": {
+      "oui": 50.0,
+      "non": 50.0
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "ensemble direct": {
+     "p": {
+      "oui": 14.0,
+      "non": 86.0
+     },
+     "emise": "2026-12-01T08:10:15+01:00",
+     "i80": null
+    },
+    "réseau v0": {
+     "p": {
+      "oui": 30.8,
+      "non": 69.2
+     },
+     "emise": "2026-12-01T08:12:46+01:00",
+     "i80": [
+      22.2,
+      38.1
+     ]
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 15.1,
+      "non": 84.9
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      11.6,
+      18.5
+     ]
+    }
+   },
+   "resolution": null
+  },
+  {
+   "id": "Q-EV-51-2026-12",
+   "texte": "Journée ou nuit à plus de 1 000 interpellations : le critère est-il rempli entre le 2026-12-01 et le 2026-12-31 ?",
+   "pool": "P2b",
+   "issues": [
+    "oui",
+    "non"
+   ],
+   "echeance": "2026-12-31",
+   "auteurs": {
+    "comparateur : taux de base": {
+     "p": {
+      "oui": 0.8,
+      "non": 99.2
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "comparateur : 50 %": {
+     "p": {
+      "oui": 50.0,
+      "non": 50.0
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "ensemble direct": {
+     "p": {
+      "oui": 5.0,
+      "non": 95.0
+     },
+     "emise": "2026-12-01T08:10:15+01:00",
+     "i80": null
+    },
+    "réseau v0": {
+     "p": {
+      "oui": 17.6,
+      "non": 82.4
+     },
+     "emise": "2026-12-01T08:12:46+01:00",
+     "i80": [
+      15.4,
+      19.8
+     ]
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 17.3,
+      "non": 82.7
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      15.1,
+      19.6
+     ]
+    }
+   },
+   "resolution": null
+  },
+  {
+   "id": "Q-EV-14b-2026-12",
+   "texte": "Mobilisation agricole d'ampleur : le critère est-il rempli entre le 2026-12-01 et le 2026-12-31 ?",
+   "pool": "P2b",
+   "issues": [
+    "oui",
+    "non"
+   ],
+   "echeance": "2026-12-31",
+   "auteurs": {
+    "comparateur : taux de base": {
+     "p": {
+      "oui": 3.5,
+      "non": 96.5
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "comparateur : 50 %": {
+     "p": {
+      "oui": 50.0,
+      "non": 50.0
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "ensemble direct": {
+     "p": {
+      "oui": 15.0,
+      "non": 85.0
+     },
+     "emise": "2026-12-01T08:10:15+01:00",
+     "i80": null
+    },
+    "réseau v0": {
+     "p": {
+      "oui": 41.0,
+      "non": 59.0
+     },
+     "emise": "2026-12-01T08:12:46+01:00",
+     "i80": [
+      41.0,
+      41.0
+     ]
+    }
+   },
+   "resolution": null
+  },
+  {
+   "id": "Q-EV-52-2026-12",
+   "texte": "Journée de mobilisation significative (horizon 30 jours) : le critère est-il rempli entre le 2026-12-01 et le 2026-12-31 ?",
+   "pool": "P2b",
+   "issues": [
+    "oui",
+    "non"
+   ],
+   "echeance": "2026-12-31",
+   "auteurs": {
+    "comparateur : taux de base": {
+     "p": {
+      "oui": 6.7,
+      "non": 93.3
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "comparateur : 50 %": {
+     "p": {
+      "oui": 50.0,
+      "non": 50.0
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "ensemble direct": {
+     "p": {
+      "oui": 25.0,
+      "non": 75.0
+     },
+     "emise": "2026-12-01T08:10:15+01:00",
+     "i80": null
+    },
+    "réseau v0": {
+     "p": {
+      "oui": 65.0,
+      "non": 35.0
+     },
+     "emise": "2026-12-01T08:12:46+01:00",
+     "i80": [
+      53.7,
+      75.4
+     ]
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 67.5,
+      "non": 32.5
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      59.9,
+      75.1
+     ]
+    }
+   },
+   "resolution": null
+  },
+  {
+   "id": "Q-2026-12-J-002",
+   "texte": "Le fait suivant est-il observé entre le 2026-10-20 et le 2026-12-31 ? Une motion de censure déposée à l'Assemblée nationale compte parmi ses signataires le président du groupe Socialistes et apparentés.",
+   "pool": "PR",
+   "issues": [
+    "oui",
+    "non"
+   ],
+   "echeance": "2026-12-31",
+   "auteurs": {
+    "comparateur : 50 %": {
+     "p": {
+      "oui": 50.0,
+      "non": 50.0
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "ensemble direct": {
+     "p": {
+      "oui": 22.0,
+      "non": 78.0
+     },
+     "emise": "2026-12-01T08:10:15+01:00",
+     "i80": null
+    },
+    "réseau v0": {
+     "p": {
+      "oui": 40.0,
+      "non": 60.0
+     },
+     "emise": "2026-12-01T08:12:46+01:00",
+     "i80": [
+      36.3,
+      43.5
+     ]
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 38.2,
+      "non": 61.8
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      35.2,
+      41.1
+     ]
+    }
+   },
+   "resolution": null
+  },
+  {
+   "id": "Q-2026-12-J-006",
+   "texte": "Le fait suivant est-il observé entre le 2026-12-01 et le 2026-12-31 ? Le Gouvernement dépose au Parlement un projet de loi spéciale autorisant la perception des impôts existants (article 45 de la LOLF).",
+   "pool": "PR",
+   "issues": [
+    "oui",
+    "non"
+   ],
+   "echeance": "2026-12-31",
+   "auteurs": {
+    "comparateur : 50 %": {
+     "p": {
+      "oui": 50.0,
+      "non": 50.0
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "ensemble direct": {
+     "p": {
+      "oui": 35.0,
+      "non": 65.0
+     },
+     "emise": "2026-12-01T08:10:15+01:00",
+     "i80": null
+    },
+    "réseau v0": {
+     "p": {
+      "oui": 69.6,
+      "non": 30.4
+     },
+     "emise": "2026-12-01T08:12:46+01:00",
+     "i80": [
+      64.5,
+      74.5
+     ]
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 68.7,
+      "non": 31.3
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      58.6,
+      76.3
+     ]
+    }
+   },
+   "resolution": null
+  },
+  {
+   "id": "Q-2026-12-J-012",
+   "texte": "Le fait suivant est-il observé entre le 2026-10-20 et le 2026-12-31 ? Une motion de censure est déposée à l'Assemblée nationale dans les 7 jours suivant une journée chiffrée par le ministère de l'Intérieur à au moins 200 000 manifestants.",
+   "pool": "PR",
+   "issues": [
+    "oui",
+    "non"
+   ],
+   "echeance": "2026-12-31",
+   "auteurs": {
+    "comparateur : 50 %": {
+     "p": {
+      "oui": 50.0,
+      "non": 50.0
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "ensemble direct": {
+     "p": {
+      "oui": 18.0,
+      "non": 82.0
+     },
+     "emise": "2026-12-01T08:10:15+01:00",
+     "i80": null
+    },
+    "réseau v0": {
+     "p": {
+      "oui": 26.4,
+      "non": 73.6
+     },
+     "emise": "2026-12-01T08:12:46+01:00",
+     "i80": [
+      24.8,
+      28.0
+     ]
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 25.6,
+      "non": 74.4
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      24.3,
+      26.9
+     ]
+    }
+   },
+   "resolution": null
+  },
+  {
+   "id": "Q-2026-12-J-016",
+   "texte": "Le fait suivant est-il observé entre le 2026-10-20 et le 2026-12-31 ? Une motion de censure recueille entre 260 et 288 voix à l'Assemblée nationale.",
+   "pool": "PR",
+   "issues": [
+    "oui",
+    "non"
+   ],
+   "echeance": "2026-12-31",
+   "auteurs": {
+    "comparateur : 50 %": {
+     "p": {
+      "oui": 50.0,
+      "non": 50.0
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "ensemble direct": {
+     "p": {
+      "oui": 17.0,
+      "non": 83.0
+     },
+     "emise": "2026-12-01T08:10:15+01:00",
+     "i80": null
+    },
+    "réseau v0": {
+     "p": {
+      "oui": 30.6,
+      "non": 69.4
+     },
+     "emise": "2026-12-01T08:12:46+01:00",
+     "i80": [
+      30.5,
+      30.8
+     ]
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 30.7,
+      "non": 69.3
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      30.6,
+      30.8
+     ]
+    }
+   },
+   "resolution": null
+  },
+  {
+   "id": "Q-2026-12-J-019",
+   "texte": "Le fait suivant est-il observé entre le 2026-10-20 et le 2026-12-31 ? Au moins 10 députés du groupe Droite républicaine votent pour une même motion de censure.",
+   "pool": "PR",
+   "issues": [
+    "oui",
+    "non"
+   ],
+   "echeance": "2026-12-31",
+   "auteurs": {
+    "comparateur : 50 %": {
+     "p": {
+      "oui": 50.0,
+      "non": 50.0
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "ensemble direct": {
+     "p": {
+      "oui": 6.0,
+      "non": 94.0
+     },
+     "emise": "2026-12-01T08:10:15+01:00",
+     "i80": null
+    },
+    "réseau v0": {
+     "p": {
+      "oui": 11.1,
+      "non": 88.9
+     },
+     "emise": "2026-12-01T08:12:46+01:00",
+     "i80": [
+      9.1,
+      13.0
+     ]
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 10.1,
+      "non": 89.9
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      8.6,
+      11.7
+     ]
+    }
+   },
+   "resolution": null
+  },
+  {
+   "id": "Q-2026-12-VE-ECART-2026-12",
+   "texte": "Écart OAT-Bund 10 ans (moyenne du mois) : état pour le mois 2026-12 (moyenne mensuelle de l'écart (série BCE collectée)).",
+   "pool": "PR",
+   "issues": [
+    "< 120 pb",
+    "120-160 pb",
+    "> 160 pb"
+   ],
+   "echeance": "2027-01-15",
+   "auteurs": {
+    "comparateur : 50 %": {
+     "p": {
+      "< 120 pb": 33.3,
+      "120-160 pb": 33.3,
+      "> 160 pb": 33.3
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "ensemble direct": {
+     "p": {
+      "< 120 pb": 6.0,
+      "120-160 pb": 86.0,
+      "> 160 pb": 8.0
+     },
+     "emise": "2026-12-01T08:10:15+01:00",
+     "i80": null
+    },
+    "réseau v0": {
+     "p": {
+      "< 120 pb": 18.0,
+      "120-160 pb": 75.4,
+      "> 160 pb": 6.6
+     },
+     "emise": "2026-12-01T08:12:46+01:00",
+     "i80": [
+      14.3,
+      22.4
+     ]
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "< 120 pb": 9.2,
+      "120-160 pb": 81.7,
+      "> 160 pb": 9.1
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      5.3,
+      12.8
+     ]
+    }
+   },
+   "resolution": null
+  },
+  {
+   "id": "Q-2026-12-VE-POP-2026-12",
+   "texte": "Popularité du président de la République : état pour le mois 2026-12 (part de satisfaits dans le baromètre mensuel de référence (data/etat/popularite.jsonl)).",
+   "pool": "PR",
+   "issues": [
+    "< 25 %",
+    "25-35 %",
+    "> 35 %"
+   ],
+   "echeance": "2027-01-15",
+   "auteurs": {
+    "comparateur : 50 %": {
+     "p": {
+      "< 25 %": 33.3,
+      "25-35 %": 33.3,
+      "> 35 %": 33.3
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "ensemble direct": {
+     "p": {
+      "< 25 %": 90.0,
+      "25-35 %": 9.0,
+      "> 35 %": 1.0
+     },
+     "emise": "2026-12-01T08:10:15+01:00",
+     "i80": null
+    },
+    "réseau v0": {
+     "p": {
+      "< 25 %": 93.8,
+      "25-35 %": 3.5,
+      "> 35 %": 2.6
+     },
+     "emise": "2026-12-01T08:12:46+01:00",
+     "i80": [
+      92.2,
+      95.2
+     ]
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "< 25 %": 96.2,
+      "25-35 %": 3.6,
+      "> 35 %": 0.2
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      94.4,
+      97.8
+     ]
+    }
+   },
+   "resolution": null
+  },
+  {
+   "id": "Q-2026-12-VE-MOBIL-2026-12",
+   "texte": "Mobilisation sociale (manifestants) : état pour le mois 2026-12 (plus haut chiffre du ministère de l'Intérieur pour une journée du mois : calme sous 200 000, modérée de 200 000 à 500 000, forte au-delà de 500 000).",
+   "pool": "PR",
+   "issues": [
+    "calme",
+    "modérée",
+    "forte"
+   ],
+   "echeance": "2027-01-15",
+   "auteurs": {
+    "comparateur : 50 %": {
+     "p": {
+      "calme": 33.3,
+      "modérée": 33.3,
+      "forte": 33.3
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "ensemble direct": {
+     "p": {
+      "calme": 77.2,
+      "modérée": 19.8,
+      "forte": 3.0
+     },
+     "emise": "2026-12-01T08:10:15+01:00",
+     "i80": null
+    },
+    "réseau v0": {
+     "p": {
+      "calme": 35.8,
+      "modérée": 44.5,
+      "forte": 19.7
+     },
+     "emise": "2026-12-01T08:12:46+01:00",
+     "i80": [
+      23.8,
+      46.4
+     ]
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "calme": 34.2,
+      "modérée": 39.9,
+      "forte": 25.9
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      25.8,
+      43.1
+     ]
+    }
+   },
+   "resolution": null
+  },
+  {
+   "id": "Q-2026-12-VE-LYCEE-2026-12",
+   "texte": "Mobilisation lycéenne : état pour le mois 2026-12 (plus haut nombre d'établissements perturbés selon l'Éducation nationale pour une journée du mois (règles d'EV-10) : calme sous 300, modérée de 300 à 999, forte à partir de 1 000).",
+   "pool": "PR",
+   "issues": [
+    "calme",
+    "modérée",
+    "forte"
+   ],
+   "echeance": "2027-01-15",
+   "auteurs": {
+    "comparateur : 50 %": {
+     "p": {
+      "calme": 33.3,
+      "modérée": 33.3,
+      "forte": 33.3
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "ensemble direct": {
+     "p": {
+      "calme": 83.0,
+      "modérée": 14.0,
+      "forte": 3.0
+     },
+     "emise": "2026-12-01T08:10:15+01:00",
+     "i80": null
+    },
+    "réseau v0": {
+     "p": {
+      "calme": 84.0,
+      "modérée": 13.6,
+      "forte": 2.4
+     },
+     "emise": "2026-12-01T08:12:46+01:00",
+     "i80": [
+      79.4,
+      88.0
+     ]
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "calme": 75.4,
+      "modérée": 16.8,
+      "forte": 7.8
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      72.0,
+      78.9
+     ]
+    }
+   },
+   "resolution": null
+  },
+  {
+   "id": "Q-2026-12-VE-SOND-2026-12",
+   "texte": "Deuxième place derrière le RN dans les intentions de vote (bloc et écart) : état pour le mois 2026-12 (hypothèses de premier tour du mois qui testent Édouard Philippe, chaque bloc (centre, gauche, droite) compté par son candidat le mieux placé, moyenne du mois sans correction de l'erreur historique (scripts/etat.py) : « serré » si les deux premiers blocs derrière le RN sont à 2 points ou moins l'un de l'autre ; sinon le bloc deuxième, devant le troisième de plus de 2 points).",
+   "pool": "PR",
+   "issues": [
+    "centre",
+    "serré",
+    "gauche",
+    "droite"
+   ],
+   "echeance": "2027-01-15",
+   "auteurs": {
+    "comparateur : 50 %": {
+     "p": {
+      "centre": 25.0,
+      "serré": 25.0,
+      "gauche": 25.0,
+      "droite": 25.0
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "ensemble direct": {
+     "p": {
+      "centre": 7.5,
+      "serré": 12.9,
+      "gauche": 77.4,
+      "droite": 2.2
+     },
+     "emise": "2026-12-01T08:10:15+01:00",
+     "i80": null
+    },
+    "réseau v0": {
+     "p": {
+      "centre": 4.5,
+      "serré": 12.6,
+      "gauche": 81.7,
+      "droite": 1.3
+     },
+     "emise": "2026-12-01T08:12:46+01:00",
+     "i80": [
+      3.7,
+      5.6
+     ]
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "centre": 22.8,
+      "serré": 0.0,
+      "gauche": 74.7,
+      "droite": 2.6
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      16.9,
+      28.9
+     ]
+    }
+   },
+   "resolution": null
+  },
+  {
+   "id": "Q-2026-12-VE-RN-2026-12",
+   "texte": "Intentions de vote du candidat RN au premier tour : état pour le mois 2026-12 (moyenne des sondages du mois pour le candidat du RN ; hypothèse principale : les hypothèses de premier tour du mois qui testent Édouard Philippe (scripts/etat.py), sans correction de l'erreur historique).",
+   "pool": "PR",
+   "issues": [
+    "< 30 %",
+    "30-35 %",
+    "> 35 %"
+   ],
+   "echeance": "2027-01-15",
+   "auteurs": {
+    "comparateur : 50 %": {
+     "p": {
+      "< 30 %": 33.3,
+      "30-35 %": 33.3,
+      "> 35 %": 33.3
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "ensemble direct": {
+     "p": {
+      "< 30 %": 8.2,
+      "30-35 %": 69.1,
+      "> 35 %": 22.7
+     },
+     "emise": "2026-12-01T08:10:15+01:00",
+     "i80": null
+    },
+    "réseau v0": {
+     "p": {
+      "< 30 %": 4.6,
+      "30-35 %": 82.5,
+      "> 35 %": 12.9
+     },
+     "emise": "2026-12-01T08:12:46+01:00",
+     "i80": [
+      3.8,
+      5.6
+     ]
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "< 30 %": 7.0,
+      "30-35 %": 82.6,
+      "> 35 %": 10.4
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      4.7,
+      9.3
+     ]
+    }
+   },
+   "resolution": null
+  },
+  {
+   "id": "Q-2026-12-J-020",
+   "texte": "Le fait suivant est-il observé entre le 2026-10-20 et le 2027-01-31 ? La Cour de cassation annonce une date d'audience de la chambre criminelle sur le pourvoi de Marine Le Pen, cette date étant au plus tard le 28 février 2027.",
+   "pool": "PR",
+   "issues": [
+    "oui",
+    "non"
+   ],
+   "echeance": "2027-01-31",
+   "auteurs": {
+    "comparateur : 50 %": {
+     "p": {
+      "oui": 50.0,
+      "non": 50.0
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "ensemble direct": {
+     "p": {
+      "oui": 45.0,
+      "non": 55.0
+     },
+     "emise": "2026-12-01T08:10:15+01:00",
+     "i80": null
+    },
+    "réseau v0": {
+     "p": {
+      "oui": 53.5,
+      "non": 46.5
+     },
+     "emise": "2026-12-01T08:12:46+01:00",
+     "i80": [
+      45.1,
+      61.7
+     ]
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 46.3,
+      "non": 53.7
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      38.6,
+      54.6
+     ]
+    }
+   },
+   "resolution": null
+  },
+  {
+   "id": "Q-2026-12-J-029",
+   "texte": "Le fait suivant est-il observé entre le 2026-10-20 et le 2027-01-31 ? Renaissance et Horizons publient une procédure commune et datée de désignation d'un candidat unique du bloc central (primaire ou départage par les sondages).",
+   "pool": "PR",
+   "issues": [
+    "oui",
+    "non"
+   ],
+   "echeance": "2027-01-31",
+   "auteurs": {
+    "comparateur : 50 %": {
+     "p": {
+      "oui": 50.0,
+      "non": 50.0
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "ensemble direct": {
+     "p": {
+      "oui": 12.0,
+      "non": 88.0
+     },
+     "emise": "2026-12-01T08:10:15+01:00",
+     "i80": null
+    },
+    "réseau v0": {
+     "p": {
+      "oui": 22.9,
+      "non": 77.1
+     },
+     "emise": "2026-12-01T08:12:46+01:00",
+     "i80": [
+      22.0,
+      24.0
+     ]
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 21.0,
+      "non": 79.0
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      18.5,
+      23.6
+     ]
+    }
+   },
+   "resolution": null
+  },
+  {
    "id": "Q-EV-38",
-   "texte": "Stocks de gaz bas à la sortie de l'hiver : le critère est-il rempli ? (fenêtre du 2026-11-01 au 2027-02-01)",
+   "texte": "Stocks de gaz bas à la sortie de l'hiver : le critère est-il rempli ? (fenêtre du 2026-12-01 au 2027-02-01)",
    "pool": "P2b",
    "issues": [
     "oui",
@@ -4333,7 +6411,7 @@
       "oui": 5.9,
       "non": 94.1
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -4341,7 +6419,7 @@
       "oui": 50.0,
       "non": 50.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "ensemble direct": {
@@ -4349,7 +6427,7 @@
       "oui": 30.0,
       "non": 70.0
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
     }
    },
@@ -4357,7 +6435,7 @@
   },
   {
    "id": "Q-EV-48",
-   "texte": "Promulgation de la loi « casseurs-payeurs » : le critère est-il rempli ? (fenêtre du 2026-11-01 au 2027-03-31)",
+   "texte": "Promulgation de la loi « casseurs-payeurs » : le critère est-il rempli ? (fenêtre du 2026-12-01 au 2027-03-31)",
    "pool": "P2b",
    "issues": [
     "oui",
@@ -4367,10 +6445,10 @@
    "auteurs": {
     "comparateur : taux de base": {
      "p": {
-      "oui": 34.1,
-      "non": 65.9
+      "oui": 28.4,
+      "non": 71.6
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -4378,26 +6456,26 @@
       "oui": 50.0,
       "non": 50.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "réseau v0": {
      "p": {
-      "oui": 21.8,
-      "non": 78.2
+      "oui": 20.5,
+      "non": 79.5
      },
-     "emise": "2026-11-02T10:03:53+01:00",
+     "emise": "2026-12-01T08:12:46+01:00",
      "i80": [
-      18.5,
-      26.0
+      15.4,
+      25.5
      ]
     },
     "ensemble direct": {
      "p": {
-      "oui": 35.0,
-      "non": 65.0
+      "oui": 25.0,
+      "non": 75.0
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
     }
    },
@@ -4422,7 +6500,7 @@
       "désistement": 3.0,
       "pas d'arrêt au 31 mars 2027": 78.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -4432,38 +6510,51 @@
       "désistement": 25.0,
       "pas d'arrêt au 31 mars 2027": 25.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "réseau v0": {
      "p": {
-      "rejet ou non-admission": 39.9,
-      "cassation totale ou partielle": 13.0,
-      "désistement": 1.7,
-      "pas d'arrêt au 31 mars 2027": 45.4
+      "rejet ou non-admission": 40.0,
+      "cassation totale ou partielle": 13.3,
+      "désistement": 1.8,
+      "pas d'arrêt au 31 mars 2027": 44.9
      },
-     "emise": "2026-11-02T10:03:53+01:00",
+     "emise": "2026-12-01T08:12:46+01:00",
      "i80": [
-      36.3,
-      43.6
+      35.7,
+      44.3
      ]
     },
     "ensemble direct": {
      "p": {
-      "rejet ou non-admission": 46.4,
-      "cassation totale ou partielle": 10.3,
-      "désistement": 2.1,
-      "pas d'arrêt au 31 mars 2027": 41.2
+      "rejet ou non-admission": 43.7,
+      "cassation totale ou partielle": 9.7,
+      "désistement": 2.9,
+      "pas d'arrêt au 31 mars 2027": 43.7
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "rejet ou non-admission": 38.1,
+      "cassation totale ou partielle": 12.3,
+      "désistement": 1.8,
+      "pas d'arrêt au 31 mars 2027": 47.7
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      35.2,
+      40.9
+     ]
     }
    },
    "resolution": null
   },
   {
    "id": "Q-EV-35",
-   "texte": "Hausse des actes antimusulmans en 2026 : le critère est-il rempli ? (fenêtre du 2026-11-01 au 2027-03-31)",
+   "texte": "Hausse des actes antimusulmans en 2026 : le critère est-il rempli ? (fenêtre du 2026-12-01 au 2027-03-31)",
    "pool": "P2b",
    "issues": [
     "oui",
@@ -4476,7 +6567,7 @@
       "oui": 33.3,
       "non": 66.7
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -4484,7 +6575,7 @@
       "oui": 50.0,
       "non": 50.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "ensemble direct": {
@@ -4492,7 +6583,7 @@
       "oui": 55.0,
       "non": 45.0
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
     }
    },
@@ -4517,7 +6608,7 @@
       "5": 40.0,
       "6 ou plus": 20.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -4527,38 +6618,51 @@
       "5": 25.0,
       "6 ou plus": 25.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "réseau v0": {
      "p": {
-      "3 ou moins": 10.6,
-      "4": 27.8,
+      "3 ou moins": 10.9,
+      "4": 28.8,
       "5": 35.6,
-      "6 ou plus": 26.0
+      "6 ou plus": 24.7
      },
-     "emise": "2026-11-02T10:03:53+01:00",
+     "emise": "2026-12-01T08:12:46+01:00",
      "i80": [
-      8.7,
-      12.4
+      10.1,
+      11.8
      ]
     },
     "ensemble direct": {
      "p": {
-      "3 ou moins": 8.2,
-      "4": 26.8,
-      "5": 34.0,
-      "6 ou plus": 30.9
+      "3 ou moins": 7.1,
+      "4": 25.3,
+      "5": 35.4,
+      "6 ou plus": 32.3
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "3 ou moins": 8.9,
+      "4": 25.9,
+      "5": 36.4,
+      "6 ou plus": 28.8
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      5.4,
+      12.6
+     ]
     }
    },
    "resolution": null
   },
   {
    "id": "Q-EV-21",
-   "texte": "Marine Le Pen candidate : le critère est-il rempli ? (fenêtre du 2026-11-01 au 2027-04-18)",
+   "texte": "Marine Le Pen candidate : le critère est-il rempli ? (fenêtre du 2026-12-01 au 2027-04-18)",
    "pool": "P2b",
    "issues": [
     "oui",
@@ -4571,7 +6675,7 @@
       "oui": 50.0,
       "non": 50.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -4579,27 +6683,38 @@
       "oui": 50.0,
       "non": 50.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "réseau v0": {
      "p": {
-      "oui": 88.2,
-      "non": 11.8
+      "oui": 88.7,
+      "non": 11.3
      },
-     "emise": "2026-11-02T10:03:53+01:00",
+     "emise": "2026-12-01T08:12:46+01:00",
      "i80": [
-      84.8,
-      90.8
+      88.1,
+      89.1
      ]
     },
     "ensemble direct": {
      "p": {
-      "oui": 88.0,
-      "non": 12.0
+      "oui": 85.0,
+      "non": 15.0
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 81.2,
+      "non": 18.8
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      77.9,
+      84.7
+     ]
     }
    },
    "resolution": null
@@ -4623,7 +6738,7 @@
       "75 à moins de 80 %": 40.0,
       "80 % ou plus": 20.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -4633,30 +6748,30 @@
       "75 à moins de 80 %": 25.0,
       "80 % ou plus": 25.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "réseau v0": {
      "p": {
       "moins de 70 %": 7.3,
-      "70 à moins de 75 %": 40.5,
+      "70 à moins de 75 %": 40.4,
       "75 à moins de 80 %": 40.6,
       "80 % ou plus": 11.7
      },
-     "emise": "2026-11-02T10:03:53+01:00",
+     "emise": "2026-12-01T08:12:46+01:00",
      "i80": [
       7.3,
-      7.4
+      7.3
      ]
     },
     "ensemble direct": {
      "p": {
-      "moins de 70 %": 12.0,
-      "70 à moins de 75 %": 40.0,
-      "75 à moins de 80 %": 40.0,
-      "80 % ou plus": 8.0
+      "moins de 70 %": 7.8,
+      "70 à moins de 75 %": 39.2,
+      "75 à moins de 80 %": 43.1,
+      "80 % ou plus": 9.8
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
     }
    },
@@ -4664,7 +6779,7 @@
   },
   {
    "id": "Q-EV-40a",
-   "texte": "Qualification de Marine Le Pen au second tour : le critère est-il rempli ? (fenêtre du 2026-11-01 au 2027-04-18)",
+   "texte": "Qualification de Marine Le Pen au second tour : le critère est-il rempli ? (fenêtre du 2026-12-01 au 2027-04-18)",
    "pool": "P2b",
    "issues": [
     "oui",
@@ -4674,10 +6789,10 @@
    "auteurs": {
     "comparateur : référence externe Polymarket (non fiable)": {
      "p": {
-      "oui": 87.5,
-      "non": 12.5
+      "oui": 84.5,
+      "non": 15.5
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : taux de base": {
@@ -4685,7 +6800,7 @@
       "oui": 30.0,
       "non": 70.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -4693,34 +6808,45 @@
       "oui": 50.0,
       "non": 50.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "réseau v0": {
      "p": {
-      "oui": 82.9,
-      "non": 17.1
+      "oui": 83.5,
+      "non": 16.5
      },
-     "emise": "2026-11-02T10:03:53+01:00",
+     "emise": "2026-12-01T08:12:46+01:00",
      "i80": [
-      80.7,
-      85.2
+      83.5,
+      83.5
      ]
     },
     "ensemble direct": {
      "p": {
-      "oui": 80.0,
-      "non": 20.0
+      "oui": 78.0,
+      "non": 22.0
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 76.0,
+      "non": 24.0
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      73.1,
+      79.4
+     ]
     }
    },
    "resolution": null
   },
   {
    "id": "Q-EV-40b",
-   "texte": "Qualification de Édouard Philippe au second tour : le critère est-il rempli ? (fenêtre du 2026-11-01 au 2027-04-18)",
+   "texte": "Qualification de Édouard Philippe au second tour : le critère est-il rempli ? (fenêtre du 2026-12-01 au 2027-04-18)",
    "pool": "P2b",
    "issues": [
     "oui",
@@ -4741,7 +6867,7 @@
       "oui": 23.1,
       "non": 76.9
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -4749,34 +6875,53 @@
       "oui": 50.0,
       "non": 50.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "réseau v0": {
      "p": {
-      "oui": 32.0,
-      "non": 68.0
+      "oui": 29.6,
+      "non": 70.3
      },
-     "emise": "2026-11-02T10:03:53+01:00",
+     "emise": "2026-12-01T08:12:46+01:00",
      "i80": [
-      29.0,
-      34.6
+      28.0,
+      31.5
      ]
     },
     "ensemble direct": {
      "p": {
-      "oui": 42.0,
-      "non": 58.0
+      "oui": 22.0,
+      "non": 78.0
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
+    },
+    "comparateur : référence externe Polymarket": {
+     "p": {
+      "oui": 3.0,
+      "non": 97.0
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 44.0,
+      "non": 56.0
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      37.2,
+      50.1
+     ]
     }
    },
    "resolution": null
   },
   {
    "id": "Q-EV-40c",
-   "texte": "Qualification de Jean-Luc Mélenchon au second tour : le critère est-il rempli ? (fenêtre du 2026-11-01 au 2027-04-18)",
+   "texte": "Qualification de Jean-Luc Mélenchon au second tour : le critère est-il rempli ? (fenêtre du 2026-12-01 au 2027-04-18)",
    "pool": "P2b",
    "issues": [
     "oui",
@@ -4786,10 +6931,10 @@
    "auteurs": {
     "comparateur : référence externe Polymarket (non fiable)": {
      "p": {
-      "oui": 43.5,
-      "non": 56.5
+      "oui": 48.5,
+      "non": 51.5
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : taux de base": {
@@ -4797,7 +6942,7 @@
       "oui": 21.4,
       "non": 78.6
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -4805,34 +6950,45 @@
       "oui": 50.0,
       "non": 50.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "réseau v0": {
      "p": {
-      "oui": 28.2,
-      "non": 71.8
+      "oui": 30.8,
+      "non": 69.2
      },
-     "emise": "2026-11-02T10:03:53+01:00",
+     "emise": "2026-12-01T08:12:46+01:00",
      "i80": [
-      26.0,
-      30.7
+      30.8,
+      30.8
      ]
     },
     "ensemble direct": {
      "p": {
-      "oui": 28.0,
-      "non": 72.0
+      "oui": 50.0,
+      "non": 50.0
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 32.7,
+      "non": 67.3
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      28.1,
+      37.0
+     ]
     }
    },
    "resolution": null
   },
   {
    "id": "Q-EV-40d",
-   "texte": "Qualification de David Lisnard au second tour : le critère est-il rempli ? (fenêtre du 2026-11-01 au 2027-04-18)",
+   "texte": "Qualification de David Lisnard au second tour : le critère est-il rempli ? (fenêtre du 2026-12-01 au 2027-04-18)",
    "pool": "P2b",
    "issues": [
     "oui",
@@ -4842,10 +6998,10 @@
    "auteurs": {
     "comparateur : référence externe Polymarket": {
      "p": {
-      "oui": 20.0,
-      "non": 80.0
+      "oui": 29.4,
+      "non": 70.5
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : taux de base": {
@@ -4853,7 +7009,7 @@
       "oui": 2.4,
       "non": 97.6
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -4861,34 +7017,45 @@
       "oui": 50.0,
       "non": 50.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "réseau v0": {
      "p": {
-      "oui": 2.5,
-      "non": 97.5
+      "oui": 2.1,
+      "non": 97.9
      },
-     "emise": "2026-11-02T10:03:53+01:00",
+     "emise": "2026-12-01T08:12:46+01:00",
      "i80": [
-      1.5,
-      3.5
+      2.1,
+      2.1
      ]
     },
     "ensemble direct": {
      "p": {
-      "oui": 1.0,
-      "non": 99.0
+      "oui": 6.0,
+      "non": 94.0
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 1.1,
+      "non": 98.9
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      0.7,
+      1.7
+     ]
     }
    },
    "resolution": null
   },
   {
    "id": "Q-EV-40e",
-   "texte": "Qualification de Gabriel Attal au second tour : le critère est-il rempli ? (fenêtre du 2026-11-01 au 2027-04-18)",
+   "texte": "Qualification de Gabriel Attal au second tour : le critère est-il rempli ? (fenêtre du 2026-12-01 au 2027-04-18)",
    "pool": "P2b",
    "issues": [
     "oui",
@@ -4909,7 +7076,7 @@
       "oui": 17.4,
       "non": 82.6
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -4917,7 +7084,7 @@
       "oui": 50.0,
       "non": 50.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "réseau v0": {
@@ -4925,26 +7092,45 @@
       "oui": 4.4,
       "non": 95.6
      },
-     "emise": "2026-11-02T10:03:53+01:00",
+     "emise": "2026-12-01T08:12:46+01:00",
      "i80": [
-      4.4,
-      4.4
+      3.8,
+      5.1
      ]
     },
     "ensemble direct": {
      "p": {
-      "oui": 4.0,
-      "non": 96.0
+      "oui": 3.0,
+      "non": 97.0
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
+    },
+    "comparateur : référence externe Polymarket": {
+     "p": {
+      "oui": 3.4,
+      "non": 96.7
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 5.2,
+      "non": 94.8
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      3.4,
+      7.4
+     ]
     }
    },
    "resolution": null
   },
   {
    "id": "Q-EV-40f",
-   "texte": "Qualification de Raphaël Glucksmann au second tour : le critère est-il rempli ? (fenêtre du 2026-11-01 au 2027-04-18)",
+   "texte": "Qualification de Raphaël Glucksmann au second tour : le critère est-il rempli ? (fenêtre du 2026-12-01 au 2027-04-18)",
    "pool": "P2b",
    "issues": [
     "oui",
@@ -4954,10 +7140,10 @@
    "auteurs": {
     "comparateur : référence externe Polymarket (non fiable)": {
      "p": {
-      "oui": 9.8,
-      "non": 90.1
+      "oui": 5.9,
+      "non": 94.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : taux de base": {
@@ -4965,7 +7151,7 @@
       "oui": 5.6,
       "non": 94.4
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -4973,34 +7159,45 @@
       "oui": 50.0,
       "non": 50.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "réseau v0": {
      "p": {
-      "oui": 22.8,
-      "non": 77.2
+      "oui": 24.2,
+      "non": 75.8
      },
-     "emise": "2026-11-02T10:03:53+01:00",
+     "emise": "2026-12-01T08:12:46+01:00",
      "i80": [
-      20.9,
-      24.9
+      23.3,
+      25.2
      ]
     },
     "ensemble direct": {
      "p": {
-      "oui": 10.0,
-      "non": 90.0
+      "oui": 9.0,
+      "non": 91.0
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 9.2,
+      "non": 90.8
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      6.9,
+      11.8
+     ]
     }
    },
    "resolution": null
   },
   {
    "id": "Q-EV-40g",
-   "texte": "Qualification de Bruno Retailleau au second tour : le critère est-il rempli ? (fenêtre du 2026-11-01 au 2027-04-18)",
+   "texte": "Qualification de Bruno Retailleau au second tour : le critère est-il rempli ? (fenêtre du 2026-12-01 au 2027-04-18)",
    "pool": "P2b",
    "issues": [
     "oui",
@@ -5021,7 +7218,7 @@
       "oui": 33.3,
       "non": 66.7
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -5029,18 +7226,18 @@
       "oui": 50.0,
       "non": 50.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "réseau v0": {
      "p": {
-      "oui": 5.2,
-      "non": 94.8
+      "oui": 4.4,
+      "non": 95.6
      },
-     "emise": "2026-11-02T10:03:53+01:00",
+     "emise": "2026-12-01T08:12:46+01:00",
      "i80": [
-      5.2,
-      5.2
+      4.4,
+      4.4
      ]
     },
     "ensemble direct": {
@@ -5048,8 +7245,27 @@
       "oui": 4.0,
       "non": 96.0
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
+    },
+    "comparateur : référence externe Polymarket": {
+     "p": {
+      "oui": 4.3,
+      "non": 95.7
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 4.5,
+      "non": 95.5
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      3.2,
+      6.3
+     ]
     }
    },
    "resolution": null
@@ -5068,12 +7284,12 @@
    "auteurs": {
     "comparateur : référence externe Polymarket (non fiable)": {
      "p": {
-      "les deux": 9.8,
-      "Philippe seul": 61.4,
-      "Attal seul": 19.5,
-      "aucun des deux": 9.3
+      "les deux": 9.6,
+      "Philippe seul": 50.0,
+      "Attal seul": 1.4,
+      "aucun des deux": 39.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : taux de base": {
@@ -5083,7 +7299,7 @@
       "Attal seul": 17.5,
       "aucun des deux": 12.5
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -5093,38 +7309,51 @@
       "Attal seul": 25.0,
       "aucun des deux": 25.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "réseau v0": {
      "p": {
-      "les deux": 25.0,
-      "Philippe seul": 52.8,
-      "Attal seul": 12.7,
-      "aucun des deux": 9.5
+      "les deux": 25.1,
+      "Philippe seul": 51.7,
+      "Attal seul": 13.0,
+      "aucun des deux": 10.2
      },
-     "emise": "2026-11-02T10:03:53+01:00",
+     "emise": "2026-12-01T08:12:46+01:00",
      "i80": [
-      20.1,
-      29.3
+      21.2,
+      29.0
      ]
     },
     "ensemble direct": {
      "p": {
-      "les deux": 31.2,
-      "Philippe seul": 52.1,
-      "Attal seul": 8.3,
-      "aucun des deux": 8.3
+      "les deux": 36.1,
+      "Philippe seul": 43.3,
+      "Attal seul": 8.2,
+      "aucun des deux": 12.4
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "les deux": 36.1,
+      "Philippe seul": 47.1,
+      "Attal seul": 10.1,
+      "aucun des deux": 6.7
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      25.9,
+      46.1
+     ]
     }
    },
    "resolution": null
   },
   {
    "id": "Q-EV-42",
-   "texte": "Baisse générale du prix des carburants : le critère est-il rempli ? (fenêtre du 2026-11-01 au 2027-04-18)",
+   "texte": "Baisse générale du prix des carburants : le critère est-il rempli ? (fenêtre du 2026-12-01 au 2027-04-18)",
    "pool": "P2b",
    "issues": [
     "oui",
@@ -5134,10 +7363,10 @@
    "auteurs": {
     "comparateur : taux de base": {
      "p": {
-      "oui": 14.4,
-      "non": 85.6
+      "oui": 12.0,
+      "non": 88.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -5145,15 +7374,15 @@
       "oui": 50.0,
       "non": 50.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "ensemble direct": {
      "p": {
-      "oui": 25.0,
-      "non": 75.0
+      "oui": 12.0,
+      "non": 88.0
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
     }
    },
@@ -5179,18 +7408,18 @@
    "auteurs": {
     "comparateur : référence externe Polymarket": {
      "p": {
-      "Marine Le Pen": 41.3,
-      "Jordan Bardella": 3.3,
-      "Édouard Philippe": 12.0,
-      "Gabriel Attal": 1.0,
-      "Jean-Luc Mélenchon": 11.5,
-      "David Lisnard": 18.6,
-      "Bruno Retailleau": 0.7,
-      "Raphaël Glucksmann": 2.3,
-      "François Hollande": 1.8,
-      "autre": 7.6
+      "Marine Le Pen": 45.5,
+      "Jordan Bardella": 1.4,
+      "Édouard Philippe": 3.8,
+      "Gabriel Attal": 0.4,
+      "Jean-Luc Mélenchon": 14.5,
+      "David Lisnard": 22.9,
+      "Bruno Retailleau": 0.4,
+      "Raphaël Glucksmann": 1.6,
+      "François Hollande": 6.2,
+      "autre": 3.6
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : taux de base": {
@@ -5206,7 +7435,7 @@
       "François Hollande": 10.0,
       "autre": 10.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -5222,43 +7451,62 @@
       "François Hollande": 10.0,
       "autre": 10.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "réseau v0": {
      "p": {
-      "Marine Le Pen": 53.3,
-      "Jordan Bardella": 6.3,
-      "Édouard Philippe": 16.9,
-      "Gabriel Attal": 2.1,
-      "Jean-Luc Mélenchon": 5.0,
-      "David Lisnard": 1.1,
-      "Bruno Retailleau": 2.6,
-      "Raphaël Glucksmann": 8.5,
+      "Marine Le Pen": 54.2,
+      "Jordan Bardella": 5.9,
+      "Édouard Philippe": 15.6,
+      "Gabriel Attal": 2.2,
+      "Jean-Luc Mélenchon": 5.3,
+      "David Lisnard": 1.0,
+      "Bruno Retailleau": 2.2,
+      "Raphaël Glucksmann": 9.1,
       "François Hollande": 1.0,
-      "autre": 3.2
+      "autre": 3.4
      },
-     "emise": "2026-11-02T10:03:53+01:00",
+     "emise": "2026-12-01T08:12:46+01:00",
      "i80": [
-      50.3,
-      57.4
+      51.4,
+      56.4
      ]
     },
     "ensemble direct": {
      "p": {
-      "Marine Le Pen": 37.9,
-      "Jordan Bardella": 11.6,
-      "Édouard Philippe": 23.2,
-      "Gabriel Attal": 4.2,
-      "Jean-Luc Mélenchon": 4.2,
-      "David Lisnard": 1.1,
-      "Bruno Retailleau": 3.2,
-      "Raphaël Glucksmann": 5.3,
-      "François Hollande": 2.1,
-      "autre": 7.4
+      "Marine Le Pen": 42.7,
+      "Jordan Bardella": 9.4,
+      "Édouard Philippe": 14.6,
+      "Gabriel Attal": 2.1,
+      "Jean-Luc Mélenchon": 7.3,
+      "David Lisnard": 5.2,
+      "Bruno Retailleau": 2.1,
+      "Raphaël Glucksmann": 6.2,
+      "François Hollande": 1.0,
+      "autre": 9.4
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "Marine Le Pen": 50.9,
+      "Jordan Bardella": 10.3,
+      "Édouard Philippe": 21.4,
+      "Gabriel Attal": 1.9,
+      "Jean-Luc Mélenchon": 4.7,
+      "David Lisnard": 0.3,
+      "Bruno Retailleau": 1.4,
+      "Raphaël Glucksmann": 3.1,
+      "François Hollande": 1.1,
+      "autre": 5.0
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      47.5,
+      53.9
+     ]
     }
    },
    "resolution": null
@@ -5278,7 +7526,7 @@
       "oui": 7.4,
       "non": 92.6
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -5286,34 +7534,45 @@
       "oui": 50.0,
       "non": 50.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "réseau v0": {
      "p": {
-      "oui": 9.4,
-      "non": 90.5
+      "oui": 9.1,
+      "non": 90.9
      },
-     "emise": "2026-11-02T10:03:53+01:00",
+     "emise": "2026-12-01T08:12:46+01:00",
      "i80": [
-      6.8,
-      11.5
+      7.6,
+      10.5
      ]
     },
     "ensemble direct": {
      "p": {
-      "oui": 15.0,
-      "non": 85.0
+      "oui": 12.0,
+      "non": 88.0
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 9.3,
+      "non": 90.7
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      7.0,
+      11.8
+     ]
     }
    },
    "resolution": null
   },
   {
    "id": "Q-EV-16a",
-   "texte": "Dissolution avant le second tour : le critère est-il rempli ? (fenêtre du 2026-11-01 au 2027-05-02)",
+   "texte": "Dissolution avant le second tour : le critère est-il rempli ? (fenêtre du 2026-12-01 au 2027-05-02)",
    "pool": "P2b",
    "issues": [
     "oui",
@@ -5323,10 +7582,10 @@
    "auteurs": {
     "comparateur : taux de base": {
      "p": {
-      "oui": 4.3,
-      "non": 95.7
+      "oui": 3.6,
+      "non": 96.4
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -5334,162 +7593,18 @@
       "oui": 50.0,
       "non": 50.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "réseau v0": {
      "p": {
-      "oui": 4.5,
-      "non": 95.5
+      "oui": 5.0,
+      "non": 95.0
      },
-     "emise": "2026-11-02T10:03:53+01:00",
+     "emise": "2026-12-01T08:12:46+01:00",
      "i80": [
-      3.9,
-      5.1
-     ]
-    },
-    "ensemble direct": {
-     "p": {
-      "oui": 6.0,
-      "non": 94.0
-     },
-     "emise": "2026-11-05T08:04:19+01:00",
-     "i80": null
-    }
-   },
-   "resolution": null
-  },
-  {
-   "id": "Q-EV-50",
-   "texte": "Fin des fonctions du Premier ministre : le critère est-il rempli ? (fenêtre du 2026-11-01 au 2027-05-02)",
-   "pool": "P2b",
-   "issues": [
-    "oui",
-    "non"
-   ],
-   "echeance": "2027-05-02",
-   "auteurs": {
-    "comparateur : taux de base": {
-     "p": {
-      "oui": 19.9,
-      "non": 80.1
-     },
-     "emise": "2026-11-01T08:01:01+01:00",
-     "i80": null
-    },
-    "comparateur : 50 %": {
-     "p": {
-      "oui": 50.0,
-      "non": 50.0
-     },
-     "emise": "2026-11-01T08:01:01+01:00",
-     "i80": null
-    },
-    "réseau v0": {
-     "p": {
-      "oui": 39.0,
-      "non": 61.1
-     },
-     "emise": "2026-11-02T10:03:53+01:00",
-     "i80": [
-      33.9,
-      44.0
-     ]
-    },
-    "ensemble direct": {
-     "p": {
-      "oui": 33.0,
-      "non": 67.0
-     },
-     "emise": "2026-11-05T08:04:19+01:00",
-     "i80": null
-    }
-   },
-   "resolution": null
-  },
-  {
-   "id": "Q-CJ-01",
-   "texte": "Censure avant fin 2026 et départ du Premier ministre avant le 2 mai 2027 : les deux critères sont-ils remplis, chacun dans sa fenêtre ? (Censure du gouvernement avant fin 2026, du 2026-11-01 au 2026-12-31 ; Fin des fonctions du Premier ministre, du 2026-11-01 au 2027-05-02)",
-   "pool": "P2c",
-   "issues": [
-    "oui",
-    "non"
-   ],
-   "echeance": "2027-05-02",
-   "auteurs": {
-    "comparateur : taux de base": {
-     "p": {
-      "oui": 3.5,
-      "non": 96.5
-     },
-     "emise": "2026-11-01T08:01:01+01:00",
-     "i80": null
-    },
-    "comparateur : 50 %": {
-     "p": {
-      "oui": 50.0,
-      "non": 50.0
-     },
-     "emise": "2026-11-01T08:01:01+01:00",
-     "i80": null
-    },
-    "réseau v0": {
-     "p": {
-      "oui": 24.3,
-      "non": 75.7
-     },
-     "emise": "2026-11-02T10:03:53+01:00",
-     "i80": [
-      19.4,
-      29.4
-     ]
-    },
-    "ensemble direct": {
-     "p": {
-      "oui": 17.0,
-      "non": 83.0
-     },
-     "emise": "2026-11-05T08:04:19+01:00",
-     "i80": null
-    }
-   },
-   "resolution": null
-  },
-  {
-   "id": "Q-CJ-02",
-   "texte": "Pas de loi de finances au 31 décembre 2026 et dissolution avant le second tour : les deux critères sont-ils remplis, chacun dans sa fenêtre ? (Pas de loi de finances pour 2027 au 31 décembre 2026, du 2026-11-01 au 2026-12-31 ; Dissolution avant le second tour, du 2026-11-01 au 2027-05-02)",
-   "pool": "P2c",
-   "issues": [
-    "oui",
-    "non"
-   ],
-   "echeance": "2027-05-02",
-   "auteurs": {
-    "comparateur : taux de base": {
-     "p": {
-      "oui": 2.2,
-      "non": 97.8
-     },
-     "emise": "2026-11-01T08:01:01+01:00",
-     "i80": null
-    },
-    "comparateur : 50 %": {
-     "p": {
-      "oui": 50.0,
-      "non": 50.0
-     },
-     "emise": "2026-11-01T08:01:01+01:00",
-     "i80": null
-    },
-    "réseau v0": {
-     "p": {
-      "oui": 3.8,
-      "non": 96.2
-     },
-     "emise": "2026-11-02T10:03:53+01:00",
-     "i80": [
-      2.8,
-      4.6
+      5.0,
+      5.0
      ]
     },
     "ensemble direct": {
@@ -5497,15 +7612,85 @@
       "oui": 4.0,
       "non": 96.0
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 13.2,
+      "non": 86.8
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      8.8,
+      18.0
+     ]
     }
    },
    "resolution": null
   },
   {
-   "id": "Q-CJ-04",
-   "texte": "Reprise du mouvement lycéen après la Toussaint et départ du Premier ministre avant le 2 mai 2027 : les deux critères sont-ils remplis, chacun dans sa fenêtre ? (Reprise du mouvement lycéen après la Toussaint, du 2026-11-02 au 2026-12-18 ; Fin des fonctions du Premier ministre, du 2026-11-01 au 2027-05-02)",
+   "id": "Q-EV-50",
+   "texte": "Fin des fonctions du Premier ministre : le critère est-il rempli ? (fenêtre du 2026-12-01 au 2027-05-02)",
+   "pool": "P2b",
+   "issues": [
+    "oui",
+    "non"
+   ],
+   "echeance": "2027-05-02",
+   "auteurs": {
+    "comparateur : taux de base": {
+     "p": {
+      "oui": 16.9,
+      "non": 83.1
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "comparateur : 50 %": {
+     "p": {
+      "oui": 50.0,
+      "non": 50.0
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "réseau v0": {
+     "p": {
+      "oui": 41.2,
+      "non": 58.8
+     },
+     "emise": "2026-12-01T08:12:46+01:00",
+     "i80": [
+      33.8,
+      47.6
+     ]
+    },
+    "ensemble direct": {
+     "p": {
+      "oui": 30.0,
+      "non": 70.0
+     },
+     "emise": "2026-12-01T08:10:15+01:00",
+     "i80": null
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 38.5,
+      "non": 61.5
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      31.0,
+      44.6
+     ]
+    }
+   },
+   "resolution": null
+  },
+  {
+   "id": "Q-CJ-01",
+   "texte": "Censure avant fin 2026 et départ du Premier ministre avant le 2 mai 2027 : les deux critères sont-ils remplis, chacun dans sa fenêtre ? (Censure du gouvernement avant fin 2026, du 2026-12-01 au 2026-12-31 ; Fin des fonctions du Premier ministre, du 2026-12-01 au 2027-05-02)",
    "pool": "P2c",
    "issues": [
     "oui",
@@ -5515,10 +7700,10 @@
    "auteurs": {
     "comparateur : taux de base": {
      "p": {
-      "oui": 5.0,
-      "non": 95.0
+      "oui": 1.6,
+      "non": 98.4
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -5526,34 +7711,163 @@
       "oui": 50.0,
       "non": 50.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "réseau v0": {
      "p": {
-      "oui": 24.8,
-      "non": 75.2
+      "oui": 27.1,
+      "non": 72.9
      },
-     "emise": "2026-11-02T10:03:53+01:00",
+     "emise": "2026-12-01T08:12:46+01:00",
      "i80": [
-      19.7,
-      28.9
+      19.9,
+      34.2
      ]
     },
     "ensemble direct": {
      "p": {
-      "oui": 17.0,
-      "non": 83.0
+      "oui": 12.0,
+      "non": 88.0
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 23.1,
+      "non": 76.9
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      18.4,
+      27.6
+     ]
+    }
+   },
+   "resolution": null
+  },
+  {
+   "id": "Q-CJ-02",
+   "texte": "Pas de loi de finances au 31 décembre 2026 et dissolution avant le second tour : les deux critères sont-ils remplis, chacun dans sa fenêtre ? (Pas de loi de finances pour 2027 au 31 décembre 2026, du 2026-12-01 au 2026-12-31 ; Dissolution avant le second tour, du 2026-12-01 au 2027-05-02)",
+   "pool": "P2c",
+   "issues": [
+    "oui",
+    "non"
+   ],
+   "echeance": "2027-05-02",
+   "auteurs": {
+    "comparateur : taux de base": {
+     "p": {
+      "oui": 1.8,
+      "non": 98.2
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "comparateur : 50 %": {
+     "p": {
+      "oui": 50.0,
+      "non": 50.0
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "réseau v0": {
+     "p": {
+      "oui": 4.3,
+      "non": 95.7
+     },
+     "emise": "2026-12-01T08:12:46+01:00",
+     "i80": [
+      3.7,
+      4.7
+     ]
+    },
+    "ensemble direct": {
+     "p": {
+      "oui": 3.0,
+      "non": 97.0
+     },
+     "emise": "2026-12-01T08:10:15+01:00",
+     "i80": null
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 11.0,
+      "non": 89.0
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      7.5,
+      15.1
+     ]
+    }
+   },
+   "resolution": null
+  },
+  {
+   "id": "Q-CJ-04",
+   "texte": "Reprise du mouvement lycéen après la Toussaint et départ du Premier ministre avant le 2 mai 2027 : les deux critères sont-ils remplis, chacun dans sa fenêtre ? (Reprise du mouvement lycéen après la Toussaint, du 2026-12-01 au 2026-12-18 ; Fin des fonctions du Premier ministre, du 2026-12-01 au 2027-05-02)",
+   "pool": "P2c",
+   "issues": [
+    "oui",
+    "non"
+   ],
+   "echeance": "2027-05-02",
+   "auteurs": {
+    "comparateur : taux de base": {
+     "p": {
+      "oui": 1.7,
+      "non": 98.3
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "comparateur : 50 %": {
+     "p": {
+      "oui": 50.0,
+      "non": 50.0
+     },
+     "emise": "2026-12-01T08:01:36+01:00",
+     "i80": null
+    },
+    "réseau v0": {
+     "p": {
+      "oui": 6.9,
+      "non": 93.1
+     },
+     "emise": "2026-12-01T08:12:46+01:00",
+     "i80": [
+      4.6,
+      9.3
+     ]
+    },
+    "ensemble direct": {
+     "p": {
+      "oui": 4.0,
+      "non": 96.0
+     },
+     "emise": "2026-12-01T08:10:15+01:00",
+     "i80": null
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 9.6,
+      "non": 90.5
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      8.2,
+      11.3
+     ]
     }
    },
    "resolution": null
   },
   {
    "id": "Q-EV-47",
-   "texte": "Nouvelle journée lycéenne à plus de 1 000 établissements : le critère est-il rempli ? (fenêtre du 2026-11-02 au 2027-06-30)",
+   "texte": "Nouvelle journée lycéenne à plus de 1 000 établissements : le critère est-il rempli ? (fenêtre du 2026-12-01 au 2027-06-30)",
    "pool": "P2b",
    "issues": [
     "oui",
@@ -5563,10 +7877,10 @@
    "auteurs": {
     "comparateur : taux de base": {
      "p": {
-      "oui": 9.0,
-      "non": 91.0
+      "oui": 8.0,
+      "non": 92.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -5574,34 +7888,45 @@
       "oui": 50.0,
       "non": 50.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "réseau v0": {
      "p": {
-      "oui": 25.7,
-      "non": 74.3
+      "oui": 9.7,
+      "non": 90.3
      },
-     "emise": "2026-11-02T10:03:53+01:00",
+     "emise": "2026-12-01T08:12:46+01:00",
      "i80": [
-      21.8,
-      30.0
+      7.1,
+      12.1
      ]
     },
     "ensemble direct": {
      "p": {
-      "oui": 25.0,
-      "non": 75.0
+      "oui": 15.0,
+      "non": 85.0
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 24.8,
+      "non": 75.2
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      19.8,
+      29.4
+     ]
     }
    },
    "resolution": null
   },
   {
    "id": "Q-EV-32",
-   "texte": "Restrictions chinoises sur les terres rares visant l'UE : le critère est-il rempli ? (fenêtre du 2026-11-01 au 2027-06-30)",
+   "texte": "Restrictions chinoises sur les terres rares visant l'UE : le critère est-il rempli ? (fenêtre du 2026-12-01 au 2027-06-30)",
    "pool": "P2e",
    "issues": [
     "oui",
@@ -5611,10 +7936,10 @@
    "auteurs": {
     "comparateur : taux de base": {
      "p": {
-      "oui": 30.3,
-      "non": 69.7
+      "oui": 27.1,
+      "non": 72.9
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -5622,15 +7947,15 @@
       "oui": 50.0,
       "non": 50.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "ensemble direct": {
      "p": {
-      "oui": 30.0,
-      "non": 70.0
+      "oui": 20.0,
+      "non": 80.0
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
     }
    },
@@ -5638,7 +7963,7 @@
   },
   {
    "id": "Q-EV-33",
-   "texte": "Suspension de l'accord UE-Israël : le critère est-il rempli ? (fenêtre du 2026-11-01 au 2027-06-30)",
+   "texte": "Suspension de l'accord UE-Israël : le critère est-il rempli ? (fenêtre du 2026-12-01 au 2027-06-30)",
    "pool": "P2e",
    "issues": [
     "oui",
@@ -5648,10 +7973,10 @@
    "auteurs": {
     "comparateur : taux de base": {
      "p": {
-      "oui": 1.6,
-      "non": 98.4
+      "oui": 1.4,
+      "non": 98.6
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -5659,15 +7984,15 @@
       "oui": 50.0,
       "non": 50.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "ensemble direct": {
      "p": {
-      "oui": 8.0,
-      "non": 92.0
+      "oui": 5.0,
+      "non": 95.0
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
     }
    },
@@ -5675,7 +8000,7 @@
   },
   {
    "id": "Q-EV-51",
-   "texte": "Journée ou nuit à plus de 1 000 interpellations : le critère est-il rempli ? (fenêtre du 2026-11-02 au 2027-06-30)",
+   "texte": "Journée ou nuit à plus de 1 000 interpellations : le critère est-il rempli ? (fenêtre du 2026-12-01 au 2027-06-30)",
    "pool": "P2b",
    "issues": [
     "oui",
@@ -5685,10 +8010,10 @@
    "auteurs": {
     "comparateur : taux de base": {
      "p": {
-      "oui": 6.0,
-      "non": 94.0
+      "oui": 5.3,
+      "non": 94.7
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -5696,34 +8021,45 @@
       "oui": 50.0,
       "non": 50.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "réseau v0": {
      "p": {
-      "oui": 35.0,
-      "non": 65.0
+      "oui": 24.4,
+      "non": 75.6
      },
-     "emise": "2026-11-02T10:03:53+01:00",
+     "emise": "2026-12-01T08:12:46+01:00",
      "i80": [
-      32.9,
-      37.3
+      22.2,
+      26.6
      ]
     },
     "ensemble direct": {
      "p": {
-      "oui": 55.0,
-      "non": 45.0
+      "oui": 14.0,
+      "non": 86.0
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 27.8,
+      "non": 72.2
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      25.3,
+      29.9
+     ]
     }
    },
    "resolution": null
   },
   {
    "id": "Q-EV-14b",
-   "texte": "Mobilisation agricole d'ampleur : le critère est-il rempli ? (fenêtre du 2026-11-02 au 2027-06-30)",
+   "texte": "Mobilisation agricole d'ampleur : le critère est-il rempli ? (fenêtre du 2026-12-01 au 2027-06-30)",
    "pool": "P2b",
    "issues": [
     "oui",
@@ -5733,10 +8069,10 @@
    "auteurs": {
     "comparateur : taux de base": {
      "p": {
-      "oui": 25.0,
-      "non": 75.0
+      "oui": 22.3,
+      "non": 77.7
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -5744,26 +8080,26 @@
       "oui": 50.0,
       "non": 50.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "réseau v0": {
      "p": {
-      "oui": 35.8,
-      "non": 64.2
+      "oui": 41.0,
+      "non": 59.0
      },
-     "emise": "2026-11-02T10:03:53+01:00",
+     "emise": "2026-12-01T08:12:46+01:00",
      "i80": [
-      34.7,
-      36.9
+      41.0,
+      41.0
      ]
     },
     "ensemble direct": {
      "p": {
-      "oui": 45.0,
-      "non": 55.0
+      "oui": 30.0,
+      "non": 70.0
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
     }
    },
@@ -5784,7 +8120,7 @@
       "oui": 50.0,
       "non": 50.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -5792,7 +8128,7 @@
       "oui": 50.0,
       "non": 50.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "ensemble direct": {
@@ -5800,7 +8136,7 @@
       "oui": 55.0,
       "non": 45.0
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
     }
    },
@@ -5808,7 +8144,7 @@
   },
   {
    "id": "Q-EV-28",
-   "texte": "Cessez-le-feu en Ukraine : le critère est-il rempli ? (fenêtre du 2026-11-01 au 2027-09-30)",
+   "texte": "Cessez-le-feu en Ukraine : le critère est-il rempli ? (fenêtre du 2026-12-01 au 2027-09-30)",
    "pool": "P2e",
    "issues": [
     "oui",
@@ -5818,10 +8154,10 @@
    "auteurs": {
     "comparateur : taux de base": {
      "p": {
-      "oui": 18.9,
-      "non": 81.1
+      "oui": 17.4,
+      "non": 82.6
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -5829,15 +8165,15 @@
       "oui": 50.0,
       "non": 50.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "ensemble direct": {
      "p": {
-      "oui": 18.0,
-      "non": 82.0
+      "oui": 20.0,
+      "non": 80.0
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
     }
    },
@@ -5845,7 +8181,7 @@
   },
   {
    "id": "Q-EV-36",
-   "texte": "Crédits de défense 2028 conformes à la programmation : le critère est-il rempli ? (fenêtre du 2026-11-01 au 2027-10-31)",
+   "texte": "Crédits de défense 2028 conformes à la programmation : le critère est-il rempli ? (fenêtre du 2026-12-01 au 2027-10-31)",
    "pool": "P2b",
    "issues": [
     "oui",
@@ -5858,7 +8194,7 @@
       "oui": 73.3,
       "non": 26.7
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -5866,7 +8202,7 @@
       "oui": 50.0,
       "non": 50.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "ensemble direct": {
@@ -5874,7 +8210,7 @@
       "oui": 55.0,
       "non": 45.0
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
     }
    },
@@ -5897,7 +8233,7 @@
       "plus de 4,5 % du PIB": 50.0,
       "pas de loi de finances publiée au 31 janvier 2028": 33.3
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -5906,28 +8242,28 @@
       "plus de 4,5 % du PIB": 33.3,
       "pas de loi de finances publiée au 31 janvier 2028": 33.3
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "réseau v0": {
      "p": {
-      "4,5 % du PIB ou moins": 34.2,
-      "plus de 4,5 % du PIB": 37.6,
-      "pas de loi de finances publiée au 31 janvier 2028": 28.3
+      "4,5 % du PIB ou moins": 34.3,
+      "plus de 4,5 % du PIB": 37.7,
+      "pas de loi de finances publiée au 31 janvier 2028": 28.0
      },
-     "emise": "2026-11-02T10:03:53+01:00",
+     "emise": "2026-12-01T08:12:46+01:00",
      "i80": [
-      32.7,
-      35.6
+      33.1,
+      35.4
      ]
     },
     "ensemble direct": {
      "p": {
-      "4,5 % du PIB ou moins": 40.0,
-      "plus de 4,5 % du PIB": 30.0,
-      "pas de loi de finances publiée au 31 janvier 2028": 30.0
+      "4,5 % du PIB ou moins": 33.3,
+      "plus de 4,5 % du PIB": 38.1,
+      "pas de loi de finances publiée au 31 janvier 2028": 28.6
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
     }
    },
@@ -5948,7 +8284,7 @@
       "oui": 50.0,
       "non": 50.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -5956,26 +8292,26 @@
       "oui": 50.0,
       "non": 50.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "réseau v0": {
      "p": {
-      "oui": 78.1,
-      "non": 21.9
+      "oui": 78.4,
+      "non": 21.6
      },
-     "emise": "2026-11-02T10:03:53+01:00",
+     "emise": "2026-12-01T08:12:46+01:00",
      "i80": [
-      77.8,
-      78.4
+      78.1,
+      78.7
      ]
     },
     "ensemble direct": {
      "p": {
-      "oui": 60.0,
-      "non": 40.0
+      "oui": 75.0,
+      "non": 25.0
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
     }
    },
@@ -5983,7 +8319,7 @@
   },
   {
    "id": "Q-EV-06",
-   "texte": "Récession technique : le critère est-il rempli ? (fenêtre du 2026-11-01 au 2028-08-15)",
+   "texte": "Récession technique : le critère est-il rempli ? (fenêtre du 2026-12-01 au 2028-08-15)",
    "pool": "P2b",
    "issues": [
     "oui",
@@ -5993,10 +8329,10 @@
    "auteurs": {
     "comparateur : taux de base": {
      "p": {
-      "oui": 18.9,
-      "non": 81.1
+      "oui": 18.2,
+      "non": 81.8
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -6004,15 +8340,15 @@
       "oui": 50.0,
       "non": 50.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "ensemble direct": {
      "p": {
-      "oui": 50.0,
-      "non": 50.0
+      "oui": 55.0,
+      "non": 45.0
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
     }
    },
@@ -6033,7 +8369,7 @@
       "oui": 50.0,
       "non": 50.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -6041,7 +8377,7 @@
       "oui": 50.0,
       "non": 50.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "ensemble direct": {
@@ -6049,7 +8385,7 @@
       "oui": 55.0,
       "non": 45.0
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
     }
    },
@@ -6057,7 +8393,7 @@
   },
   {
    "id": "Q-EV-01",
-   "texte": "Dégradation de la note souveraine : le critère est-il rempli ? (fenêtre du 2026-11-01 au 2028-09-30)",
+   "texte": "Dégradation de la note souveraine : le critère est-il rempli ? (fenêtre du 2026-12-01 au 2028-09-30)",
    "pool": "P2b",
    "issues": [
     "oui",
@@ -6067,10 +8403,10 @@
    "auteurs": {
     "comparateur : taux de base": {
      "p": {
-      "oui": 26.9,
-      "non": 73.1
+      "oui": 25.9,
+      "non": 74.1
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -6078,18 +8414,18 @@
       "oui": 50.0,
       "non": 50.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "réseau v0": {
      "p": {
-      "oui": 80.1,
-      "non": 19.9
+      "oui": 81.2,
+      "non": 18.8
      },
-     "emise": "2026-11-02T10:03:53+01:00",
+     "emise": "2026-12-01T08:12:46+01:00",
      "i80": [
-      78.3,
-      81.9
+      80.2,
+      82.1
      ]
     },
     "ensemble direct": {
@@ -6097,15 +8433,26 @@
       "oui": 80.0,
       "non": 20.0
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 73.7,
+      "non": 26.3
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      70.5,
+      76.7
+     ]
     }
    },
    "resolution": null
   },
   {
    "id": "Q-EV-04",
-   "texte": "Durcissement de la procédure de déficit excessif : le critère est-il rempli ? (fenêtre du 2026-11-01 au 2028-09-30)",
+   "texte": "Durcissement de la procédure de déficit excessif : le critère est-il rempli ? (fenêtre du 2026-12-01 au 2028-09-30)",
    "pool": "P2b",
    "issues": [
     "oui",
@@ -6115,10 +8462,10 @@
    "auteurs": {
     "comparateur : taux de base": {
      "p": {
-      "oui": 13.8,
-      "non": 86.2
+      "oui": 13.2,
+      "non": 86.8
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -6126,34 +8473,45 @@
       "oui": 50.0,
       "non": 50.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "réseau v0": {
      "p": {
-      "oui": 18.2,
-      "non": 81.8
+      "oui": 18.0,
+      "non": 82.0
      },
-     "emise": "2026-11-02T10:03:53+01:00",
+     "emise": "2026-12-01T08:12:46+01:00",
      "i80": [
       14.4,
-      21.8
+      21.6
      ]
     },
     "ensemble direct": {
      "p": {
-      "oui": 20.0,
-      "non": 80.0
+      "oui": 15.0,
+      "non": 85.0
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 17.2,
+      "non": 82.8
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      10.2,
+      24.7
+     ]
     }
    },
    "resolution": null
   },
   {
    "id": "Q-EV-07",
-   "texte": "Cyberattaque majeure contre un service essentiel : le critère est-il rempli ? (fenêtre du 2026-11-01 au 2028-09-30)",
+   "texte": "Cyberattaque majeure contre un service essentiel : le critère est-il rempli ? (fenêtre du 2026-12-01 au 2028-09-30)",
    "pool": "P2b",
    "issues": [
     "oui",
@@ -6163,10 +8521,10 @@
    "auteurs": {
     "comparateur : taux de base": {
      "p": {
-      "oui": 2.2,
-      "non": 97.8
+      "oui": 2.1,
+      "non": 97.9
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -6174,7 +8532,7 @@
       "oui": 50.0,
       "non": 50.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "ensemble direct": {
@@ -6182,7 +8540,7 @@
       "oui": 7.0,
       "non": 93.0
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
     }
    },
@@ -6190,7 +8548,7 @@
   },
   {
    "id": "Q-EV-08",
-   "texte": "Ingérence étrangère visant la présidentielle : le critère est-il rempli ? (fenêtre du 2026-11-01 au 2028-09-30)",
+   "texte": "Ingérence étrangère visant la présidentielle : le critère est-il rempli ? (fenêtre du 2026-12-01 au 2028-09-30)",
    "pool": "P2b",
    "issues": [
     "oui",
@@ -6200,10 +8558,10 @@
    "auteurs": {
     "comparateur : taux de base": {
      "p": {
-      "oui": 58.5,
-      "non": 41.5
+      "oui": 56.9,
+      "non": 43.1
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -6211,15 +8569,15 @@
       "oui": 50.0,
       "non": 50.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "ensemble direct": {
      "p": {
-      "oui": 45.0,
-      "non": 55.0
+      "oui": 55.0,
+      "non": 45.0
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
     }
    },
@@ -6240,7 +8598,7 @@
       "oui": 14.7,
       "non": 85.3
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -6248,27 +8606,38 @@
       "oui": 50.0,
       "non": 50.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "réseau v0": {
      "p": {
-      "oui": 22.9,
-      "non": 77.1
+      "oui": 22.4,
+      "non": 77.6
      },
-     "emise": "2026-11-02T10:03:53+01:00",
+     "emise": "2026-12-01T08:12:46+01:00",
      "i80": [
-      18.2,
-      28.4
+      18.3,
+      27.3
      ]
     },
     "ensemble direct": {
      "p": {
-      "oui": 25.0,
-      "non": 75.0
+      "oui": 20.0,
+      "non": 80.0
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 24.9,
+      "non": 75.1
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      15.5,
+      34.5
+     ]
     }
    },
    "resolution": null
@@ -6288,7 +8657,7 @@
       "oui": 18.2,
       "non": 81.8
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -6296,34 +8665,45 @@
       "oui": 50.0,
       "non": 50.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "réseau v0": {
      "p": {
-      "oui": 82.6,
-      "non": 17.4
+      "oui": 82.1,
+      "non": 17.9
      },
-     "emise": "2026-11-02T10:03:53+01:00",
+     "emise": "2026-12-01T08:12:46+01:00",
      "i80": [
-      81.2,
-      84.2
+      80.2,
+      83.9
      ]
     },
     "ensemble direct": {
      "p": {
-      "oui": 70.0,
-      "non": 30.0
+      "oui": 75.0,
+      "non": 25.0
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 72.6,
+      "non": 27.4
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      68.2,
+      76.3
+     ]
     }
    },
    "resolution": null
   },
   {
    "id": "Q-EV-17",
-   "texte": "Président élu sans majorité de son groupe : le critère est-il rempli ? (fenêtre du 2026-11-01 au 2028-09-30)",
+   "texte": "Président élu sans majorité de son groupe : le critère est-il rempli ? (fenêtre du 2026-12-01 au 2028-09-30)",
    "pool": "P2b",
    "issues": [
     "oui",
@@ -6336,7 +8716,7 @@
       "oui": 66.7,
       "non": 33.3
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -6344,34 +8724,45 @@
       "oui": 50.0,
       "non": 50.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "réseau v0": {
      "p": {
-      "oui": 75.4,
-      "non": 24.6
+      "oui": 75.1,
+      "non": 24.9
      },
-     "emise": "2026-11-02T10:03:53+01:00",
+     "emise": "2026-12-01T08:12:46+01:00",
      "i80": [
-      69.4,
-      81.2
+      69.3,
+      80.1
      ]
     },
     "ensemble direct": {
      "p": {
-      "oui": 75.0,
-      "non": 25.0
+      "oui": 70.0,
+      "non": 30.0
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 78.4,
+      "non": 21.6
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      74.0,
+      83.0
+     ]
     }
    },
    "resolution": null
   },
   {
    "id": "Q-EV-C2",
-   "texte": "Crise d'ordre public grave outre-mer : le critère est-il rempli ? (fenêtre du 2026-11-01 au 2028-09-30)",
+   "texte": "Crise d'ordre public grave outre-mer : le critère est-il rempli ? (fenêtre du 2026-12-01 au 2028-09-30)",
    "pool": "P2b",
    "issues": [
     "oui",
@@ -6381,10 +8772,10 @@
    "auteurs": {
     "comparateur : taux de base": {
      "p": {
-      "oui": 19.8,
-      "non": 80.2
+      "oui": 19.0,
+      "non": 81.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -6392,15 +8783,15 @@
       "oui": 50.0,
       "non": 50.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "ensemble direct": {
      "p": {
-      "oui": 30.0,
-      "non": 70.0
+      "oui": 28.0,
+      "non": 72.0
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
     }
    },
@@ -6408,7 +8799,7 @@
   },
   {
    "id": "Q-EV-C3b",
-   "texte": "Accord sur le cadre financier européen avant fin septembre 2028 : le critère est-il rempli ? (fenêtre du 2026-11-01 au 2028-09-30)",
+   "texte": "Accord sur le cadre financier européen avant fin septembre 2028 : le critère est-il rempli ? (fenêtre du 2026-12-01 au 2028-09-30)",
    "pool": "P2b",
    "issues": [
     "oui",
@@ -6418,10 +8809,10 @@
    "auteurs": {
     "comparateur : taux de base": {
      "p": {
-      "oui": 92.1,
-      "non": 7.9
+      "oui": 91.2,
+      "non": 8.8
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -6429,15 +8820,15 @@
       "oui": 50.0,
       "non": 50.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "ensemble direct": {
      "p": {
-      "oui": 88.0,
-      "non": 12.0
+      "oui": 85.0,
+      "non": 15.0
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
     }
    },
@@ -6460,7 +8851,7 @@
       "avis rendu, incompatible": 46.5,
       "pas d'avis": 7.1
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -6469,16 +8860,16 @@
       "avis rendu, incompatible": 33.3,
       "pas d'avis": 33.3
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "ensemble direct": {
      "p": {
-      "avis rendu, compatible": 52.4,
-      "avis rendu, incompatible": 23.8,
-      "pas d'avis": 23.8
+      "avis rendu, compatible": 55.0,
+      "avis rendu, incompatible": 20.0,
+      "pas d'avis": 25.0
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
     }
    },
@@ -6530,11 +8921,20 @@
      "i80": null
     }
    },
-   "resolution": null
+   "resolution": {
+    "issue": "oui",
+    "date_fait": "2026-10-17"
+   },
+   "brier": {
+    "comparateur : taux de base": 0.4627,
+    "comparateur : 50 %": 0.5,
+    "réseau v0": 0.3698,
+    "ensemble direct": 0.245
+   }
   },
   {
    "id": "Q-EV-29",
-   "texte": "Militaires français en Ukraine : le critère est-il rempli ? (fenêtre du 2026-11-01 au 2028-09-30)",
+   "texte": "Militaires français en Ukraine : le critère est-il rempli ? (fenêtre du 2026-12-01 au 2028-09-30)",
    "pool": "P2b",
    "issues": [
     "oui",
@@ -6544,10 +8944,10 @@
    "auteurs": {
     "comparateur : taux de base": {
      "p": {
-      "oui": 15.9,
-      "non": 84.1
+      "oui": 15.3,
+      "non": 84.7
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -6555,15 +8955,15 @@
       "oui": 50.0,
       "non": 50.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "ensemble direct": {
      "p": {
-      "oui": 14.0,
-      "non": 86.0
+      "oui": 15.0,
+      "non": 85.0
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
     }
    },
@@ -6584,7 +8984,7 @@
       "oui": 16.7,
       "non": 83.3
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -6592,27 +8992,38 @@
       "oui": 50.0,
       "non": 50.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "réseau v0": {
      "p": {
-      "oui": 33.1,
-      "non": 66.9
+      "oui": 33.0,
+      "non": 67.0
      },
-     "emise": "2026-11-02T10:03:53+01:00",
+     "emise": "2026-12-01T08:12:46+01:00",
      "i80": [
-      31.1,
-      35.0
+      31.5,
+      34.5
      ]
     },
     "ensemble direct": {
      "p": {
-      "oui": 35.0,
-      "non": 65.0
+      "oui": 25.0,
+      "non": 75.0
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 43.1,
+      "non": 56.9
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      40.6,
+      45.5
+     ]
     }
    },
    "resolution": null
@@ -6632,7 +9043,7 @@
       "oui": 12.5,
       "non": 87.5
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -6640,18 +9051,18 @@
       "oui": 50.0,
       "non": 50.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "réseau v0": {
      "p": {
-      "oui": 16.3,
-      "non": 83.7
+      "oui": 16.5,
+      "non": 83.5
      },
-     "emise": "2026-11-02T10:03:53+01:00",
+     "emise": "2026-12-01T08:12:46+01:00",
      "i80": [
-      15.1,
-      17.6
+      15.3,
+      17.8
      ]
     },
     "ensemble direct": {
@@ -6659,15 +9070,26 @@
       "oui": 15.0,
       "non": 85.0
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 13.8,
+      "non": 86.2
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      12.5,
+      15.1
+     ]
     }
    },
    "resolution": null
   },
   {
    "id": "Q-EV-46",
-   "texte": "Achats ciblés de la BCE (TPI ou OMT) pour la France : le critère est-il rempli ? (fenêtre du 2026-11-01 au 2028-09-30)",
+   "texte": "Achats ciblés de la BCE (TPI ou OMT) pour la France : le critère est-il rempli ? (fenêtre du 2026-12-01 au 2028-09-30)",
    "pool": "P2b",
    "issues": [
     "oui",
@@ -6677,10 +9099,10 @@
    "auteurs": {
     "comparateur : taux de base": {
      "p": {
-      "oui": 4.5,
-      "non": 95.5
+      "oui": 4.3,
+      "non": 95.7
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -6688,27 +9110,38 @@
       "oui": 50.0,
       "non": 50.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "réseau v0": {
      "p": {
-      "oui": 4.5,
-      "non": 95.5
+      "oui": 4.6,
+      "non": 95.4
      },
-     "emise": "2026-11-02T10:03:53+01:00",
+     "emise": "2026-12-01T08:12:46+01:00",
      "i80": [
-      3.9,
-      5.1
+      3.7,
+      5.5
      ]
     },
     "ensemble direct": {
      "p": {
-      "oui": 8.0,
-      "non": 92.0
+      "oui": 6.0,
+      "non": 94.0
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 5.6,
+      "non": 94.4
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      1.8,
+      9.2
+     ]
     }
    },
    "resolution": null
@@ -6728,7 +9161,7 @@
       "oui": 20.5,
       "non": 79.5
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -6736,7 +9169,7 @@
       "oui": 50.0,
       "non": 50.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "ensemble direct": {
@@ -6744,7 +9177,7 @@
       "oui": 15.0,
       "non": 85.0
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
     }
    },
@@ -6765,7 +9198,7 @@
       "oui": 3.0,
       "non": 97.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -6773,15 +9206,15 @@
       "oui": 50.0,
       "non": 50.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "ensemble direct": {
      "p": {
-      "oui": 8.0,
-      "non": 92.0
+      "oui": 7.0,
+      "non": 93.0
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
     }
    },
@@ -6789,7 +9222,7 @@
   },
   {
    "id": "Q-EV-52",
-   "texte": "Journée de mobilisation significative (horizon 30 jours) : le critère est-il rempli ? (fenêtre du 2026-11-02 au 2028-09-30)",
+   "texte": "Journée de mobilisation significative (horizon 30 jours) : le critère est-il rempli ? (fenêtre du 2026-12-01 au 2028-09-30)",
    "pool": "P2b",
    "issues": [
     "oui",
@@ -6799,10 +9232,10 @@
    "auteurs": {
     "comparateur : taux de base": {
      "p": {
-      "oui": 80.0,
-      "non": 20.0
+      "oui": 78.6,
+      "non": 21.4
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "comparateur : 50 %": {
@@ -6810,27 +9243,38 @@
       "oui": 50.0,
       "non": 50.0
      },
-     "emise": "2026-11-01T08:01:01+01:00",
+     "emise": "2026-12-01T08:01:36+01:00",
      "i80": null
     },
     "réseau v0": {
      "p": {
-      "oui": 99.2,
-      "non": 0.8
+      "oui": 96.8,
+      "non": 3.2
      },
-     "emise": "2026-11-02T10:03:53+01:00",
+     "emise": "2026-12-01T08:12:46+01:00",
      "i80": [
-      98.6,
-      99.6
+      93.9,
+      99.2
      ]
     },
     "ensemble direct": {
      "p": {
-      "oui": 95.0,
-      "non": 5.0
+      "oui": 92.0,
+      "non": 8.0
      },
-     "emise": "2026-11-05T08:04:19+01:00",
+     "emise": "2026-12-01T08:10:15+01:00",
      "i80": null
+    },
+    "réseau v0 gelé": {
+     "p": {
+      "oui": 98.5,
+      "non": 1.5
+     },
+     "emise": "2026-12-01T08:13:31+01:00",
+     "i80": [
+      97.0,
+      99.4
+     ]
     }
    },
    "resolution": null
@@ -6839,10 +9283,107 @@
  "actualite": {
   "faits": [
    {
+    "fait": "budget-2027-ordonnances-recours",
+    "premier_jour": "2026-10-11",
+    "dernier_jour": "2026-11-30",
+    "titres": 6,
+    "sources": 4,
+    "concerne": [
+     "Q-EV-02",
+     "Q-EV-15"
+    ],
+    "stade": null,
+    "statut": "retombé",
+    "type": "fait public",
+    "allegation": false,
+    "vigilance": "élevé"
+   },
+   {
+    "fait": "hollande-retour-possible",
+    "premier_jour": "2026-11-01",
+    "dernier_jour": "2026-11-30",
+    "titres": 6,
+    "sources": 2,
+    "concerne": [
+     "Q-EV-05",
+     "Q-EV-19",
+     "Q-EV-40f"
+    ],
+    "stade": null,
+    "statut": "fait public non vérifié, en observation",
+    "type": "fait public",
+    "allegation": false,
+    "vigilance": "modéré"
+   },
+   {
+    "fait": "lettre-compromis-budget-2027",
+    "premier_jour": "2026-11-23",
+    "dernier_jour": "2026-11-30",
+    "titres": 5,
+    "sources": 4,
+    "concerne": [
+     "Q-EV-02",
+     "Q-EV-03",
+     "Q-EV-15"
+    ],
+    "stade": null,
+    "statut": "fait public non vérifié, en observation",
+    "type": "fait public",
+    "allegation": false,
+    "vigilance": "modéré"
+   },
+   {
+    "fait": "fonction-publique-greve-1er-decembre-appel",
+    "premier_jour": "2026-11-20",
+    "dernier_jour": "2026-11-30",
+    "titres": 4,
+    "sources": 3,
+    "concerne": [
+     "Q-EV-13"
+    ],
+    "stade": null,
+    "statut": "fait public non vérifié, en observation",
+    "type": "fait public",
+    "allegation": false,
+    "vigilance": "modéré"
+   },
+   {
+    "fait": "ps-contre-budget-2027",
+    "premier_jour": "2026-10-26",
+    "dernier_jour": "2026-11-30",
+    "titres": 3,
+    "sources": 3,
+    "concerne": [
+     "Q-EV-02",
+     "Q-EV-15"
+    ],
+    "stade": null,
+    "statut": "retombé",
+    "type": "fait public",
+    "allegation": false,
+    "vigilance": "modéré"
+   },
+   {
+    "fait": "enquete-pnf-cite-numerique-plainte",
+    "premier_jour": "2026-10-13",
+    "dernier_jour": "2026-11-30",
+    "titres": 2,
+    "sources": 2,
+    "concerne": [
+     "Q-EV-40b",
+     "Q-EV-41"
+    ],
+    "stade": "allégation",
+    "statut": "retombé",
+    "type": "mise en cause",
+    "allegation": true,
+    "vigilance": "modéré"
+   },
+   {
     "fait": "revelations-presse-ecrits-rn",
     "premier_jour": "2026-09-30",
-    "dernier_jour": "2026-11-27",
-    "titres": 79,
+    "dernier_jour": "2026-11-29",
+    "titres": 86,
     "sources": 7,
     "concerne": [
      "Q-EV-05",
@@ -6853,6 +9394,102 @@
     "type": "mise en cause",
     "allegation": true,
     "vigilance": "élevé"
+   },
+   {
+    "fait": "budget-2027-debat-senat",
+    "premier_jour": "2026-11-06",
+    "dernier_jour": "2026-11-29",
+    "titres": 27,
+    "sources": 4,
+    "concerne": [
+     "Q-EV-02"
+    ],
+    "stade": null,
+    "statut": "fait établi",
+    "type": "fait public",
+    "allegation": false,
+    "vigilance": "modéré"
+   },
+   {
+    "fait": "fuites-interieur-vers-rn-enquete",
+    "premier_jour": "2026-11-27",
+    "dernier_jour": "2026-11-29",
+    "titres": 8,
+    "sources": 4,
+    "concerne": [
+     "Q-EV-05",
+     "Q-EV-40a"
+    ],
+    "stade": "allégation",
+    "statut": "en observation",
+    "type": "mise en cause",
+    "allegation": true,
+    "vigilance": "modéré"
+   },
+   {
+    "fait": "primaire-bloc-central",
+    "premier_jour": "2026-10-15",
+    "dernier_jour": "2026-11-28",
+    "titres": 67,
+    "sources": 7,
+    "concerne": [
+     "Q-EV-40b",
+     "Q-EV-40d",
+     "Q-EV-40e",
+     "Q-EV-40g",
+     "Q-EV-41"
+    ],
+    "stade": null,
+    "statut": "fait public non vérifié, prolongé",
+    "type": "fait public",
+    "allegation": false,
+    "vigilance": "modéré"
+   },
+   {
+    "fait": "sp-revue-note-france",
+    "premier_jour": "2026-11-27",
+    "dernier_jour": "2026-11-28",
+    "titres": 7,
+    "sources": 3,
+    "concerne": [
+     "Q-EV-01"
+    ],
+    "stade": null,
+    "statut": "fait public non vérifié, en observation",
+    "type": "fait public",
+    "allegation": false,
+    "vigilance": "modéré"
+   },
+   {
+    "fait": "budget-2027-loi-speciale",
+    "premier_jour": "2026-10-12",
+    "dernier_jour": "2026-11-28",
+    "titres": 3,
+    "sources": 2,
+    "concerne": [
+     "Q-EV-02"
+    ],
+    "stade": null,
+    "statut": "retombé",
+    "type": "fait public",
+    "allegation": false,
+    "vigilance": "élevé"
+   },
+   {
+    "fait": "bce-dette-francaise-scenario-grece",
+    "premier_jour": "2026-11-28",
+    "dernier_jour": "2026-11-28",
+    "titres": 1,
+    "sources": 1,
+    "concerne": [
+     "Q-EV-01",
+     "Q-EV-46"
+    ],
+    "stade": null,
+    "statut": "fait public non vérifié, en observation",
+    "type": "fait public",
+    "allegation": false,
+    "vigilance": "modéré"
    },
    {
     "fait": "campagne-candidat-lfi",
@@ -7032,14 +9669,14 @@
     "vigilance": "modéré"
    },
    {
-    "fait": "mobilisation-etudiante-universite",
-    "premier_jour": "2026-11-24",
+    "fait": "cadre-financier-europeen-proposition",
+    "premier_jour": "2026-11-21",
     "dernier_jour": "2026-11-27",
     "titres": 5,
-    "sources": 1,
+    "sources": 4,
     "concerne": [
-     "Q-EV-10",
-     "Q-EV-47"
+     "Q-EV-C3a",
+     "Q-EV-C3b"
     ],
     "stade": null,
     "statut": "fait public non vérifié, en observation",
@@ -7048,14 +9685,14 @@
     "vigilance": "modéré"
    },
    {
-    "fait": "cadre-financier-europeen-proposition",
-    "premier_jour": "2026-11-21",
+    "fait": "mobilisation-etudiante-universite",
+    "premier_jour": "2026-11-24",
     "dernier_jour": "2026-11-27",
-    "titres": 4,
-    "sources": 3,
+    "titres": 5,
+    "sources": 1,
     "concerne": [
-     "Q-EV-C3a",
-     "Q-EV-C3b"
+     "Q-EV-10",
+     "Q-EV-47"
     ],
     "stade": null,
     "statut": "fait public non vérifié, en observation",
@@ -7095,18 +9732,18 @@
     "vigilance": "modéré"
    },
    {
-    "fait": "sp-revue-note-france",
+    "fait": "enquete-prets-parti-reconquete",
     "premier_jour": "2026-11-27",
     "dernier_jour": "2026-11-27",
     "titres": 1,
     "sources": 1,
     "concerne": [
-     "Q-EV-01"
+     "Q-EV-05"
     ],
-    "stade": null,
-    "statut": "fait public non vérifié, en observation",
-    "type": "fait public",
-    "allegation": false,
+    "stade": "allégation",
+    "statut": "en observation",
+    "type": "mise en cause",
+    "allegation": true,
     "vigilance": "modéré"
    },
    {
@@ -7171,21 +9808,6 @@
      "Q-EV-01",
      "Q-EV-03",
      "Q-EV-44"
-    ],
-    "stade": null,
-    "statut": "fait public non vérifié, en observation",
-    "type": "fait public",
-    "allegation": false,
-    "vigilance": "modéré"
-   },
-   {
-    "fait": "budget-2027-debat-senat",
-    "premier_jour": "2026-11-06",
-    "dernier_jour": "2026-11-26",
-    "titres": 11,
-    "sources": 3,
-    "concerne": [
-     "Q-EV-02"
     ],
     "stade": null,
     "statut": "fait public non vérifié, en observation",
@@ -7333,39 +9955,6 @@
     "vigilance": "modéré"
    },
    {
-    "fait": "lettre-compromis-budget-2027",
-    "premier_jour": "2026-11-23",
-    "dernier_jour": "2026-11-25",
-    "titres": 3,
-    "sources": 3,
-    "concerne": [
-     "Q-EV-02",
-     "Q-EV-03",
-     "Q-EV-15"
-    ],
-    "stade": null,
-    "statut": "fait public non vérifié, en observation",
-    "type": "fait public",
-    "allegation": false,
-    "vigilance": "modéré"
-   },
-   {
-    "fait": "hollande-retour-possible",
-    "premier_jour": "2026-11-01",
-    "dernier_jour": "2026-11-25",
-    "titres": 2,
-    "sources": 2,
-    "concerne": [
-     "Q-EV-19",
-     "Q-EV-40f"
-    ],
-    "stade": null,
-    "statut": "fait public non vérifié, en observation",
-    "type": "fait public",
-    "allegation": false,
-    "vigilance": "modéré"
-   },
-   {
     "fait": "plf-fin-de-gestion-examen",
     "premier_jour": "2026-11-24",
     "dernier_jour": "2026-11-25",
@@ -7408,25 +9997,6 @@
     ],
     "stade": null,
     "statut": "fait public non vérifié, en observation",
-    "type": "fait public",
-    "allegation": false,
-    "vigilance": "modéré"
-   },
-   {
-    "fait": "primaire-bloc-central",
-    "premier_jour": "2026-10-15",
-    "dernier_jour": "2026-11-24",
-    "titres": 66,
-    "sources": 7,
-    "concerne": [
-     "Q-EV-40b",
-     "Q-EV-40d",
-     "Q-EV-40e",
-     "Q-EV-40g",
-     "Q-EV-41"
-    ],
-    "stade": null,
-    "statut": "fait public non vérifié, prolongé",
     "type": "fait public",
     "allegation": false,
     "vigilance": "modéré"
@@ -7698,21 +10268,6 @@
     "statut": "retombé",
     "type": "mise en cause",
     "allegation": true,
-    "vigilance": "modéré"
-   },
-   {
-    "fait": "fonction-publique-greve-1er-decembre-appel",
-    "premier_jour": "2026-11-20",
-    "dernier_jour": "2026-11-20",
-    "titres": 1,
-    "sources": 1,
-    "concerne": [
-     "Q-EV-13"
-    ],
-    "stade": null,
-    "statut": "fait public non vérifié, en observation",
-    "type": "fait public",
-    "allegation": false,
     "vigilance": "modéré"
    },
    {
@@ -8668,22 +11223,6 @@
     "vigilance": "élevé"
    },
    {
-    "fait": "budget-2027-ordonnances-recours",
-    "premier_jour": "2026-10-11",
-    "dernier_jour": "2026-11-04",
-    "titres": 5,
-    "sources": 3,
-    "concerne": [
-     "Q-EV-02",
-     "Q-EV-15"
-    ],
-    "stade": null,
-    "statut": "retombé",
-    "type": "fait public",
-    "allegation": false,
-    "vigilance": "élevé"
-   },
-   {
     "fait": "cyberattaque-arkea-detournement",
     "premier_jour": "2026-11-04",
     "dernier_jour": "2026-11-04",
@@ -9263,22 +11802,6 @@
     "vigilance": "modéré"
    },
    {
-    "fait": "ps-contre-budget-2027",
-    "premier_jour": "2026-10-26",
-    "dernier_jour": "2026-10-26",
-    "titres": 1,
-    "sources": 1,
-    "concerne": [
-     "Q-EV-02",
-     "Q-EV-15"
-    ],
-    "stade": null,
-    "statut": "retombé",
-    "type": "fait public",
-    "allegation": false,
-    "vigilance": "modéré"
-   },
-   {
     "fait": "attaque-meurtriere-trappes-la-verriere",
     "premier_jour": "2026-10-23",
     "dernier_jour": "2026-10-25",
@@ -9617,21 +12140,6 @@
     "vigilance": "modéré"
    },
    {
-    "fait": "budget-2027-loi-speciale",
-    "premier_jour": "2026-10-12",
-    "dernier_jour": "2026-10-14",
-    "titres": 2,
-    "sources": 2,
-    "concerne": [
-     "Q-EV-02"
-    ],
-    "stade": null,
-    "statut": "retombé",
-    "type": "fait public",
-    "allegation": false,
-    "vigilance": "élevé"
-   },
-   {
     "fait": "commerce-chine-ue",
     "premier_jour": "2026-10-09",
     "dernier_jour": "2026-10-13",
@@ -9639,22 +12147,6 @@
     "sources": 2,
     "concerne": [
      "Q-EV-32"
-    ],
-    "stade": null,
-    "statut": "retombé",
-    "type": "fait public",
-    "allegation": false,
-    "vigilance": "modéré"
-   },
-   {
-    "fait": "enquete-pnf-cite-numerique-plainte",
-    "premier_jour": "2026-10-13",
-    "dernier_jour": "2026-10-13",
-    "titres": 1,
-    "sources": 1,
-    "concerne": [
-     "Q-EV-40b",
-     "Q-EV-41"
     ],
     "stade": null,
     "statut": "retombé",
@@ -9862,11 +12354,29 @@
   "sans_question": [
    {
     "fait": "societe-divers",
-    "titres": 130,
-    "titres_7_derniers_jours": 24,
+    "titres": 136,
+    "titres_7_derniers_jours": 30,
     "sources_distinctes": 6,
     "premier_jour": "2026-10-15",
-    "dernier_jour": "2026-11-27",
+    "dernier_jour": "2026-11-29",
+    "emergence": false
+   },
+   {
+    "fait": "espagne-elections-anticipees",
+    "titres": 33,
+    "titres_7_derniers_jours": 24,
+    "sources_distinctes": 6,
+    "premier_jour": "2026-10-05",
+    "dernier_jour": "2026-11-30",
+    "emergence": false
+   },
+   {
+    "fait": "arret-appel-financement-libyen",
+    "titres": 15,
+    "titres_7_derniers_jours": 15,
+    "sources_distinctes": 6,
+    "premier_jour": "2026-11-29",
+    "dernier_jour": "2026-11-30",
     "emergence": false
    },
    {
@@ -9897,102 +12407,84 @@
     "emergence": false
    },
    {
-    "fait": "tech-divers",
-    "titres": 32,
-    "titres_7_derniers_jours": 7,
-    "sources_distinctes": 4,
-    "premier_jour": "2026-10-16",
-    "dernier_jour": "2026-11-27",
-    "emergence": false
-   },
-   {
-    "fait": "societe-sante",
-    "titres": 34,
-    "titres_7_derniers_jours": 7,
-    "sources_distinctes": 5,
-    "premier_jour": "2026-10-16",
-    "dernier_jour": "2026-11-27",
-    "emergence": false
-   },
-   {
-    "fait": "culture-medias-divers",
-    "titres": 44,
-    "titres_7_derniers_jours": 7,
-    "sources_distinctes": 5,
-    "premier_jour": "2026-11-04",
-    "dernier_jour": "2026-11-27",
+    "fait": "emissions-public-senat-programmes",
+    "titres": 131,
+    "titres_7_derniers_jours": 12,
+    "sources_distinctes": 1,
+    "premier_jour": "2026-09-28",
+    "dernier_jour": "2026-11-30",
     "emergence": false
    },
    {
     "fait": "affaire-nvidia-demission",
-    "titres": 22,
-    "titres_7_derniers_jours": 7,
-    "sources_distinctes": 2,
-    "premier_jour": "2026-11-13",
-    "dernier_jour": "2026-11-26",
-    "emergence": false
-   },
-   {
-    "fait": "double-candidature-association-maires-polemique",
-    "titres": 8,
-    "titres_7_derniers_jours": 7,
-    "sources_distinctes": 4,
-    "premier_jour": "2026-11-23",
-    "dernier_jour": "2026-11-25",
-    "emergence": false
-   },
-   {
-    "fait": "espagne-elections-anticipees",
-    "titres": 15,
-    "titres_7_derniers_jours": 6,
-    "sources_distinctes": 6,
-    "premier_jour": "2026-10-05",
-    "dernier_jour": "2026-11-27",
-    "emergence": false
-   },
-   {
-    "fait": "emissions-franceinfo-podcasts",
-    "titres": 28,
-    "titres_7_derniers_jours": 6,
-    "sources_distinctes": 1,
-    "premier_jour": "2026-11-03",
-    "dernier_jour": "2026-11-27",
-    "emergence": false
-   },
-   {
-    "fait": "societe-justice-faits-divers",
-    "titres": 44,
-    "titres_7_derniers_jours": 5,
-    "sources_distinctes": 4,
-    "premier_jour": "2026-10-12",
-    "dernier_jour": "2026-11-27",
-    "emergence": false
-   },
-   {
-    "fait": "transports-mobilite-divers",
-    "titres": 28,
-    "titres_7_derniers_jours": 5,
+    "titres": 26,
+    "titres_7_derniers_jours": 11,
     "sources_distinctes": 3,
-    "premier_jour": "2026-10-14",
-    "dernier_jour": "2026-11-27",
+    "premier_jour": "2026-11-13",
+    "dernier_jour": "2026-11-29",
     "emergence": false
    },
    {
-    "fait": "bilan-maintien-ordre-17-octobre",
+    "fait": "negociations-commerciales-prix-grande-distribution",
+    "titres": 14,
+    "titres_7_derniers_jours": 9,
+    "sources_distinctes": 2,
+    "premier_jour": "2026-10-26",
+    "dernier_jour": "2026-11-30",
+    "emergence": false
+   },
+   {
+    "fait": "culture-medias-divers",
     "titres": 46,
-    "titres_7_derniers_jours": 5,
-    "sources_distinctes": 7,
+    "titres_7_derniers_jours": 9,
+    "sources_distinctes": 5,
+    "premier_jour": "2026-11-04",
+    "dernier_jour": "2026-11-29",
+    "emergence": false
+   },
+   {
+    "fait": "tech-divers",
+    "titres": 33,
+    "titres_7_derniers_jours": 8,
+    "sources_distinctes": 4,
     "premier_jour": "2026-10-16",
-    "dernier_jour": "2026-11-27",
+    "dernier_jour": "2026-11-28",
+    "emergence": false
+   },
+   {
+    "fait": "societe-sante",
+    "titres": 35,
+    "titres_7_derniers_jours": 8,
+    "sources_distinctes": 5,
+    "premier_jour": "2026-10-16",
+    "dernier_jour": "2026-11-30",
+    "emergence": false
+   },
+   {
+    "fait": "banquet-canon-francais-manifestations",
+    "titres": 8,
+    "titres_7_derniers_jours": 8,
+    "sources_distinctes": 4,
+    "premier_jour": "2026-11-28",
+    "dernier_jour": "2026-11-30",
+    "emergence": false
+   },
+   {
+    "fait": "climat-environnement",
+    "titres": 53,
+    "titres_7_derniers_jours": 7,
+    "sources_distinctes": 5,
+    "premier_jour": "2026-10-13",
+    "dernier_jour": "2026-11-28",
     "emergence": false
    },
    {
     "fait": "proces-assises-divers",
-    "titres": 19,
-    "titres_7_derniers_jours": 5,
+    "titres": 21,
+    "titres_7_derniers_jours": 7,
     "sources_distinctes": 4,
     "premier_jour": "2026-11-04",
-    "dernier_jour": "2026-11-27",
+    "dernier_jour": "2026-11-28",
     "emergence": false
    }
   ],
