@@ -492,7 +492,9 @@ def lois_a_priori(structure, tables, obs, n=1000, graine=7, passes=2):
 
 def valeur(c, traj, noeuds, fen):
     """Caractéristique c d'une trajectoire sur la fenêtre fen (début, fin) de la question."""
-    a = idx(c.get("debut") or fen[0])
+    # Début : le plus tardif de celui de la caractéristique et de celui de la question (passe du 2 décembre 2026 :
+    # EV-14b, début fixé au 2026-11-02, lisait le mois de novembre observé pour une question ouverte le 1er décembre).
+    a = idx(max(c["debut"], fen[0]) if c.get("debut") else fen[0])
     b = idx(min(c.get("fin") or fen[1], fen[1]) if c.get("fin") else fen[1])
     x = traj.get(c.get("noeud"), [])
     if c["type"] == "issue":
