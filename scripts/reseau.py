@@ -299,9 +299,13 @@ def cles_cas(n, etats, noeuds, prec=None):
     """Clés de la table par cas d'un nœud (« lois par cas », étape 4) : « prec=état » pour une variable d'état, puis
     « parent=état » dans l'ordre des parents. Un parent daté pas encore tranché est remplacé par sa loi a priori :
     rend la liste des (poids, clé). Parent absent : état de référence (variable), « non » (pivot à tout moment),
-    première issue (pivot daté sans loi a priori)."""
+    première issue (pivot daté sans loi a priori). Les parents de « parents_multiplicateurs » (structure) n'entrent
+    pas dans la clé : ils agissent par multiplicateurs sur la loi du cas (valeur_cas ; 4 décembre 2026)."""
     combos = [(1.0, [f"prec={prec}"] if prec is not None else [])]
+    hors = set(n.get("parents_multiplicateurs", []))
     for q in n.get("parents", []):
+        if pid(q) in hors:
+            continue
         qid, qn = pid(q), noeuds.get(pid(q), {})
         e = etats.get(qid)
         if e is None:
@@ -312,7 +316,8 @@ def cles_cas(n, etats, noeuds, prec=None):
 
 
 def valeur_cas(t, n, etats, noeuds, prec=None):
-    """Valeur de la table par cas (probabilité de fenêtre, ou loi), mélangée sur les parents non tranchés."""
+    """Valeur de la table par cas (probabilité de fenêtre, ou loi), mélangée sur les parents non tranchés, puis
+    multipliée par les multiplicateurs des parents hors clé (« parents_multiplicateurs » de la structure)."""
     acc = None
     for w, c in cles_cas(n, etats, noeuds, prec):
         v = t["cas"][c]
@@ -320,6 +325,10 @@ def valeur_cas(t, n, etats, noeuds, prec=None):
             acc = {k: (acc or {}).get(k, 0.0) + w * x for k, x in v.items()}
         else:
             acc = (acc or 0.0) + w * v
+    hors = [q for q in n.get("parents_multiplicateurs", []) if q in etats]
+    if hors and t.get("multiplicateurs") and acc is not None:
+        m = multiplicateurs(t, {q: etats[q] for q in hors})
+        acc = appliquer(acc, m) if isinstance(acc, dict) else p_modifiee(acc, m.get("oui", 1.0))
     return acc
 
 

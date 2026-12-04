@@ -1,0 +1,246 @@
+{
+ "evaluateur": "E43",
+ "date": "2026-12-04",
+ "format": "lois par cas v1",
+ "lecture": "Des cas qui ont la même loi peuvent être regroupés par un joker : remplacer, par exemple, « PV-VAINQ=PHI » par « PV-VAINQ=* » dans la clé, et supprimer les cas couverts ; chaque cas doit rester couvert, et le plus précis l'emporte. Pour chaque nœud et chaque cas (combinaison des états de ses parents, et état du mois précédent pour une variable d'état), donner la loi complète demandée : pour un pivot « à tout moment », la probabilité qu'il survienne sur toute sa fenêtre si ce cas valait pendant toute la fenêtre ; pour un pivot daté, la loi de ses issues à sa date ; pour une variable d'état, la loi de son état le mois suivant. Probabilités en fractions de somme 1. Chaque cas a une justification : un fait sourcé (URL ou référence) ou la mention « jugement » suivie du raisonnement. Donner enfin, dans « direct », votre probabilité pour chaque question indiquée, jugée directement ; elle sert à vérifier que vos lois sont cohérentes avec votre avis d'ensemble, pas de cible. Pour un pivot « à tout moment » dont un parent est lui-même un événement (une censure, une dissolution), le cas « parent=oui » s'applique au reste de la fenêtre à partir de sa survenue. Un verrou (« verrous ») rend la survenue impossible pendant la durée indiquée, quel que soit le cas : ne pas le recompter dans les probabilités.",
+ "noeuds": {
+  "VE-TGAUCHE": {
+   "nom": "Candidat de gauche en tête des intentions de vote",
+   "nature": "variable d'état",
+   "parents": [
+    {
+     "id": "PV-SOUTIEN",
+     "nom": "Bénéficiaire du soutien des Écologistes à la présidentielle",
+     "etats": [
+      "pas de soutien",
+      "Glucksmann",
+      "Mélenchon",
+      "autre ou non désigné"
+     ],
+     "decalage": 0,
+     "definition": "personne soutenue par les Écologistes, d'après leur vote du 10 au 13 décembre 2026 ou la première annonce officielle de leurs instances au plus tard le 31 janvier 2027 ; « pas de soutien » si le vote retient la candidature autonome ou n'a pas lieu ; « autre ou non désigné » si le soutien est voté sans bénéficiaire nommé au 31 janvier"
+    }
+   ],
+   "definition": "hypothèses de premier tour du mois qui testent Édouard Philippe (comme VE-SOND), moyenne du mois de chaque candidat de gauche testé dans au moins la moitié des hypothèses, sans correction (scripts/etat.py) : « serré » si les deux premiers candidats de gauche sont à 2 points ou moins l'un de l'autre ; sinon le candidat en tête (« autre » s'il n'est ni Mélenchon ni Glucksmann)",
+   "date": null,
+   "fenetre": null,
+   "issues": [
+    "Mélenchon",
+    "serré",
+    "Glucksmann",
+    "autre"
+   ],
+   "cas": {
+    "prec=Mélenchon|PV-SOUTIEN=pas de soutien": {
+     "loi": {
+      "Mélenchon": 0.91,
+      "serré": 0.08,
+      "Glucksmann": 0.01,
+      "autre": 0
+     },
+     "justification": "jugement : série du dossier, état Mélenchon conservé 6 mois de suite (mai-nov. 2026), écart de 7,3 points en novembre ; Ifop mi-novembre Mélenchon 17-19,5 contre Glucksmann 8-11,5 (https://www.lalibre.be/international/europe/elections-france/2026/11/18/un-candidat-en-chute-libre-une-entree-surprenante-ce-que-president-les-derniers-sondages-pour-la-presidentielle-2027-2DK6TJLX5ZB43FPVZUP3TRUE3M/). Un refus du protocole par les adhérents relance une candidature Tondelier (2,6) qui prend surtout à Mélenchon et rouvre un peu la course : persistance un peu plus basse. Précédent 2017 : une tête de gauche de quelques points peut se perdre en 4-6 semaines sous un choc (https://www.parismatch.be/actualites/politique/2017/03/27/jean-luc-melenchon-depasse-hamon-et-seduit-les-ecoeures-de-la-politique-BQB75B3D45EGPKF3FW54MITLXM/), mais 2022 montre aussi une tête stable de bout en bout."
+    },
+    "prec=Mélenchon|PV-SOUTIEN=Glucksmann": {
+     "loi": {
+      "Mélenchon": 0.84,
+      "serré": 0.14,
+      "Glucksmann": 0.02,
+      "autre": 0
+     },
+     "justification": "jugement : soutien écologiste à Glucksmann = renversement improbable après l'accord LFI-Écologistes (https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-laccord-historique-conclu-entre-les-ecologistes-et-lfi) ; il apporterait 2-3 points et une dynamique, mais l'écart moyen de l'état Mélenchon (souvent >5 points) ne se comble pas en un mois ; passage par « serré » d'abord."
+    },
+    "prec=Mélenchon|PV-SOUTIEN=Mélenchon": {
+     "loi": {
+      "Mélenchon": 0.95,
+      "serré": 0.045,
+      "Glucksmann": 0.005,
+      "autre": 0
+     },
+     "justification": "jugement : cas de base (protocole Écologistes-LFI publié, vote du 10-13 décembre, https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-laccord-historique-conclu-entre-les-ecologistes-et-lfi). Report de Tondelier (2,6) sur Mélenchon, Génération.s et retrait de Ruffin : l'écart s'élargit ; seule menace, une consolidation du centre-gauche autour de Glucksmann quand Philippe baisse. Persistance mensuelle ~95 %, cohérente avec 6 transitions sur 6 conservées dans la série."
+    },
+    "prec=Mélenchon|PV-SOUTIEN=autre ou non désigné": {
+     "loi": {
+      "Mélenchon": 0.92,
+      "serré": 0.07,
+      "Glucksmann": 0.01,
+      "autre": 0
+     },
+     "justification": "jugement : soutien sans bénéficiaire = statu quo à peu près neutre ; persistance proche du cas de base, un peu en dessous car l'électorat écologiste reste disponible."
+    },
+    "prec=serré|PV-SOUTIEN=pas de soutien": {
+     "loi": {
+      "Mélenchon": 0.3,
+      "serré": 0.55,
+      "Glucksmann": 0.15,
+      "autre": 0
+     },
+     "justification": "jugement : dans la série, « serré » persiste le plus souvent (5 fois sur 7 mois consécutifs observés) et en sort plutôt vers Mélenchon (avril→mai 2026, avril→mai 2025) ; en mars 2017 le passage « serré » a duré environ un mois avant que Mélenchon ne prenne nettement la tête (https://www.parismatch.be/actualites/politique/2017/03/27/jean-luc-melenchon-depasse-hamon-et-seduit-les-ecoeures-de-la-politique-BQB75B3D45EGPKF3FW54MITLXM/). Biais vers Mélenchon dû à sa dynamique de fin 2026."
+    },
+    "prec=serré|PV-SOUTIEN=Glucksmann": {
+     "loi": {
+      "Mélenchon": 0.15,
+      "serré": 0.55,
+      "Glucksmann": 0.3,
+      "autre": 0
+     },
+     "justification": "jugement : le soutien écologiste (2-4 points) suffit à départager une course serrée en faveur de son bénéficiaire."
+    },
+    "prec=serré|PV-SOUTIEN=Mélenchon": {
+     "loi": {
+      "Mélenchon": 0.42,
+      "serré": 0.53,
+      "Glucksmann": 0.05,
+      "autre": 0
+     },
+     "justification": "jugement : même raisonnement, le soutien et le report Tondelier poussent Mélenchon hors de la zone des 2 points."
+    },
+    "prec=serré|PV-SOUTIEN=autre ou non désigné": {
+     "loi": {
+      "Mélenchon": 0.28,
+      "serré": 0.57,
+      "Glucksmann": 0.15,
+      "autre": 0
+     },
+     "justification": "jugement : comme « pas de soutien », sans candidature écologiste autonome qui pèse sur Mélenchon."
+    },
+    "prec=Glucksmann|PV-SOUTIEN=pas de soutien": {
+     "loi": {
+      "Mélenchon": 0.04,
+      "serré": 0.24,
+      "Glucksmann": 0.72,
+      "autre": 0
+     },
+     "justification": "jugement : état observé une seule fois (septembre 2025), suivi de « serré » : la tête de Glucksmann a été moins stable que celle de Mélenchon. Persistance ~70 % ; Hamon 2017 a perdu sa tête en environ 6 semaines (https://www.parismatch.be/actualites/politique/2017/03/27/jean-luc-melenchon-depasse-hamon-et-seduit-les-ecoeures-de-la-politique-BQB75B3D45EGPKF3FW54MITLXM/)."
+    },
+    "prec=Glucksmann|PV-SOUTIEN=Glucksmann": {
+     "loi": {
+      "Mélenchon": 0.02,
+      "serré": 0.16,
+      "Glucksmann": 0.82,
+      "autre": 0
+     },
+     "justification": "jugement : soutien écologiste au candidat en tête = consolidation (vote utile), persistance plus forte."
+    },
+    "prec=Glucksmann|PV-SOUTIEN=Mélenchon": {
+     "loi": {
+      "Mélenchon": 0.08,
+      "serré": 0.32,
+      "Glucksmann": 0.6,
+      "autre": 0
+     },
+     "justification": "jugement : soutien écologiste au poursuivant = rattrapage plausible, mais une tête de plus de 2 points résiste en général au moins un mois."
+    },
+    "prec=Glucksmann|PV-SOUTIEN=autre ou non désigné": {
+     "loi": {
+      "Mélenchon": 0.04,
+      "serré": 0.22,
+      "Glucksmann": 0.74,
+      "autre": 0
+     },
+     "justification": "jugement : statu quo, proche de « pas de soutien »."
+    },
+    "prec=autre|PV-SOUTIEN=pas de soutien": {
+     "loi": {
+      "Mélenchon": 0.1,
+      "serré": 0.25,
+      "Glucksmann": 0.05,
+      "autre": 0.6
+     },
+     "justification": "jugement : état jamais observé (Tondelier ≤5,5, Roussel ≤4 dans toute la série) ; il supposerait un choc (retrait de Mélenchon, entrée d'une figure nouvelle). Une tête née d'un choc est fragile : persistance ~60 %, retour vers « serré » ou vers Mélenchon."
+    },
+    "prec=autre|PV-SOUTIEN=Glucksmann": {
+     "loi": {
+      "Mélenchon": 0.05,
+      "serré": 0.25,
+      "Glucksmann": 0.15,
+      "autre": 0.55
+     },
+     "justification": "jugement : même cas, le soutien écologiste à Glucksmann accélère son retour en tête."
+    },
+    "prec=autre|PV-SOUTIEN=Mélenchon": {
+     "loi": {
+      "Mélenchon": 0.15,
+      "serré": 0.25,
+      "Glucksmann": 0.05,
+      "autre": 0.55
+     },
+     "justification": "jugement : même cas, le soutien écologiste à Mélenchon accélère son retour en tête (si Mélenchon est encore candidat)."
+    },
+    "prec=autre|PV-SOUTIEN=autre ou non désigné": {
+     "loi": {
+      "Mélenchon": 0.08,
+      "serré": 0.22,
+      "Glucksmann": 0.05,
+      "autre": 0.65
+     },
+     "justification": "jugement : un soutien sans bénéficiaire nommé peut aller au candidat « autre » lui-même (par exemple une candidature commune nouvelle) : persistance un peu plus forte."
+    }
+   },
+   "verrous": []
+  }
+ },
+ "direct": {
+  "EV-40a": {
+   "critere": "Marine Le Pen figure sur la liste des deux candidats admis au second tour de l'élection présidentielle de 2027, établie par le Conseil constitutionnel après le premier tour (en tenant compte d'un éventuel retrait, selon l'article 7 de la Constitution). Si un candidat est élu dès le premier tour, la réponse est « oui » pour lui seul.",
+   "fenetre": {
+    "debut": "2026-10-03",
+    "fin": "2027-04-18"
+   },
+   "probabilite": 0.84
+  },
+  "EV-40b": {
+   "critere": "Édouard Philippe figure sur la liste des deux candidats admis au second tour de l'élection présidentielle de 2027, établie par le Conseil constitutionnel après le premier tour (en tenant compte d'un éventuel retrait, selon l'article 7 de la Constitution). Si un candidat est élu dès le premier tour, la réponse est « oui » pour lui seul.",
+   "fenetre": {
+    "debut": "2026-10-03",
+    "fin": "2027-04-18"
+   },
+   "probabilite": 0.17
+  },
+  "EV-40c": {
+   "critere": "Jean-Luc Mélenchon figure sur la liste des deux candidats admis au second tour de l'élection présidentielle de 2027, établie par le Conseil constitutionnel après le premier tour (en tenant compte d'un éventuel retrait, selon l'article 7 de la Constitution). Si un candidat est élu dès le premier tour, la réponse est « oui » pour lui seul.",
+   "fenetre": {
+    "debut": "2026-10-03",
+    "fin": "2027-04-18"
+   },
+   "probabilite": 0.55
+  },
+  "EV-40f": {
+   "critere": "Raphaël Glucksmann figure sur la liste des deux candidats admis au second tour de l'élection présidentielle de 2027, établie par le Conseil constitutionnel après le premier tour (en tenant compte d'un éventuel retrait, selon l'article 7 de la Constitution). Si un candidat est élu dès le premier tour, la réponse est « oui » pour lui seul.",
+   "fenetre": {
+    "debut": "2026-10-03",
+    "fin": "2027-04-18"
+   },
+   "probabilite": 0.04
+  }
+ },
+ "date_du_jour": "2026-12-04",
+ "etat_actuel": "VE-TGAUCHE observé « Mélenchon » chaque mois de mai à novembre 2026 ; PV-SOUTIEN non tranché (vote des adhérents écologistes du 10 au 13 décembre 2026).",
+ "multiplicateurs_duel": {
+  "lecture": "PV-DUEL (duel du second tour, 18 avril 2027 ; issues RN-PHI, RN-ATT, RN-MEL, RN-GLU, RN-RET, RN-LIS, RN-AUT, PHI-MEL, PHI-GLU, AUTRE). Ses autres parents restent fixés : bloc deuxième derrière le RN dans les sondages (VE-SOND : centre, serré, gauche, droite), candidatures au centre (PV-BLOC), candidature Le Pen (PV-LEPEN), soutien des Écologistes (PV-SOUTIEN). Ajouter VE-TGAUCHE en avril 2027 comme parent : pour chaque état ci-dessous, donner le multiplicateur sur le poids de chaque issue PAR RAPPORT à l'état de référence « serré » (Mélenchon et Glucksmann à 2 points ou moins), toutes choses égales par ailleurs, y compris le bloc deuxième et le soutien des Écologistes. 1 = sans effet. Les issues non listées valent 1 (elles ne dépendent pas de qui mène la gauche). Justifier chaque état par un fait sourcé ou « jugement » suivi du raisonnement.",
+  "reference": "serré",
+  "etats": {
+   "Mélenchon": {
+    "RN-MEL": 1.8,
+    "RN-GLU": 0.12,
+    "PHI-MEL": 1.8,
+    "PHI-GLU": 0.12,
+    "justification": "jugement : à « serré », le dossier dit que la table répartit la qualification de la gauche presque à parts égales entre Mélenchon et Glucksmann. Avec une tête de plus de 2 points en avril (à deux semaines du vote), le candidat de gauche qualifié est presque toujours celui qui mène : rapport ~15:1 contre ~1:1. Le poids total de la gauche qualifiée monte un peu (vote utile, moins de dispersion), d'où 1,8 + 0,12 > 2 × 1. Précédents : 2017, Mélenchon en tête de la gauche en avril et seul à jouer la qualification (19,6 contre 6,4 pour Hamon, https://www.parismatch.be/actualites/politique/2017/03/27/jean-luc-melenchon-depasse-hamon-et-seduit-les-ecoeures-de-la-politique-BQB75B3D45EGPKF3FW54MITLXM/) ; 2022, Mélenchon troisième à 1,2 point de Le Pen."
+   },
+   "Glucksmann": {
+    "RN-MEL": 0.12,
+    "RN-GLU": 1.9,
+    "PHI-MEL": 0.12,
+    "PHI-GLU": 1.9,
+    "justification": "jugement : symétrique de l'état Mélenchon. Un peu plus fort pour Glucksmann en tête, car il peut aussi attirer des électeurs du centre (Philippe en baisse, https://www.lalibre.be/international/europe/elections-france/2026/11/18/un-candidat-en-chute-libre-une-entree-surprenante-ce-que-president-les-derniers-sondages-pour-la-presidentielle-2027-2DK6TJLX5ZB43FPVZUP3TRUE3M/), et sa tête impliquerait une dynamique récente."
+   },
+   "autre": {
+    "RN-MEL": 0.3,
+    "RN-GLU": 0.3,
+    "PHI-MEL": 0.3,
+    "PHI-GLU": 0.3,
+    "justification": "jugement : si un autre candidat de gauche mène en avril, la qualification à gauche passe surtout par lui (issue AUTRE) ; Mélenchon et Glucksmann gardent une chance résiduelle s'ils sont à peine derrière (seuil de 2 points). Multiplicateur commun 0,3."
+   }
+  }
+ },
+ "direct_lecture": "Probabilité de oui, jugée directement à la date du jour, en intégrant tout ce que vous savez ; contrôle de cohérence, pas une cible."
+}

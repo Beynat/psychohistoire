@@ -1,5 +1,5 @@
 {
- "version": "structure v0.11 (16 octobre 2026, décisions de Nathan : état « serré » de VE-SOND, pivot PV-SOUTIEN relié au duel et aux sondages) ; structure v0.10.1 (16 octobre 2026, revue de Nathan : définition de l'hypothèse principale de VE-SOND et VE-RN écrite, justification fausse de la feuille PV-GAUCHE corrigée, dérogations déclarées aux contrôles de vraisemblance) ; structure v0.10 (11 octobre 2026, étape 13 : sous-réseau mouvements et ordre public — VE-LYCEE décalé parent de VE-MOBIL, pivot PV-CASSEURS, satellites EV-48, EV-49, EV-03, EV-44, EV-23, EV-14b) ; structure v0.9 (10 octobre 2026, étape 10 : profils de risque élicités sur tranches de dates réelles pour huit pivots « à tout moment », départ immédiat du Premier ministre après censure) ; structure v0.8 (10 octobre 2026, étape 9 : points d'entrée des chocs, nœud rare PV-VACANCE) ; structure v0.7.1 (10 octobre 2026, étape 5 : issue « autre candidat RN », PV-RNAUTRE, hypothèse H-01) ; v0.6 : calendrier sourcé ; v0.5 : verrous de l'article 12 ; v0.7.1 : sens attendus de liens, feuilles assumées, anciens identifiants (étape 7)",
+ "version": "structure v0.12 (4 décembre 2026, demande de Nathan : le duel doit mieux réagir — variable VE-TGAUCHE, candidat de gauche en tête des sondages, parent de PV-DUEL par multiplicateurs hors clé) ; structure v0.11 (16 octobre 2026, décisions de Nathan : état « serré » de VE-SOND, pivot PV-SOUTIEN relié au duel et aux sondages) ; structure v0.10.1 (16 octobre 2026, revue de Nathan : définition de l'hypothèse principale de VE-SOND et VE-RN écrite, justification fausse de la feuille PV-GAUCHE corrigée, dérogations déclarées aux contrôles de vraisemblance) ; structure v0.10 (11 octobre 2026, étape 13 : sous-réseau mouvements et ordre public — VE-LYCEE décalé parent de VE-MOBIL, pivot PV-CASSEURS, satellites EV-48, EV-49, EV-03, EV-44, EV-23, EV-14b) ; structure v0.9 (10 octobre 2026, étape 10 : profils de risque élicités sur tranches de dates réelles pour huit pivots « à tout moment », départ immédiat du Premier ministre après censure) ; structure v0.8 (10 octobre 2026, étape 9 : points d'entrée des chocs, nœud rare PV-VACANCE) ; structure v0.7.1 (10 octobre 2026, étape 5 : issue « autre candidat RN », PV-RNAUTRE, hypothèse H-01) ; v0.6 : calendrier sourcé ; v0.5 : verrous de l'article 12 ; v0.7.1 : sens attendus de liens, feuilles assumées, anciens identifiants (étape 7)",
  "description": "Réseau bayésien dynamique v0, pas mensuel d'octobre 2026 à septembre 2028. Révisé après le pré-mortem du 10 octobre (scratchpad, rapport de 32 causes) : aucun cycle au sein d'un mois (liens au mois précédent marqués « decalage »: 1), au plus trois parents (exception : PV-CASSEURS, quatre parents dont trois pivots binaires, 24 cas élicités, étape 13), pivots électoraux par personnes, dette découpée en note, procédure de déficit excessif et TPI ouverts dès octobre 2026, dissolution et censure découpées avant et après la présidentielle, changement de gouvernement ajouté. Hors réseau (notés sur l'ensemble et les comparateurs) : EV-36, EV-06, international, climat, sécurité ; EV-03, EV-44, EV-23 et EV-14b raccordés par des tables de mesure à l'étape 13.",
  "codes_candidats": {
   "RN": "candidat du RN (Marine Le Pen si PV-LEPEN = candidate ; sinon Jordan Bardella, ou un autre candidat si PV-RNAUTRE = oui)",
@@ -127,6 +127,22 @@
     "PV-SOUTIEN"
    ],
    "definition": "hypothèses de premier tour du mois qui testent Édouard Philippe, chaque bloc (centre, gauche, droite) compté par son candidat le mieux placé, moyenne du mois sans correction de l'erreur historique (scripts/etat.py) : « serré » si les deux premiers blocs derrière le RN sont à 2 points ou moins l'un de l'autre ; sinon le bloc deuxième, devant le troisième de plus de 2 points",
+   "source": "data/etat/sondages.jsonl"
+  },
+  {
+   "id": "VE-TGAUCHE",
+   "nom": "Candidat de gauche en tête des intentions de vote",
+   "etats": [
+    "Mélenchon",
+    "serré",
+    "Glucksmann",
+    "autre"
+   ],
+   "reference": "serré",
+   "parents": [
+    "PV-SOUTIEN"
+   ],
+   "definition": "hypothèses de premier tour du mois qui testent Édouard Philippe (comme VE-SOND), moyenne du mois de chaque candidat de gauche testé dans au moins la moitié des hypothèses, sans correction (scripts/etat.py) : « serré » si les deux premiers candidats de gauche sont à 2 points ou moins l'un de l'autre ; sinon le candidat en tête (« autre » s'il n'est ni Mélenchon ni Glucksmann)",
    "source": "data/etat/sondages.jsonl"
   },
   {
@@ -757,7 +773,8 @@
     "PV-BLOC",
     "VE-SOND",
     "PV-LEPEN",
-    "PV-SOUTIEN"
+    "PV-SOUTIEN",
+    "VE-TGAUCHE"
    ],
    "date": "2027-04-18",
    "exclusions": {
@@ -788,7 +805,22 @@
      "etat": "Mélenchon",
      "issue": "RN-MEL",
      "signe": "+"
+    },
+    {
+     "parent": "VE-TGAUCHE",
+     "etat": "Mélenchon",
+     "issue": "RN-MEL",
+     "signe": "+"
+    },
+    {
+     "parent": "VE-TGAUCHE",
+     "etat": "Glucksmann",
+     "issue": "RN-GLU",
+     "signe": "+"
     }
+   ],
+   "parents_multiplicateurs": [
+    "VE-TGAUCHE"
    ]
   },
   {

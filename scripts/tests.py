@@ -1091,7 +1091,7 @@ def test_processus_etape6():
     import rapides, reseau
     import unittest.mock as um
     qs = rapides.generer("2026-11-01", "2026-11")
-    assert any(q["details"]["rapide"] == "jalon" for q in qs) and sum(q["details"]["rapide"] == "variable" for q in qs) == 6
+    assert any(q["details"]["rapide"] == "jalon" for q in qs) and sum(q["details"]["rapide"] == "variable" for q in qs) == len(json.loads((Path(__file__).resolve().parent.parent / "modele/reseau/structure_v0.json").read_text())["variables_etat"])
     assert all(q["pool"] == "PR" and q["type"] == "rapide" for q in qs)
     racine = Path(__file__).resolve().parent.parent
     S = json.loads((racine / "modele/reseau/structure_v0.json").read_text())
@@ -1845,6 +1845,43 @@ def test_blocs_des_sondages():
                  "Bouamrane", "Philippot", "Lassalle", "Maréchal", "Villiers", "Vote blanc"}
     orphelins = {n for n in noms if etat.bloc(n) is None and n not in sans_bloc}
     assert not orphelins, f"candidats sans bloc ni exclusion déclarée : {sorted(orphelins)}"
+
+
+def test_parents_par_multiplicateurs():
+    """4 décembre 2026 (demande de Nathan : le duel doit mieux réagir) : VE-TGAUCHE, candidat de gauche en tête des
+    sondages, agit sur PV-DUEL par multiplicateurs hors clé de cas (« parents_multiplicateurs ») ; son état est
+    calculé par scripts/etat.py. Contrôle par mutation : sans l'application des multiplicateurs dans
+    reseau.valeur_cas, ou sans l'exclusion du parent dans reseau.cles_cas, ce test échoue."""
+    import etat, reseau
+    racine = Path(__file__).resolve().parent.parent
+    S = json.loads((racine / "modele/reseau/structure_v0.json").read_text())
+    T = json.loads((racine / "modele/reseau/tables_v0.json").read_text())
+    noeuds = reseau.noeuds_de(S)
+    n, t = noeuds["PV-DUEL"], T["noeuds"]["PV-DUEL"]
+    assert "VE-TGAUCHE" in n["parents_multiplicateurs"] and "VE-TGAUCHE" in t["multiplicateurs"]
+    assert all("VE-TGAUCHE" not in c for c in t["cas"])
+    cles = reseau.cles_cas(n, {"VE-TGAUCHE": "Mélenchon"}, noeuds)
+    assert all("VE-TGAUCHE" not in c for _, c in cles)
+    ref, mel = reseau.effet_local(n, t, noeuds, "VE-TGAUCHE", "Mélenchon", "RN-MEL")
+    _, glu = reseau.effet_local(n, t, noeuds, "VE-TGAUCHE", "Mélenchon", "RN-GLU")
+    assert mel > ref * 1.1 and glu < reseau.effet_local(n, t, noeuds, "VE-TGAUCHE", "serré", "RN-GLU")[0] * 0.9, (ref, mel, glu)
+    tg = lambda m, g: [{"Mélenchon": m, "Glucksmann": g, "Philippe": 12.0, "Le Pen": 33.0}]
+    assert etat.etat_tete_gauche(tg(18.0, 11.0)) == "Mélenchon"
+    assert etat.etat_tete_gauche(tg(12.0, 13.5)) == "serré"
+    assert etat.etat_tete_gauche(tg(9.0, 14.0)) == "Glucksmann"
+
+
+def test_mois_en_cours_des_sondages():
+    """4 décembre 2026 : le mois en cours des variables de sondage est recalculé à chaque relevé ; les mois passés
+    et les autres variables restent tels qu'inscrits. Contrôle par mutation : sans la branche du mois en cours dans
+    etat.completer, ou en l'étendant aux autres variables, ce test échoue."""
+    import etat
+    o = {"etats": {"VE-SOND": {"2026-11": "gauche", "2026-12": "serré"}, "VE-MOBIL": {"2026-12": "calme"}}}
+    e = {"VE-SOND": {"2026-11": "centre", "2026-12": "gauche"}, "VE-MOBIL": {"2026-12": "forte"},
+         "VE-TGAUCHE": {"2026-12": "Mélenchon"}, "_corrigee": {"2026-12": {}}}
+    r = etat.completer(o, e, "2026-12")["etats"]
+    assert r["VE-SOND"] == {"2026-11": "gauche", "2026-12": "gauche"}
+    assert r["VE-MOBIL"]["2026-12"] == "calme" and r["VE-TGAUCHE"]["2026-12"] == "Mélenchon" and "_corrigee" not in r
 
 
 if __name__ == "__main__":

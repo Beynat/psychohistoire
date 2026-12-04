@@ -1,5 +1,5 @@
 {
- "version": "tables v0.12 (23 novembre 2026, question de Nathan sur le duel figé, lot L9 : persistance de VE-SOND réélicitée sur dossier sourcé, E37 et E38 Opus, E39 Sonnet, deux rondes IDEA ; VE-SOND seul)",
+ "version": "tables v0.13 (4 décembre 2026, demande de Nathan : le duel doit mieux réagir ; lot L10 : VE-TGAUCHE, transition sur dossier sourcé et multiplicateurs sur PV-DUEL, E43 et E44 Opus, E45 Sonnet, deux rondes IDEA)",
  "evaluateurs": [
   "E1",
   "E2",
@@ -3672,7 +3672,30 @@
     "E36"
    ],
    "format": "lois par cas v1",
-   "alertes": []
+   "alertes": [],
+   "multiplicateurs": {
+    "VE-TGAUCHE": {
+     "Mélenchon": {
+      "RN-MEL": 1.7125,
+      "RN-GLU": 0.199,
+      "PHI-MEL": 1.6802,
+      "PHI-GLU": 0.2033
+     },
+     "Glucksmann": {
+      "RN-MEL": 0.2008,
+      "RN-GLU": 1.7981,
+      "PHI-MEL": 0.208,
+      "PHI-GLU": 1.7813
+     },
+     "autre": {
+      "RN-MEL": 0.2823,
+      "RN-GLU": 0.3347,
+      "PHI-MEL": 0.2823,
+      "PHI-GLU": 0.3347
+     }
+    }
+   },
+   "multiplicateurs_source": "lot L10 (4 décembre 2026), moyenne géométrique des multiplicateurs de E43, E44, E45 (ronde 2), référence « serré »"
   },
   "PV-VAINQ": {
    "cas": {
@@ -4718,6 +4741,127 @@
    ],
    "format": "lois par cas v1",
    "alertes": []
+  },
+  "VE-TGAUCHE": {
+   "cas": {
+    "prec=Mélenchon|PV-SOUTIEN=pas de soutien": {
+     "Mélenchon": 0.90994,
+     "serré": 0.07807,
+     "Glucksmann": 0.00928,
+     "autre": 0.00271
+    },
+    "prec=Mélenchon|PV-SOUTIEN=Glucksmann": {
+     "Mélenchon": 0.83718,
+     "serré": 0.14008,
+     "Glucksmann": 0.01932,
+     "autre": 0.00343
+    },
+    "prec=Mélenchon|PV-SOUTIEN=Mélenchon": {
+     "Mélenchon": 0.94983,
+     "serré": 0.04499,
+     "Glucksmann": 0.00391,
+     "autre": 0.00126
+    },
+    "prec=Mélenchon|PV-SOUTIEN=autre ou non désigné": {
+     "Mélenchon": 0.91631,
+     "serré": 0.07316,
+     "Glucksmann": 0.00824,
+     "autre": 0.00229
+    },
+    "prec=serré|PV-SOUTIEN=pas de soutien": {
+     "Mélenchon": 0.2986,
+     "serré": 0.56724,
+     "Glucksmann": 0.12415,
+     "autre": 0.01001
+    },
+    "prec=serré|PV-SOUTIEN=Glucksmann": {
+     "Mélenchon": 0.17095,
+     "serré": 0.53974,
+     "Glucksmann": 0.27932,
+     "autre": 0.00999
+    },
+    "prec=serré|PV-SOUTIEN=Mélenchon": {
+     "Mélenchon": 0.45364,
+     "serré": 0.49024,
+     "Glucksmann": 0.04617,
+     "autre": 0.00995
+    },
+    "prec=serré|PV-SOUTIEN=autre ou non désigné": {
+     "Mélenchon": 0.30116,
+     "serré": 0.56455,
+     "Glucksmann": 0.12427,
+     "autre": 0.01002
+    },
+    "prec=Glucksmann|PV-SOUTIEN=pas de soutien": {
+     "Mélenchon": 0.0684,
+     "serré": 0.2492,
+     "Glucksmann": 0.67229,
+     "autre": 0.01012
+    },
+    "prec=Glucksmann|PV-SOUTIEN=Glucksmann": {
+     "Mélenchon": 0.03456,
+     "serré": 0.18245,
+     "Glucksmann": 0.77667,
+     "autre": 0.00632
+    },
+    "prec=Glucksmann|PV-SOUTIEN=Mélenchon": {
+     "Mélenchon": 0.15111,
+     "serré": 0.32913,
+     "Glucksmann": 0.50926,
+     "autre": 0.01051
+    },
+    "prec=Glucksmann|PV-SOUTIEN=autre ou non désigné": {
+     "Mélenchon": 0.07436,
+     "serré": 0.24673,
+     "Glucksmann": 0.66873,
+     "autre": 0.01018
+    },
+    "prec=autre|PV-SOUTIEN=pas de soutien": {
+     "Mélenchon": 0.13419,
+     "serré": 0.19268,
+     "Glucksmann": 0.07665,
+     "autre": 0.59648
+    },
+    "prec=autre|PV-SOUTIEN=Glucksmann": {
+     "Mélenchon": 0.07983,
+     "serré": 0.19431,
+     "Glucksmann": 0.17886,
+     "autre": 0.547
+    },
+    "prec=autre|PV-SOUTIEN=Mélenchon": {
+     "Mélenchon": 0.21205,
+     "serré": 0.19556,
+     "Glucksmann": 0.06263,
+     "autre": 0.52976
+    },
+    "prec=autre|PV-SOUTIEN=autre ou non désigné": {
+     "Mélenchon": 0.11687,
+     "serré": 0.17435,
+     "Glucksmann": 0.07147,
+     "autre": 0.63732
+    }
+   },
+   "sigma": 0.355,
+   "evaluateurs": [
+    "E43",
+    "E44",
+    "E45"
+   ],
+   "format": "lois par cas v1",
+   "alertes": [
+    "VE-TGAUCHE [prec=Mélenchon|PV-SOUTIEN=pas de soutien] autre : zéro isolé ramené à 0.002 ([0, 0.002, 0.005])",
+    "VE-TGAUCHE [prec=Mélenchon|PV-SOUTIEN=Glucksmann] autre : zéro isolé ramené à 0.002 ([0, 0.002, 0.01])",
+    "VE-TGAUCHE [prec=Mélenchon|PV-SOUTIEN=Mélenchon] autre : zéro isolé ramené à 0.001 ([0, 0.001, 0.002])",
+    "VE-TGAUCHE [prec=Mélenchon|PV-SOUTIEN=autre ou non désigné] autre : zéro isolé ramené à 0.002 ([0, 0.002, 0.003])",
+    "VE-TGAUCHE [prec=serré|PV-SOUTIEN=pas de soutien] autre : zéro isolé ramené à 0.01 ([0, 0.01, 0.01])",
+    "VE-TGAUCHE [prec=serré|PV-SOUTIEN=Glucksmann] autre : zéro isolé ramené à 0.01 ([0, 0.01, 0.01])",
+    "VE-TGAUCHE [prec=serré|PV-SOUTIEN=Mélenchon] autre : zéro isolé ramené à 0.01 ([0, 0.0, 0.01])",
+    "VE-TGAUCHE [prec=serré|PV-SOUTIEN=autre ou non désigné] autre : zéro isolé ramené à 0.01 ([0, 0.01, 0.01])",
+    "VE-TGAUCHE [prec=Glucksmann|PV-SOUTIEN=pas de soutien] autre : zéro isolé ramené à 0.01 ([0, 0.01, 0.01])",
+    "VE-TGAUCHE [prec=Glucksmann|PV-SOUTIEN=Glucksmann] autre : zéro isolé ramené à 0.005 ([0, 0.005, 0.01])",
+    "VE-TGAUCHE [prec=Glucksmann|PV-SOUTIEN=Mélenchon] autre : zéro isolé ramené à 0.01 ([0, 0.01, 0.01])",
+    "VE-TGAUCHE [prec=Glucksmann|PV-SOUTIEN=autre ou non désigné] autre : zéro isolé ramené à 0.01 ([0, 0.01, 0.01])"
+   ]
   }
  },
  "mesures": {
@@ -4904,12 +5048,12 @@
    "désistement": 1.0,
    "pas d'arrêt au 31 mars 2027": 51.5
   },
-  "EV-40a": 82.0,
-  "EV-40b": 27.0,
-  "EV-40c": 45.0,
+  "EV-40a": 78.0,
+  "EV-40b": 20.0,
+  "EV-40c": 55.0,
   "EV-40d": 4.0,
   "EV-40e": 6.0,
-  "EV-40f": 8.0,
+  "EV-40f": 4.0,
   "EV-40g": 6.0,
   "EV-05": {
    "Marine Le Pen": 40.8,

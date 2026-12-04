@@ -1,0 +1,246 @@
+{
+ "evaluateur": null,
+ "date": null,
+ "format": "lois par cas v1",
+ "lecture": "Des cas qui ont la même loi peuvent être regroupés par un joker : remplacer, par exemple, « PV-VAINQ=PHI » par « PV-VAINQ=* » dans la clé, et supprimer les cas couverts ; chaque cas doit rester couvert, et le plus précis l'emporte. Pour chaque nœud et chaque cas (combinaison des états de ses parents, et état du mois précédent pour une variable d'état), donner la loi complète demandée : pour un pivot « à tout moment », la probabilité qu'il survienne sur toute sa fenêtre si ce cas valait pendant toute la fenêtre ; pour un pivot daté, la loi de ses issues à sa date ; pour une variable d'état, la loi de son état le mois suivant. Probabilités en fractions de somme 1. Chaque cas a une justification : un fait sourcé (URL ou référence) ou la mention « jugement » suivie du raisonnement. Donner enfin, dans « direct », votre probabilité pour chaque question indiquée, jugée directement ; elle sert à vérifier que vos lois sont cohérentes avec votre avis d'ensemble, pas de cible. Pour un pivot « à tout moment » dont un parent est lui-même un événement (une censure, une dissolution), le cas « parent=oui » s'applique au reste de la fenêtre à partir de sa survenue. Un verrou (« verrous ») rend la survenue impossible pendant la durée indiquée, quel que soit le cas : ne pas le recompter dans les probabilités.",
+ "noeuds": {
+  "VE-TGAUCHE": {
+   "nom": "Candidat de gauche en tête des intentions de vote",
+   "nature": "variable d'état",
+   "parents": [
+    {
+     "id": "PV-SOUTIEN",
+     "nom": "Bénéficiaire du soutien des Écologistes à la présidentielle",
+     "etats": [
+      "pas de soutien",
+      "Glucksmann",
+      "Mélenchon",
+      "autre ou non désigné"
+     ],
+     "decalage": 0,
+     "definition": "personne soutenue par les Écologistes, d'après leur vote du 10 au 13 décembre 2026 ou la première annonce officielle de leurs instances au plus tard le 31 janvier 2027 ; « pas de soutien » si le vote retient la candidature autonome ou n'a pas lieu ; « autre ou non désigné » si le soutien est voté sans bénéficiaire nommé au 31 janvier"
+    }
+   ],
+   "definition": "hypothèses de premier tour du mois qui testent Édouard Philippe (comme VE-SOND), moyenne du mois de chaque candidat de gauche testé dans au moins la moitié des hypothèses, sans correction (scripts/etat.py) : « serré » si les deux premiers candidats de gauche sont à 2 points ou moins l'un de l'autre ; sinon le candidat en tête (« autre » s'il n'est ni Mélenchon ni Glucksmann)",
+   "date": null,
+   "fenetre": null,
+   "issues": [
+    "Mélenchon",
+    "serré",
+    "Glucksmann",
+    "autre"
+   ],
+   "cas": {
+    "prec=Mélenchon|PV-SOUTIEN=pas de soutien": {
+     "loi": {
+      "Mélenchon": null,
+      "serré": null,
+      "Glucksmann": null,
+      "autre": null
+     },
+     "justification": null
+    },
+    "prec=Mélenchon|PV-SOUTIEN=Glucksmann": {
+     "loi": {
+      "Mélenchon": null,
+      "serré": null,
+      "Glucksmann": null,
+      "autre": null
+     },
+     "justification": null
+    },
+    "prec=Mélenchon|PV-SOUTIEN=Mélenchon": {
+     "loi": {
+      "Mélenchon": null,
+      "serré": null,
+      "Glucksmann": null,
+      "autre": null
+     },
+     "justification": null
+    },
+    "prec=Mélenchon|PV-SOUTIEN=autre ou non désigné": {
+     "loi": {
+      "Mélenchon": null,
+      "serré": null,
+      "Glucksmann": null,
+      "autre": null
+     },
+     "justification": null
+    },
+    "prec=serré|PV-SOUTIEN=pas de soutien": {
+     "loi": {
+      "Mélenchon": null,
+      "serré": null,
+      "Glucksmann": null,
+      "autre": null
+     },
+     "justification": null
+    },
+    "prec=serré|PV-SOUTIEN=Glucksmann": {
+     "loi": {
+      "Mélenchon": null,
+      "serré": null,
+      "Glucksmann": null,
+      "autre": null
+     },
+     "justification": null
+    },
+    "prec=serré|PV-SOUTIEN=Mélenchon": {
+     "loi": {
+      "Mélenchon": null,
+      "serré": null,
+      "Glucksmann": null,
+      "autre": null
+     },
+     "justification": null
+    },
+    "prec=serré|PV-SOUTIEN=autre ou non désigné": {
+     "loi": {
+      "Mélenchon": null,
+      "serré": null,
+      "Glucksmann": null,
+      "autre": null
+     },
+     "justification": null
+    },
+    "prec=Glucksmann|PV-SOUTIEN=pas de soutien": {
+     "loi": {
+      "Mélenchon": null,
+      "serré": null,
+      "Glucksmann": null,
+      "autre": null
+     },
+     "justification": null
+    },
+    "prec=Glucksmann|PV-SOUTIEN=Glucksmann": {
+     "loi": {
+      "Mélenchon": null,
+      "serré": null,
+      "Glucksmann": null,
+      "autre": null
+     },
+     "justification": null
+    },
+    "prec=Glucksmann|PV-SOUTIEN=Mélenchon": {
+     "loi": {
+      "Mélenchon": null,
+      "serré": null,
+      "Glucksmann": null,
+      "autre": null
+     },
+     "justification": null
+    },
+    "prec=Glucksmann|PV-SOUTIEN=autre ou non désigné": {
+     "loi": {
+      "Mélenchon": null,
+      "serré": null,
+      "Glucksmann": null,
+      "autre": null
+     },
+     "justification": null
+    },
+    "prec=autre|PV-SOUTIEN=pas de soutien": {
+     "loi": {
+      "Mélenchon": null,
+      "serré": null,
+      "Glucksmann": null,
+      "autre": null
+     },
+     "justification": null
+    },
+    "prec=autre|PV-SOUTIEN=Glucksmann": {
+     "loi": {
+      "Mélenchon": null,
+      "serré": null,
+      "Glucksmann": null,
+      "autre": null
+     },
+     "justification": null
+    },
+    "prec=autre|PV-SOUTIEN=Mélenchon": {
+     "loi": {
+      "Mélenchon": null,
+      "serré": null,
+      "Glucksmann": null,
+      "autre": null
+     },
+     "justification": null
+    },
+    "prec=autre|PV-SOUTIEN=autre ou non désigné": {
+     "loi": {
+      "Mélenchon": null,
+      "serré": null,
+      "Glucksmann": null,
+      "autre": null
+     },
+     "justification": null
+    }
+   },
+   "verrous": []
+  }
+ },
+ "direct": {
+  "EV-40a": {
+   "critere": "Marine Le Pen figure sur la liste des deux candidats admis au second tour de l'élection présidentielle de 2027, établie par le Conseil constitutionnel après le premier tour (en tenant compte d'un éventuel retrait, selon l'article 7 de la Constitution). Si un candidat est élu dès le premier tour, la réponse est « oui » pour lui seul.",
+   "fenetre": {
+    "debut": "2026-10-03",
+    "fin": "2027-04-18"
+   },
+   "probabilite": null
+  },
+  "EV-40b": {
+   "critere": "Édouard Philippe figure sur la liste des deux candidats admis au second tour de l'élection présidentielle de 2027, établie par le Conseil constitutionnel après le premier tour (en tenant compte d'un éventuel retrait, selon l'article 7 de la Constitution). Si un candidat est élu dès le premier tour, la réponse est « oui » pour lui seul.",
+   "fenetre": {
+    "debut": "2026-10-03",
+    "fin": "2027-04-18"
+   },
+   "probabilite": null
+  },
+  "EV-40c": {
+   "critere": "Jean-Luc Mélenchon figure sur la liste des deux candidats admis au second tour de l'élection présidentielle de 2027, établie par le Conseil constitutionnel après le premier tour (en tenant compte d'un éventuel retrait, selon l'article 7 de la Constitution). Si un candidat est élu dès le premier tour, la réponse est « oui » pour lui seul.",
+   "fenetre": {
+    "debut": "2026-10-03",
+    "fin": "2027-04-18"
+   },
+   "probabilite": null
+  },
+  "EV-40f": {
+   "critere": "Raphaël Glucksmann figure sur la liste des deux candidats admis au second tour de l'élection présidentielle de 2027, établie par le Conseil constitutionnel après le premier tour (en tenant compte d'un éventuel retrait, selon l'article 7 de la Constitution). Si un candidat est élu dès le premier tour, la réponse est « oui » pour lui seul.",
+   "fenetre": {
+    "debut": "2026-10-03",
+    "fin": "2027-04-18"
+   },
+   "probabilite": null
+  }
+ },
+ "date_du_jour": "2026-12-04",
+ "etat_actuel": "VE-TGAUCHE observé « Mélenchon » chaque mois de mai à novembre 2026 ; PV-SOUTIEN non tranché (vote des adhérents écologistes du 10 au 13 décembre 2026).",
+ "multiplicateurs_duel": {
+  "lecture": "PV-DUEL (duel du second tour, 18 avril 2027 ; issues RN-PHI, RN-ATT, RN-MEL, RN-GLU, RN-RET, RN-LIS, RN-AUT, PHI-MEL, PHI-GLU, AUTRE). Ses autres parents restent fixés : bloc deuxième derrière le RN dans les sondages (VE-SOND : centre, serré, gauche, droite), candidatures au centre (PV-BLOC), candidature Le Pen (PV-LEPEN), soutien des Écologistes (PV-SOUTIEN). Ajouter VE-TGAUCHE en avril 2027 comme parent : pour chaque état ci-dessous, donner le multiplicateur sur le poids de chaque issue PAR RAPPORT à l'état de référence « serré » (Mélenchon et Glucksmann à 2 points ou moins), toutes choses égales par ailleurs, y compris le bloc deuxième et le soutien des Écologistes. 1 = sans effet. Les issues non listées valent 1 (elles ne dépendent pas de qui mène la gauche). Justifier chaque état par un fait sourcé ou « jugement » suivi du raisonnement.",
+  "reference": "serré",
+  "etats": {
+   "Mélenchon": {
+    "RN-MEL": null,
+    "RN-GLU": null,
+    "PHI-MEL": null,
+    "PHI-GLU": null,
+    "justification": null
+   },
+   "Glucksmann": {
+    "RN-MEL": null,
+    "RN-GLU": null,
+    "PHI-MEL": null,
+    "PHI-GLU": null,
+    "justification": null
+   },
+   "autre": {
+    "RN-MEL": null,
+    "RN-GLU": null,
+    "PHI-MEL": null,
+    "PHI-GLU": null,
+    "justification": null
+   }
+  }
+ },
+ "direct_lecture": "Probabilité de oui, jugée directement à la date du jour, en intégrant tout ce que vous savez ; contrôle de cohérence, pas une cible."
+}

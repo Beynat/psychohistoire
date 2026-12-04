@@ -1,9 +1,10 @@
 """États mensuels des variables du réseau, tirés des séries de data/etat/ (feuille de route v0, bloc 3).
 
 Usage : python scripts/etat.py [--ecrire]
-Affiche, mois par mois, l'état de VE-POP, VE-SOND, VE-RN, VE-MOBIL et VE-LYCEE selon les définitions de
+Affiche, mois par mois, l'état de VE-POP, VE-SOND, VE-TGAUCHE, VE-RN, VE-MOBIL et VE-LYCEE selon les définitions de
 modele/reseau/structure_v0.json ; avec --ecrire, complète modele/reseau/observations.json (les états déjà
-inscrits ne sont pas modifiés). VE-ECART vient de la collecte nocturne (data/historique/ecart_FR_DE_pb.csv).
+inscrits ne sont pas modifiés, sauf le mois en cours de VE-SOND, VE-RN et VE-TGAUCHE, provisoire, recalculé à
+chaque relevé hebdomadaire des sondages). VE-ECART vient de la collecte nocturne (data/historique/ecart_FR_DE_pb.csv).
 
 Sondages : moyenne des hypothèses du mois qui testent Édouard Philippe (hypothèse principale). Les états VE-RN et
 VE-SOND suivent leur définition (moyenne publiée, sans correction). La moyenne corrigée de l'erreur historique
@@ -41,6 +42,44 @@ def etat_sond(moy):
     return o[0]
 
 
+def etat_tete_gauche(liste):
+    """État de VE-TGAUCHE (4 décembre 2026) : candidat de gauche en tête, moyenne du mois de chaque candidat de gauche
+    testé dans au moins la moitié des hypothèses ; « serré » si les deux premiers sont à SEUIL_SERRE points ou moins ;
+    sinon « Mélenchon », « Glucksmann » ou « autre »."""
+    acc = {}
+    for sc in liste:
+        for k, v in sc.items():
+            if bloc(k) == "gauche":
+                acc.setdefault(k, []).append(v)
+    moy = {k: statistics.mean(v) for k, v in acc.items() if len(v) >= len(liste) / 2}
+    if not moy:
+        return None
+    o = sorted(moy, key=moy.get, reverse=True)
+    if len(o) > 1 and moy[o[0]] - moy[o[1]] <= SEUIL_SERRE:
+        return "serré"
+    return next((c for c in ("Mélenchon", "Glucksmann") if c in o[0]), "autre")
+
+
+SONDAGES_MOIS_EN_COURS = ("VE-SOND", "VE-RN", "VE-TGAUCHE")
+
+
+def completer(o, e, mois_courant):
+    """Complète les observations : un état déjà inscrit n'est pas modifié, sauf, pour les variables tirées des
+    sondages, celui du mois en cours, provisoire et recalculé à chaque relevé (4 décembre 2026, demande de Nathan :
+    le duel doit réagir dans le mois, sans attendre le cycle)."""
+    for v, d in e.items():
+        if v.startswith("_"):
+            continue
+        for m, s in d.items():
+            if m < "2026-10":
+                continue
+            if m == mois_courant and v in SONDAGES_MOIS_EN_COURS:
+                o["etats"].setdefault(v, {})[m] = s
+            else:
+                o["etats"].setdefault(v, {}).setdefault(m, s)
+    return o
+
+
 def bloc(nom):
     return next((b for k, b in BLOCS.items() if k in nom), None)
 
@@ -66,6 +105,9 @@ def etats():
                 if vals:
                     meilleur.setdefault(b, []).append(max(vals) + CORRECTION[b])
         moy = {b: statistics.mean(v) for b, v in meilleur.items()}
+        tg = etat_tete_gauche(liste)
+        if tg:
+            out.setdefault("VE-TGAUCHE", {})[m] = tg
         if moy:
             out.setdefault("VE-SOND", {})[m] = etat_sond(moy)
             corr = {b: round(v + HISTORIQUE.get(b, 0), 1) for b, v in moy.items()}
@@ -89,13 +131,9 @@ if __name__ == "__main__":
     for v, d in sorted(e.items()):
         print(v, " ".join(f"{m}:{s}" for m, s in sorted(d.items())[-6:]))
     if "--ecrire" in sys.argv:
+        from datetime import datetime
+        from zoneinfo import ZoneInfo
         f = "modele/reseau/observations.json"
-        o = lire_json(f) or {"etats": {}}
-        for v, d in e.items():
-            if v.startswith("_"):
-                continue
-            for m, s in d.items():
-                if m >= "2026-10":
-                    o["etats"].setdefault(v, {}).setdefault(m, s)
+        o = completer(lire_json(f) or {"etats": {}}, e, datetime.now(ZoneInfo("Europe/Paris")).strftime("%Y-%m"))
         (RACINE / f).write_text(json.dumps(o, ensure_ascii=False, indent=1), "utf-8")
         print("observations complétées")

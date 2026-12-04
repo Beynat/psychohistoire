@@ -85,9 +85,10 @@ CAS = {
              "Attal seul": "Attal est seul candidat au centre", "aucun des deux": "ni Philippe ni Attal ne sont candidats"},
 }
 VNOM = {"VE-POP": "Popularité du président", "VE-MOBIL": "Mobilisation sociale", "VE-ECART": "Écart de taux France-Allemagne",
-        "VE-SOND": "Deuxième bloc dans les sondages", "VE-RN": "Intentions de vote RN", "VE-LYCEE": "Mobilisation lycéenne"}
+        "VE-SOND": "Deuxième bloc dans les sondages", "VE-RN": "Intentions de vote RN", "VE-LYCEE": "Mobilisation lycéenne",
+        "VE-TGAUCHE": "Candidat de gauche en tête des sondages"}
 VSI = {"VE-POP": "popularité ", "VE-MOBIL": "mobilisation ", "VE-ECART": "écart de taux ",
-       "VE-SOND": "2e bloc : ", "VE-RN": "RN à ", "VE-LYCEE": "lycées : "}
+       "VE-SOND": "2e bloc : ", "VE-RN": "RN à ", "VE-LYCEE": "lycées : ", "VE-TGAUCHE": "tête de la gauche : "}
 THEME = {}
 for th, ids in {"budget": ["PV-CENSURE1a", "PV-BUDGET", "PV-CENSURE1b", "PV-GOUV", "PV-DISSOL1"],
                 "candidatures": ["PV-AUDIENCE", "PV-POURVOI", "PV-LEPEN", "PV-ECOLO", "PV-GAUCHE", "PV-BLOC"],

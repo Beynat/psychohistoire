@@ -283,6 +283,8 @@ def cas_du_noeud(n, noeuds):
         axes.append([f"prec={e}" for e in n["etats"]])
     for q in n.get("parents", []):
         qid = q if isinstance(q, str) else q["id"]
+        if qid in n.get("parents_multiplicateurs", []):
+            continue   # parent hors clé, par multiplicateurs (reseau.valeur_cas)
         axes.append([f"{qid}={e}" for e in etats(noeuds[qid])])
     return ["|".join(c) for c in itertools.product(*axes)] if axes else [""]
 
