@@ -1,0 +1,12 @@
+{"id": "F-20261130-ECO-LFI",
+ "fait": "Accord de coalition Les Écologistes-LFI pour faire campagne pour Jean-Luc Mélenchon, annoncé le 30 novembre 2026, protocole écrit publié le 1er décembre, soumis au vote des adhérents du 10 au 13 décembre",
+ "noeud": "PV-SOUTIEN",
+ "issues": ["pas de soutien", "Glucksmann", "Mélenchon", "autre ou non désigné"],
+ "stade": "fait public", "mois": "2026-11",
+ "sources": ["https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-laccord-historique-conclu-entre-les-ecologistes-et-lfi", "https://lcp.fr/actualites/presidentielle-2027-marine-tondelier-annonce-un-accord-avec-lfi-pour-faire-gagner-jean"],
+ "elicitation": "E40 et E41 (opus), E42 (sonnet), indépendants, sans accès aux tables ni aux registres ; deux rondes IDEA le 4 décembre 2026 (première ronde : sens opposés sur « pas de soutien » contre « autre ou non désigné », E42 à 0,35/0,20)",
+ "avis": [
+  {"evaluateur": "E40", "modele": "opus", "p": {"pas de soutien": 0.10, "Glucksmann": 0.02, "Mélenchon": 0.85, "autre ou non désigné": 0.08}},
+  {"evaluateur": "E41", "modele": "opus", "p": {"pas de soutien": 0.12, "Glucksmann": 0.02, "Mélenchon": 0.84, "autre ou non désigné": 0.06}},
+  {"evaluateur": "E42", "modele": "sonnet", "p": {"pas de soutien": 0.13, "Glucksmann": 0.04, "Mélenchon": 0.90, "autre ou non désigné": 0.07}}
+ ]}

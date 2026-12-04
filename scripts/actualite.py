@@ -1,6 +1,8 @@
 """Fil d'actualité de l'application (16 octobre 2026, demande de Nathan) : un fait, son résumé, ses sources et son
 effet sur les jalons. C'est une lecture, pas une preuve : rien ici n'entre dans les prévisions. Un jalon n'entre
-dans le moteur que par son statut consigné (scripts/jalons.py statut, routine hebdomadaire).
+dans le moteur que par son statut consigné (scripts/jalons.py statut), un pivot que par son inscription dans
+observations.json, un fait sans jalon que par scripts/faits.py decider : depuis le 4 décembre 2026, le tri s'en
+charge lui-même après vérification (modele/controle/tri.md, étape 3 ter).
 
 Usage :
     python scripts/actualite.py ajouter < faits.jsonl    ajoute des faits (journal en ajout seul, horodaté ici)
