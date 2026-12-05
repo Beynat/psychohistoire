@@ -1,18 +1,876 @@
 {
- "execution": "2026-12-04T05:13:03Z",
+ "execution": "2026-12-05T13:19:13Z",
  "flux": {
   "franceinfo · politique": "ok (20 nouveaux)",
-  "franceinfo · économie": "ok (19 nouveaux)",
-  "franceinfo · société": "ok (16 nouveaux)",
+  "franceinfo · économie": "ok (20 nouveaux)",
+  "franceinfo · société": "ok (13 nouveaux)",
   "Le Monde · politique": "ok (20 nouveaux)",
-  "Le Monde · économie": "ok (19 nouveaux)",
-  "LCP · Assemblée nationale": "ok (10 nouveaux)",
-  "Public Sénat": "ok (21 nouveaux)",
-  "Le Figaro · politique": "ok (5 nouveaux)",
+  "Le Monde · économie": "ok (18 nouveaux)",
+  "LCP · Assemblée nationale": "ok (9 nouveaux)",
+  "Public Sénat": "ok (19 nouveaux)",
+  "Le Figaro · politique": "ok (3 nouveaux)",
   "Libération": "ok (20 nouveaux)",
   "Mediapart": "ok (10 nouveaux)"
  },
  "items": [
+  {
+   "source": "franceinfo · politique",
+   "titre": "DIRECT. Présidentielle 2027 : Jean-Luc Mélenchon \"placerait le pays dans une situation extrêmement dangereuse\", estime Edouard Philippe avant le meeting de LFI au Havre",
+   "lien": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html",
+   "date": "2026-12-05T13:12Z"
+  },
+  {
+   "source": "franceinfo · politique",
+   "titre": "Mort de Quentin Deranque : après des révélations du \"Figaro\", Bruno Retailleau juge \"impossible qu'on laisse siéger\" le député LFI Raphaël Arnault",
+   "lien": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-apres-des-revelations-du-figaro-bruno-retailleau-juge-impossible-qu-on-laisse-sieger-le-depute-lfi-raphael-arnault_8316177.html",
+   "date": "2026-12-05T12:53Z"
+  },
+  {
+   "source": "franceinfo · société",
+   "titre": "À Vannes, le banquet du Canon français placé sous haute sécurité",
+   "lien": "https://www.franceinfo.fr/societe/le-canon-francais/a-vannes-le-banquet-du-canon-francais-place-sous-haute-securite_8316168.html",
+   "date": "2026-12-05T12:37Z"
+  },
+  {
+   "source": "Libération",
+   "titre": "Mobilisation contre le Canon français à Vannes : «On est là parce qu’on ne veut pas que ce genre de propos violents se banalisent»",
+   "lien": "https://www.liberation.fr/societe/mobilisation-contre-le-canon-francais-a-vannes-on-est-la-parce-quon-ne-veut-pas-que-ce-genre-de-propos-violents-se-banalisent-20261205_4FNHPRD3WNHC3EQ2ZWDAWHVNHQ/",
+   "date": "2026-12-05T12:32Z"
+  },
+  {
+   "source": "Libération",
+   "titre": "Mondiaux de natation : Léon Marchand décroche l’or et le record du monde en 400 m quatre nages",
+   "lien": "https://www.liberation.fr/sports/mondiaux-de-natation-leon-marchand-decroche-lor-et-le-record-du-monde-en-400-m-quatre-nages-20261205_D6P4C7LECBC7FE56ABL6PBSBG4/",
+   "date": "2026-12-05T12:32Z"
+  },
+  {
+   "source": "Mediapart",
+   "titre": "Le pronostic vital engagé de la social-démocratie",
+   "lien": "https://www.mediapart.fr/journal/politique/051226/le-pronostic-vital-engage-de-la-social-democratie",
+   "date": "2026-12-05T12:22Z"
+  },
+  {
+   "source": "franceinfo · société",
+   "titre": "En Corse-du-Sud, un médecin de Porto-Vecchio soupçonné d’agressions sexuelles sur des patientes, plusieurs plaintes déposées",
+   "lien": "https://www.franceinfo.fr/societe/harcelement-sexuel/en-corse-du-sud-un-medecin-de-porto-vecchio-soupconne-d-agressions-sexuelles-sur-des-patientes-plusieurs-plaintes-deposees_8316144.html",
+   "date": "2026-12-05T12:02Z"
+  },
+  {
+   "source": "Le Monde · économie",
+   "titre": "Dans l’Essonne, les millions d’euros de l’opérateur Data4 pour faire accepter ses data centers",
+   "lien": "https://www.lemonde.fr/les-decodeurs/article/2026/12/05/dans-l-essonne-les-millions-d-euros-de-l-operateur-data4-pour-faire-accepter-ses-data-centers_6818553_4355770.html",
+   "date": "2026-12-05T12:00Z"
+  },
+  {
+   "source": "Libération",
+   "titre": "Championnats du monde de natation : le Français Maxime Grousset sacré en 100 mètres papillon",
+   "lien": "https://www.liberation.fr/sports/championnats-du-monde-de-natation-le-francais-maxime-grousset-sacre-en-100-metres-papillon-20261205_PBGIBSS2Y5DUBDT5Y5LK4DD2AE/",
+   "date": "2026-12-05T11:52Z"
+  },
+  {
+   "source": "Le Monde · politique",
+   "titre": "Le chef d’orchestre français Alain Lombard est mort à l’âge de 86 ans",
+   "lien": "https://www.lemonde.fr/disparitions/article/2026/12/05/le-chef-d-orchestre-francais-alain-lombard-est-mort-a-l-age-de-86-ans_6818552_3382.html",
+   "date": "2026-12-05T11:42Z"
+  },
+  {
+   "source": "Mediapart",
+   "titre": "Dix ans après son quinquennat raté, François Hollande rêve d’une revanche",
+   "lien": "https://www.mediapart.fr/journal/politique/051226/dix-ans-apres-son-quinquennat-rate-francois-hollande-reve-d-une-revanche",
+   "date": "2026-12-05T11:19Z"
+  },
+  {
+   "source": "franceinfo · société",
+   "titre": "Derrière les banquets du Canon Français “il y a un projet politique, un projet d’extrême droite” dit le sénateur écologiste Yannick Jadot",
+   "lien": "https://www.franceinfo.fr/societe/le-canon-francais/derriere-les-banquets-du-canon-francais-il-y-a-un-projet-politique-un-projet-d-extreme-droite-dit-le-senateur-ecologiste-yannick-jadot_8316081.html",
+   "date": "2026-12-05T11:07Z"
+  },
+  {
+   "source": "Le Monde · politique",
+   "titre": "EN DIRECT, présidentielle 2027 : suivez les meetings de Jean-Luc Mélenchon, Raphaël Glucksmann, Fabien Roussel, et les derniers événements de la campagne",
+   "lien": "https://www.lemonde.fr/politique/live/2026/12/05/en-direct-presidentielle-2027-suivez-les-meetings-de-jean-luc-melenchon-raphael-glucksmann-fabien-roussel-et-les-derniers-evenements-de-la-campagne_6818550_823448.html",
+   "date": "2026-12-05T11:02Z"
+  },
+  {
+   "source": "Libération",
+   "titre": "Production et diffusion télé, paris sportifs, télécoms… L’empire africain de Vincent Bolloré plus puissant que jamais",
+   "lien": "https://www.liberation.fr/international/afrique/production-et-diffusion-tele-paris-sportifs-telecoms-lempire-africain-de-vincent-bollore-plus-puissant-que-jamais-20261205_TV3Y64CULRCWHALMCFUGV7LN24/",
+   "date": "2026-12-05T11:00Z"
+  },
+  {
+   "source": "Le Monde · économie",
+   "titre": "Le tour du monde en avion privé, un tourisme très polluant pour voyageurs très riches",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/05/le-tour-du-monde-en-avion-prive-un-tourisme-tres-polluant-pour-voyageurs-tres-riches_6818546_3234.html",
+   "date": "2026-12-05T10:15Z"
+  },
+  {
+   "source": "Libération",
+   "titre": "Cochon grillé, CRS et canon à eau : à Vannes, plusieurs interpellations avant un banquet du Canon français sous haute tension",
+   "lien": "https://www.liberation.fr/politique/canon-francais-samedi-a-vannes-le-prefet-annonce-un-dispositif-de-securite-extremement-important-20261204_Y3SWEB63JVBDBI3DK4I5762GPY/",
+   "date": "2026-12-05T10:08Z"
+  },
+  {
+   "source": "Mediapart",
+   "titre": "Fausse conversation Macron-Burnham: Paris et Londres dénoncent la «désinformation» de Moscou",
+   "lien": "https://www.mediapart.fr/journal/international/051226/fausse-conversation-macron-burnham-paris-et-londres-denoncent-la-desinformation-de-moscou",
+   "date": "2026-12-05T10:03Z"
+  },
+  {
+   "source": "franceinfo · société",
+   "titre": "Jean-Jacques Goldman fait une apparition surprise au Téléthon 2026",
+   "lien": "https://www.franceinfo.fr/societe/telethon/jean-jacques-goldman-fait-une-apparition-surprise-au-telethon-2026_8315979.html",
+   "date": "2026-12-05T10:00Z"
+  },
+  {
+   "source": "Le Monde · politique",
+   "titre": "« Les municipalités qui déstabilisent ou détruisent leur MJC décident de se passer d’un outil de cohésion sociale pour leur population »",
+   "lien": "https://www.lemonde.fr/idees/article/2026/12/05/les-municipalites-qui-destabilisent-ou-detruisent-leur-mjc-decident-de-se-passer-d-un-outil-de-cohesion-sociale-pour-leur-population_6818542_3232.html",
+   "date": "2026-12-05T10:00Z"
+  },
+  {
+   "source": "franceinfo · politique",
+   "titre": "Deux personnes interpellées en amont d'un nouveau banquet du Canon français à Vannes, annonce le préfet du Morbihan",
+   "lien": "https://www.franceinfo.fr/societe/le-canon-francais/deux-personnes-interpellees-en-amont-d-un-nouveau-banquet-du-canon-francais-a-vannes-annonce-le-prefet-du-morbihan_8315973.html",
+   "date": "2026-12-05T09:55Z"
+  },
+  {
+   "source": "Libération",
+   "titre": "Clichy : l’opposante PS Julie Martinez hospitalisée après une agression sur fond d’irrégularités électorales",
+   "lien": "https://www.liberation.fr/societe/police-justice/clichy-lopposante-ps-julie-martinez-hospitalisee-apres-une-agression-sur-fond-dirregularites-electorales-20261205_F54NSMCQBJAJRG6ZQTHGCCZRMM/",
+   "date": "2026-12-05T09:54Z"
+  },
+  {
+   "source": "Le Monde · politique",
+   "titre": "Face au racisme et aux discriminations, affirmer la fraternité",
+   "lien": "https://www.lemonde.fr/idees/article/2026/12/05/face-au-racisme-et-aux-discriminations-affirmer-la-fraternite_6818541_3232.html",
+   "date": "2026-12-05T09:45Z"
+  },
+  {
+   "source": "franceinfo · politique",
+   "titre": "\"Il ne faut surtout pas interdire\" les banquets du Canon français, selon Bruno Retailleau",
+   "lien": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/il-ne-faut-surtout-pas-interdire-les-banquets-du-canon-francais-selon-bruno-retailleau_8285819.html",
+   "date": "2026-12-05T09:32Z"
+  },
+  {
+   "source": "Le Monde · politique",
+   "titre": "Présidentielle 2027 : Bruno Retailleau saisit le Conseil Constitutionnel pour contester les dates de l’élection, par crainte d’« expressions politiques » lors du 1er-Mai",
+   "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/05/presidentielle-2027-bruno-retailleau-saisit-le-conseil-constitutionnel-pour-contester-les-dates-de-l-election-par-crainte-d-expressions-politiques-lors-du-1er-mai_6818538_6205049.html",
+   "date": "2026-12-05T09:19Z"
+  },
+  {
+   "source": "Le Monde · économie",
+   "titre": "Patrick Artus : « C’est une double crise financière qu’il faut aujourd’hui redouter dans les pays de l’OCDE »",
+   "lien": "https://www.lemonde.fr/idees/article/2026/12/05/patrick-artus-c-est-une-double-crise-financiere-qu-il-faut-aujourd-hui-redouter-dans-les-pays-de-l-ocde_6818537_3232.html",
+   "date": "2026-12-05T09:15Z"
+  },
+  {
+   "source": "Le Monde · politique",
+   "titre": "Le maire de Paris, Emmanuel Grégoire, change de directeur de cabinet et consolide sa garde rapprochée",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/05/le-maire-de-paris-emmanuel-gregoire-change-de-directeur-de-cabinet-et-consolide-sa-garde-rapprochee_6818535_823448.html",
+   "date": "2026-12-05T09:05Z"
+  },
+  {
+   "source": "franceinfo · politique",
+   "titre": "\"Je pense que ce sera moi \" : Bruno Retailleau se voit comme l'unique candidat de la droite à la présidentielle",
+   "lien": "https://www.franceinfo.fr/elections/je-pense-que-ce-sera-moi-bruno-retailleau-se-voit-comme-l-unique-candidat-de-la-droite-a-la-presidentielle_8315943.html",
+   "date": "2026-12-05T09:02Z"
+  },
+  {
+   "source": "franceinfo · politique",
+   "titre": "Hommage aux victimes de l'attentat dans les Yvelines, banquets du Canon français, campagne présidentielle de Raphaël Glucksmann... Le \"8h30 franceinfo\" de Yannick Jadot",
+   "lien": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/hommage-aux-victimes-de-l-attentat-dans-les-yvelines-banquets-du-canon-francais-campagne-presidentielle-de-raphael-glucksmann-le-8h30-franceinfo-de-yannick-jadot_8293184.html",
+   "date": "2026-12-05T09:01Z"
+  },
+  {
+   "source": "Le Monde · politique",
+   "titre": "Budget 2027 : le RN prêt à laisser passer le projet de Sébastien Lecornu",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/05/budget-2027-le-rn-pret-a-laisser-passer-le-projet-de-sebastien-lecornu_6818533_823448.html",
+   "date": "2026-12-05T09:00Z"
+  },
+  {
+   "source": "Libération",
+   "titre": "Généthon, le laboratoire du Téléthon, a l’innovation dans les gènes",
+   "lien": "https://www.liberation.fr/societe/sante/genethon-le-laboratoire-du-telethon-a-linnovation-dans-les-genes-20261205_T6ED4UTHVNA4NK4R7VXVIHWFGE/",
+   "date": "2026-12-05T09:00Z"
+  },
+  {
+   "source": "Libération",
+   "titre": "Crise à Nvidia : après l’audition chaotique de Jensen Huang, le géant des puces reconnaît des «faiblesses» dans ses procédures de contrôle",
+   "lien": "https://www.liberation.fr/economie/economie-numerique/crise-a-nvidia-apres-laudition-chaotique-de-jensen-huang-le-geant-des-puces-reconnait-des-faiblesses-dans-ses-procedures-de-controle-20261205_L3IDCVQ22VH4NOEPFZMGV4D4FE/",
+   "date": "2026-12-05T08:57Z"
+  },
+  {
+   "source": "Le Figaro · politique",
+   "titre": "Macron s’inquiète de voir les Français réaliser «le rêve de Poutine» en 2027... Les indiscrets du Figaro",
+   "lien": "https://www.lefigaro.fr/politique/macron-s-inquiete-de-voir-les-francais-realiser-le-reve-de-poutine-en-2027-les-indiscrets-du-figaro-20261204",
+   "date": "2026-12-05T08:53Z"
+  },
+  {
+   "source": "franceinfo · politique",
+   "titre": "Une élue d'opposition PS de Clichy-la-Garenne hospitalisée après une agression",
+   "lien": "https://www.franceinfo.fr/politique/ps/une-elue-d-opposition-ps-de-clichy-la-garenne-hospitalisee-apres-une-agression_8315904.html",
+   "date": "2026-12-05T08:44Z"
+  },
+  {
+   "source": "Le Monde · politique",
+   "titre": "Présidentielle 2027 : Jordan Bardella aux Antilles, entre opération de communication et contestation populaire",
+   "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/05/presidentielle-2027-jordan-bardella-aux-antilles-entre-operation-de-communication-et-contestation-populaire_6818530_6205049.html",
+   "date": "2026-12-05T08:43Z"
+  },
+  {
+   "source": "franceinfo · politique",
+   "titre": "François Hollande \"sème un peu de confusion à gauche\" dans la campagne présidentielle, déplore Yannick Jadot, soutien de Raphaël Glucksmann",
+   "lien": "https://www.franceinfo.fr/politique/raphael-glucksmann/francois-hollande-seme-un-peu-de-confusion-a-gauche-dans-la-campagne-presidentielle-deplore-yannick-jadot-soutien-de-raphael-glucksmann_8315913.html",
+   "date": "2026-12-05T08:36Z"
+  },
+  {
+   "source": "Mediapart",
+   "titre": "À Vitry-sur-Seine, les habitants appelés à voter sur un projet d’incinérateur géant",
+   "lien": "https://www.mediapart.fr/journal/ecologie/051226/vitry-sur-seine-les-habitants-appeles-voter-sur-un-projet-d-incinerateur-geant",
+   "date": "2026-12-05T08:20Z"
+  },
+  {
+   "source": "franceinfo · politique",
+   "titre": "Bruno Retailleau saisit le Conseil constitutionnel sur les dates de la présidentielle",
+   "lien": "https://www.franceinfo.fr/elections/bruno-retailleau-saisit-le-conseil-constitutionnel-sur-les-dates-de-la-presidentielle_8315901.html",
+   "date": "2026-12-05T08:12Z"
+  },
+  {
+   "source": "franceinfo · société",
+   "titre": "REPORTAGE. \"C'est un contexte à prendre en compte\" : au salon de l'Education à Paris, les blocus des universités interrogent les futurs étudiants",
+   "lien": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-c-est-un-contexte-a-prendre-en-compte-au-salon-de-l-education-a-paris-les-blocus-des-universites-interrogent-les-futurs-etudiants_8293199.html",
+   "date": "2026-12-05T08:04Z"
+  },
+  {
+   "source": "franceinfo · économie",
+   "titre": "Noël se prépare… avec le traditionnel sapin",
+   "lien": "https://www.franceinfo.fr/replay-radio/c-est-mon-budget/noel-se-prepare-avec-le-traditionnel-sapin_8293178.html",
+   "date": "2026-12-05T07:37Z"
+  },
+  {
+   "source": "franceinfo · économie",
+   "titre": "Les milliers de naufragés du dispositif de démission-reconversion",
+   "lien": "https://www.franceinfo.fr/replay-radio/c-est-mon-boulot/les-milliers-de-naufrages-du-dispositif-de-demission-reconversion_8293175.html",
+   "date": "2026-12-05T07:36Z"
+  },
+  {
+   "source": "franceinfo · société",
+   "titre": "Comment la mairie de Paris lutte contre les violences dans le périscolaire",
+   "lien": "https://www.franceinfo.fr/societe/education/violences-dans-le-periscolaire/comment-la-mairie-de-paris-lutte-contre-les-violences-dans-le-periscolaire_8315856.html",
+   "date": "2026-12-05T07:34Z"
+  },
+  {
+   "source": "franceinfo · société",
+   "titre": "Le banquet du Canon français continue de susciter la polémique",
+   "lien": "https://www.franceinfo.fr/societe/le-canon-francais/le-banquet-du-canon-francais-continue-de-susciter-la-polemique_8315877.html",
+   "date": "2026-12-05T07:32Z"
+  },
+  {
+   "source": "franceinfo · économie",
+   "titre": "Présidentielle 2027 : la discrète campagne des lobbys auprès des candidats",
+   "lien": "https://www.franceinfo.fr/replay-radio/le-brief-politique/presidentielle-2027-la-discrete-campagne-des-lobbys-aupres-des-candidats_8293157.html",
+   "date": "2026-12-05T07:30Z"
+  },
+  {
+   "source": "Libération",
+   "titre": "Etats-Unis : Nidal Hasan sur le point d’être fusillé, une première exécution de ce type dans le pays depuis la Seconde Guerre mondiale",
+   "lien": "https://www.liberation.fr/international/amerique/etats-unis-nidal-hassan-sera-fusille-samedi-une-premiere-execution-de-ce-type-dans-le-pays-depuis-la-seconde-guerre-mondiale-20261203_GGLVL5FDGJF35HPPFQAMQCQEZE/",
+   "date": "2026-12-05T07:25Z"
+  },
+  {
+   "source": "franceinfo · société",
+   "titre": "À quelques heures d'un nouveau banquet, à Vannes, le directeur exécutif du Canon français \"souhaite que la polémique se calme\"",
+   "lien": "https://www.franceinfo.fr/societe/le-canon-francais/a-quelques-heures-d-un-nouveau-banquet-a-vannes-le-directeur-executif-du-canon-francais-souhaite-que-la-polemique-se-calme_8315874.html",
+   "date": "2026-12-05T07:19Z"
+  },
+  {
+   "source": "Libération",
+   "titre": "Absences de preuves, utilisation de l’IA : Anne-Isabelle Tollet a-t-elle bidonné son livre sur son marathon en Corée du Nord ?",
+   "lien": "https://www.liberation.fr/checknews/absences-de-preuves-utilisation-de-lia-anne-isabelle-tollet-a-t-elle-bidonne-son-livre-sur-son-marathon-en-coree-du-nord-20261205_ESX2BG7NFZFMNF3AJQXFOB4EK4/",
+   "date": "2026-12-05T07:00Z"
+  },
+  {
+   "source": "Mediapart",
+   "titre": "«La guerre nous rend malades»: en Ukraine, les corps à l’épreuve du conflit",
+   "lien": "https://www.mediapart.fr/journal/international/051226/la-guerre-nous-rend-malades-en-ukraine-les-corps-l-epreuve-du-conflit",
+   "date": "2026-12-05T06:56Z"
+  },
+  {
+   "source": "Libération",
+   "titre": "Marine Le Pen, un week-end à Rome et un rapprochement de raison avec Giorgia Meloni",
+   "lien": "https://www.liberation.fr/politique/elections/marine-le-pen-un-week-end-a-rome-et-un-rapprochement-de-raison-avec-giorgia-meloni-20261205_AS5EWV2UZVE5VGHQNXKEURNJYQ/",
+   "date": "2026-12-05T06:43Z"
+  },
+  {
+   "source": "Libération",
+   "titre": "Du Canon français au «burger Weinstein», la même boucherie identitaire, par Christian Salmon",
+   "lien": "https://www.liberation.fr/idees-et-debats/opinions/du-canon-francais-au-burger-weinstein-la-meme-boucherie-identitaire-par-christian-salmon-20261205_LFRE43FHCZCBPBAZPCCZNZHU7Q/",
+   "date": "2026-12-05T06:22Z"
+  },
+  {
+   "source": "franceinfo · société",
+   "titre": "REPORTAGE. \"Comment ça va se passer plus tard pour entrer dans une école ?\" : au salon de l'Education à Paris, la réforme de Parcoursup préoccupe les futurs étudiants",
+   "lien": "https://www.franceinfo.fr/societe/education/reportage-comment-ca-va-se-passer-plus-tard-pour-entrer-dans-une-ecole-au-salon-de-l-education-a-paris-la-reforme-de-parcoursup-preoccupe-les-futurs-etudiants_8315415.html",
+   "date": "2026-12-05T06:04Z"
+  },
+  {
+   "source": "franceinfo · politique",
+   "titre": "Jean-Luc Mélenchon au Havre, Raphaël Glucksmann à Paris : un week-end de duel à distance pour la gauche",
+   "lien": "https://www.franceinfo.fr/elections/jean-luc-melenchon-au-havre-raphael-glucksmann-a-paris-un-week-end-de-duel-a-distance-pour-la-gauche_8313990.html",
+   "date": "2026-12-05T06:00Z"
+  },
+  {
+   "source": "franceinfo · politique",
+   "titre": "\"Je reste déterminé\" : malgré la percée de David Lisnard et les mauvais sondages, Bruno Retailleau veut continuer de cravacher dans la campagne présidentielle",
+   "lien": "https://www.franceinfo.fr/elections/je-reste-determine-malgre-la-percee-de-david-lisnard-et-les-mauvais-sondages-bruno-retailleau-veut-continuer-de-cravacher-dans-la-campagne-presidentielle_8309649.html",
+   "date": "2026-12-05T06:00Z"
+  },
+  {
+   "source": "Libération",
+   "titre": "Après avoir topé, les Ecologistes attendent que Jean-Luc Mélenchon «se transforme en Mitterrand»",
+   "lien": "https://www.liberation.fr/politique/apres-avoir-tope-les-ecologistes-attendent-que-jean-luc-melenchon-se-transforme-en-mitterrand-20261205_IFGO44WCVBBYTLY5IBBGK7HPEA/",
+   "date": "2026-12-05T06:00Z"
+  },
+  {
+   "source": "franceinfo · économie",
+   "titre": "REPORTAGE. \"Le prix du bois est plus stable que celui du gaz\" : à Angers, les réseaux de chaleur s'étendent dans les HLM pour maîtriser les factures de chauffage",
+   "lien": "https://www.franceinfo.fr/environnement/actions-ecologiques/en-toute-sobriete-face-a-la-crise-climatique/reportage-le-prix-du-bois-est-plus-stable-que-celui-du-gaz-a-angers-les-reseaux-de-chaleur-s-etendent-dans-les-hlm-pour-maitriser-les-factures-de-chauffage_8300979.html",
+   "date": "2026-12-05T05:58Z"
+  },
+  {
+   "source": "Public Sénat",
+   "titre": "Data centers : « L’Europe est devenue une colonie numérique des Etats-Unis », déplore le général Christophe Gomart, eurodéputé LR",
+   "lien": "https://www.publicsenat.fr/actualites/international/data-centers-leurope-est-devenue-une-colonie-numerique-des-etats-unis-deplore-le-general-christophe-gomart-eurodepute-lr",
+   "date": "2026-12-05T05:09Z"
+  },
+  {
+   "source": "Le Monde · politique",
+   "titre": "Droit de vote à 16 ans : la réforme est-elle possible avant l’élection présidentielle ?",
+   "lien": "https://www.lemonde.fr/les-decodeurs/article/2026/12/05/droit-de-vote-a-16-ans-la-reforme-est-elle-possible-avant-l-election-presidentielle_6818515_4355770.html",
+   "date": "2026-12-05T05:08Z"
+  },
+  {
+   "source": "Le Monde · politique",
+   "titre": "Présidentielle 2027 : Jean-Luc Mélenchon et Raphaël Glucksmann, deux meetings, deux dynamiques, dans un match à distance",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/05/deux-meetings-deux-dynamiques-le-match-a-distance-entre-jean-luc-melenchon-et-raphael-glucksmann_6818514_823448.html",
+   "date": "2026-12-05T05:00Z"
+  },
+  {
+   "source": "Le Monde · économie",
+   "titre": "« Butter tourism » : comment le beurre français est devenu le plaisir gourmet que les touristes s’arrachent",
+   "lien": "https://www.lemonde.fr/m-perso/article/2026/12/05/butter-tourism-comment-le-beurre-francais-est-devenu-le-plaisir-gourmet-que-les-touristes-s-arrachent_6818511_4497916.html",
+   "date": "2026-12-05T05:00Z"
+  },
+  {
+   "source": "Le Monde · économie",
+   "titre": "Faut-il assurer ses achats de smartphone ou d’électroménager ?",
+   "lien": "https://www.lemonde.fr/argent/article/2026/12/05/faut-il-assurer-ses-achats-de-smartphone-ou-d-electromenager_6818507_1657007.html",
+   "date": "2026-12-05T05:00Z"
+  },
+  {
+   "source": "Le Monde · politique",
+   "titre": "L’agresseur présumé de Julie Martinez, élue d’opposition socialiste à Clichy-la-Garenne, sera jugé en mars pour menaces",
+   "lien": "https://www.lemonde.fr/societe/article/2026/12/05/julie-martinez-elue-d-opposition-socialiste-a-clichy-la-garenne-hospitalisee-apres-une-agression-devant-son-domicile_6818464_3224.html",
+   "date": "2026-12-05T03:26Z"
+  },
+  {
+   "source": "Le Monde · économie",
+   "titre": "Affaire Nvidia : le groupe reconnaît des « faiblesses importantes » dans ses contrôles internes ; Donald Trump continue de soutenir Jensen Huang",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/05/affaire-nvidia-le-groupe-reconnait-des-faiblesses-importantes-dans-ses-controles-internes-donald-trump-continue-de-soutenir-jensen-huang_6818332_3210.html",
+   "date": "2026-12-05T00:42Z"
+  },
+  {
+   "source": "Public Sénat",
+   "titre": "Agriculture : le Sénat rétablit à l’unanimité une subvention de 100 millions aux régions supprimée par le gouvernement",
+   "lien": "https://www.publicsenat.fr/actualites/parlementaire/agriculture-le-senat-retablit-a-lunanimite-une-subvention-de-100-millions-aux-regions-supprimee-par-le-gouvernement",
+   "date": "2026-12-05T00:19Z"
+  },
+  {
+   "source": "franceinfo · économie",
+   "titre": "Immobilier : jusqu'où les agences peuvent-elles utiliser l'IA pour mettre en valeur des biens ?",
+   "lien": "https://www.franceinfo.fr/internet/intelligence-artificielle/immobilier-jusqu-ou-les-agences-peuvent-elles-utiliser-l-ia-pour-mettre-en-valeur-des-biens_8315436.html",
+   "date": "2026-12-04T22:02Z"
+  },
+  {
+   "source": "Public Sénat",
+   "titre": "Agriculture : le Sénat adopte le plan de relance de 340 millions d’euros du gouvernement",
+   "lien": "https://www.publicsenat.fr/actualites/parlementaire/agriculture-le-senat-adopte-le-plan-de-relance-de-340-millions-deuros-du-gouvernementbrouillon-auto",
+   "date": "2026-12-04T22:02Z"
+  },
+  {
+   "source": "franceinfo · société",
+   "titre": "Téléthon 2026 : Patrick Fiori offre une journée inoubliable Gabin, un enfant atteint d'une maladie neuromusculaire",
+   "lien": "https://www.franceinfo.fr/societe/telethon/telethon-2026-patrick-fiori-offre-une-journee-inoubliable-gabin-un-enfant-atteint-d-une-maladie-neuromusculaire_8315442.html",
+   "date": "2026-12-04T21:59Z"
+  },
+  {
+   "source": "franceinfo · société",
+   "titre": "En grève, les pompiers expriment leur colère : \"On demande à être protégés encore plus, avec un suivi médical adapté\", explique Guillaume Civray, sapeur-pompier",
+   "lien": "https://www.franceinfo.fr/societe/mobilisation-des-pompiers/en-greve-les-pompiers-expriment-leur-colere-on-demande-a-etre-proteges-encore-plus-avec-un-suivi-medical-adapte-explique-guillaume-civray-sapeur-pompier_8315409.html",
+   "date": "2026-12-04T21:28Z"
+  },
+  {
+   "source": "Le Monde · économie",
+   "titre": "L’entreprise de livraison Trusk relaxée après l’accident d’un sous-traitant",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/04/l-entreprise-de-livraison-trusk-relaxee-apres-l-accident-d-un-sous-traitant_6818304_3234.html",
+   "date": "2026-12-04T21:21Z"
+  },
+  {
+   "source": "franceinfo · politique",
+   "titre": "Jordan Bardella bloqué par des manifestants en Guadeloupe",
+   "lien": "https://www.franceinfo.fr/politique/jordan-bardella/jordan-bardella-bloque-par-des-manifestants-en-guadeloupe_8315400.html",
+   "date": "2026-12-04T21:18Z"
+  },
+  {
+   "source": "franceinfo · société",
+   "titre": "Un enfant suspecté de violences sexuelles sur ses camarades dans une maternelle en Alsace, une enquête ouverte",
+   "lien": "https://www.franceinfo.fr/societe/harcelement-sexuel/un-enfant-suspecte-de-violences-sexuelles-sur-ses-camarades-dans-une-maternelle-en-alsace-une-enquete-ouverte_8315385.html",
+   "date": "2026-12-04T21:14Z"
+  },
+  {
+   "source": "franceinfo · politique",
+   "titre": "Glucksmann en meeting, Hollande en embuscade",
+   "lien": "https://www.franceinfo.fr/elections/glucksmann-en-meeting-hollande-en-embuscade_8315301.html",
+   "date": "2026-12-04T21:00Z"
+  },
+  {
+   "source": "franceinfo · économie",
+   "titre": "\"Les interdictions ne servent à rien\" : le désespoir des habitants de Saint-Sulpice-sur-Lèze, en Haute-Garonne, envahis par les poids lourds",
+   "lien": "https://www.franceinfo.fr/societe/justice/les-interdictions-ne-servent-a-rien-le-desespoir-des-habitants-de-saint-sulpice-sur-leze-en-haute-garonne-envahis-par-les-poids-lourds_8315382.html",
+   "date": "2026-12-04T20:53Z"
+  },
+  {
+   "source": "franceinfo · politique",
+   "titre": "REPORTAGE. \"C'est un sujet qui a un impact tellement fort\" : un collectif réclame une convention citoyenne sur l'IA",
+   "lien": "https://www.franceinfo.fr/internet/intelligence-artificielle/reportage-c-est-un-sujet-qui-a-un-impact-tellement-fort-un-collectif-reclame-une-convention-citoyenne-sur-l-ia_8315292.html",
+   "date": "2026-12-04T20:32Z"
+  },
+  {
+   "source": "Le Monde · politique",
+   "titre": "Les élus girondins tentent de peser sur l’issue du projet de loi logement",
+   "lien": "https://www.lemonde.fr/societe/article/2026/12/04/les-elus-girondins-tentent-de-peser-sur-l-issue-du-projet-de-loi-logement_6818302_3224.html",
+   "date": "2026-12-04T20:30Z"
+  },
+  {
+   "source": "franceinfo · économie",
+   "titre": "Christine Lagarde élue présidente du Forum économique mondial",
+   "lien": "https://www.franceinfo.fr/economie/davos/christine-lagarde-elue-presidente-du-forum-economique-mondial_8315262.html",
+   "date": "2026-12-04T20:26Z"
+  },
+  {
+   "source": "franceinfo · politique",
+   "titre": "Hommage national aux victimes de l'attentat raciste de Trappes : le maire Ali Rabeh déplore la présence d'élus du RN",
+   "lien": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/hommage-national-aux-victimes-de-l-attentat-raciste-de-trappes-le-maire-ali-rabeh-deplore-la-presence-d-elus-du-rn_8315364.html",
+   "date": "2026-12-04T20:16Z"
+  },
+  {
+   "source": "franceinfo · société",
+   "titre": "John Bolton, ex-conseiller de Donald Trump devenu son adversaire, condamné à six mois de prison",
+   "lien": "https://www.franceinfo.fr/monde/usa/presidentielle/donald-trump/john-bolton-ex-conseiller-de-donald-trump-devenu-son-adversaire-condamne-a-six-mois-de-prison_8315325.html",
+   "date": "2026-12-04T19:57Z"
+  },
+  {
+   "source": "franceinfo · politique",
+   "titre": "\"Il est temps que les Européens participent\" aux pourparlers sur l'Ukraine, déclare l'ambassadeur français convoqué par Moscou",
+   "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/il-est-temps-que-les-europeens-participent-aux-pourparlers-sur-l-ukraine-declare-l-ambassadeur-francais-convoque-par-moscou_8315307.html",
+   "date": "2026-12-04T19:46Z"
+  },
+  {
+   "source": "franceinfo · économie",
+   "titre": "Le groupe Lactalis revalorise une partie du prix du lait payé aux éleveurs français à partir du 1er mars 2027",
+   "lien": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/le-groupe-lactalis-revalorise-une-partie-du-prix-du-lait-paye-aux-eleveurs-francais-a-partir-du-1er-mars-2027_8315334.html",
+   "date": "2026-12-04T19:37Z"
+  },
+  {
+   "source": "franceinfo · politique",
+   "titre": "Le militant suédois Andreas Malm arrêté et expulsé de France, LFI dénonce un \"scandale politique\"",
+   "lien": "https://www.franceinfo.fr/politique/la-france-insoumise/le-militant-suedois-andreas-malm-arrete-et-expulse-de-france-lfi-denonce-un-scandale-politique_8315337.html",
+   "date": "2026-12-04T19:30Z"
+  },
+  {
+   "source": "franceinfo · politique",
+   "titre": "Attentat de Trappes : \"Après l'hommage d'aujourd'hui, j'espère que chacun d'entre nous fait son examen de conscience\", réagit Nathalie Loiseau, porte-parole d'Édouard Philippe",
+   "lien": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/attentat-de-trappes-apres-l-hommage-d-aujourd-hui-j-espere-que-chacun-d-entre-nous-fait-son-examen-de-conscience-reagit-nathalie-loiseau-porte-parole-d-edouard-philippe_8315319.html",
+   "date": "2026-12-04T19:24Z"
+  },
+  {
+   "source": "Le Monde · politique",
+   "titre": "Présidentielle 2027 : Edouard Philippe doit « sortir ses tripes » dans sa campagne, exhorte Gérald Darmanin",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/04/presidentielle-2027-edouard-philippe-doit-sortir-ses-tripes-dans-sa-campagne-exhorte-gerald-darmanin_6818299_823448.html",
+   "date": "2026-12-04T19:10Z"
+  },
+  {
+   "source": "franceinfo · politique",
+   "titre": "Et si on votait dès 16 ans ?",
+   "lien": "https://www.franceinfo.fr/elections/et-si-on-votait-des-16-ans_8314962.html",
+   "date": "2026-12-04T19:00Z"
+  },
+  {
+   "source": "Le Monde · politique",
+   "titre": "Le Canon français se heurte aux régionalismes assumés en organisant ses banquets au Pays basque et en Bretagne",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/04/au-pays-basque-et-en-bretagne-le-canon-francais-se-heurte-aux-regionalismes-assumes_6818298_823448.html",
+   "date": "2026-12-04T19:00Z"
+  },
+  {
+   "source": "Mediapart",
+   "titre": "Hommage aux victimes de Trappes: une journée entre recueillement et colère",
+   "lien": "https://www.mediapart.fr/journal/france/041226/hommage-aux-victimes-de-trappes-une-journee-entre-recueillement-et-colere",
+   "date": "2026-12-04T18:48Z"
+  },
+  {
+   "source": "Mediapart",
+   "titre": "En six mois, Ebola a tué au moins 6 000 personnes et garde «une longueur d’avance»",
+   "lien": "https://www.mediapart.fr/journal/international/041226/en-six-mois-ebola-tue-au-moins-6-000-personnes-et-garde-une-longueur-d-avance",
+   "date": "2026-12-04T18:37Z"
+  },
+  {
+   "source": "Le Monde · politique",
+   "titre": "Dans les Hautes-Alpes, une élection annulée à cause d’un deepfake",
+   "lien": "https://www.lemonde.fr/pixels/article/2026/12/04/dans-les-hautes-alpes-une-election-annulee-a-cause-d-un-deepfake_6818295_4408996.html",
+   "date": "2026-12-04T18:30Z"
+  },
+  {
+   "source": "Le Monde · économie",
+   "titre": "Aux Etats-Unis, le solde migratoire négatif contribue à la baisse du chômage",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/04/aux-etats-unis-le-solde-migratoire-negatif-contribue-a-la-baisse-du-chomage_6818296_3234.html",
+   "date": "2026-12-04T18:30Z"
+  },
+  {
+   "source": "franceinfo · politique",
+   "titre": "Le Parlement adopte une loi favorisant les \"réparations résilientes\" après une catastrophe naturelle",
+   "lien": "https://www.franceinfo.fr/politique/parlement-francais/le-parlement-adopte-une-loi-favorisant-les-reparations-resilientes-apres-une-catastrophe-naturelle_8315241.html",
+   "date": "2026-12-04T18:28Z"
+  },
+  {
+   "source": "Public Sénat",
+   "titre": "Justice : le Sénat adopte les crédits en hausse, la gauche dénonce le manque de moyens alloués à l’aide juridictionnelle et à la mise en œuvre de la loi intégrale",
+   "lien": "https://www.publicsenat.fr/actualites/politique/justice-le-senat-adopte-les-credits-en-hausse-la-gauche-denonce-le-manque-de-moyens-alloues-a-laide-juridictionnelle-et-a-la-mise-en-oeuvre-de-la-loi-integrale",
+   "date": "2026-12-04T18:27Z"
+  },
+  {
+   "source": "Libération",
+   "titre": "Pour Raphaël Glucksmann, un grand meeting en guise de (déjà) quitte ou double",
+   "lien": "https://www.liberation.fr/politique/pour-raphael-glucksmann-un-grand-meeting-en-guise-de-deja-quitte-ou-double-20261204_PILF6QQWM5B25KJ475GZECSSOI/",
+   "date": "2026-12-04T18:24Z"
+  },
+  {
+   "source": "Le Monde · politique",
+   "titre": "Présidentielle 2027 : les candidats s’accordent sur le besoin d’une IA « souveraine », malgré quelques divergences",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/04/presidentielle-2027-les-candidats-s-accordent-sur-le-besoin-d-une-ia-souveraine-malgre-quelques-divergences_6818293_823448.html",
+   "date": "2026-12-04T18:17Z"
+  },
+  {
+   "source": "Le Monde · politique",
+   "titre": "Mettre à bas le « clientélisme » français et augmenter les salaires de 10 % : le big bang de l’économiste David Spector dans « Le Choc libéral-égalitaire »",
+   "lien": "https://www.lemonde.fr/idees/article/2026/12/04/mettre-a-bas-le-clientelisme-francais-et-augmenter-les-salaires-de-10-le-big-bang-de-l-economiste-david-spector-dans-le-choc-liberal-egalitaire_6818291_3232.html",
+   "date": "2026-12-04T18:00Z"
+  },
+  {
+   "source": "Le Monde · politique",
+   "titre": "Tensions entre LFI et les préfets après les menaces d’un député de « faire le ménage dans le corps préfectoral »",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/04/nous-ferons-le-menage-dans-le-corps-prefectoral-tensions-entre-lfi-et-les-prefets-apres-l-interdiction-d-une-conference-du-depute-raphael-arnault_6818290_823448.html",
+   "date": "2026-12-04T18:00Z"
+  },
+  {
+   "source": "Le Monde · politique",
+   "titre": "Andreas Malm, universitaire suédois et militant propalestinien, expulsé de France vers Stockholm pour ses propos sur le 7-Octobre",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/04/andreas-malm-militant-anticapitaliste-et-pro-palestinien-expulse-de-france-vers-la-suede_6818289_823448.html",
+   "date": "2026-12-04T17:58Z"
+  },
+  {
+   "source": "Mediapart",
+   "titre": "Contre l’oligarchie internationale, le combat de Gabriel Zucman",
+   "lien": "https://www.mediapart.fr/journal/culture-et-idees/041226/contre-l-oligarchie-internationale-le-combat-de-gabriel-zucman",
+   "date": "2026-12-04T17:57Z"
+  },
+  {
+   "source": "Mediapart",
+   "titre": "Soupçons de surfacturation lors des campagnes du RN: Frédéric Chatillon et Axel Loustau, anciens cadres du GUD, mis en examen",
+   "lien": "https://www.mediapart.fr/journal/politique/041226/soupcons-de-surfacturation-lors-des-campagnes-du-rn-frederic-chatillon-et-axel-loustau-anciens-cadres-d",
+   "date": "2026-12-04T17:55Z"
+  },
+  {
+   "source": "Mediapart",
+   "titre": "Raphaël Arnault porte plainte contre le préfet qui a interdit la présentation de son livre",
+   "lien": "https://www.mediapart.fr/journal/france/041226/raphael-arnault-porte-plainte-contre-le-prefet-qui-interdit-la-presentation-de-son-livre",
+   "date": "2026-12-04T17:48Z"
+  },
+  {
+   "source": "Le Monde · économie",
+   "titre": "Christine Lagarde élue à la tête du Forum économique mondial de Davos",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/04/christine-lagarde-elue-a-la-tete-du-forum-economique-mondial-de-davos_6818287_3234.html",
+   "date": "2026-12-04T17:42Z"
+  },
+  {
+   "source": "franceinfo · économie",
+   "titre": "\"On dirait un mini-TGV\" : les nouveaux trains Oxygène dévoilés par la SNCF",
+   "lien": "https://www.franceinfo.fr/economie/transports/sncf/on-dirait-un-mini-tgv-les-nouveaux-trains-oxygene-devoiles-par-la-sncf_8314923.html",
+   "date": "2026-12-04T17:26Z"
+  },
+  {
+   "source": "franceinfo · économie",
+   "titre": "\"L'intelligence artificielle, c'est la clé\" pour améliorer le service, affirme le cofondateur du néo-assureur Alan",
+   "lien": "https://www.franceinfo.fr/replay-radio/l-interview-eco/l-intelligence-artificielle-c-est-la-cle-pour-ameliorer-le-service-affirme-le-cofondateur-du-neo-assureur-alan_8290889.html",
+   "date": "2026-12-04T17:23Z"
+  },
+  {
+   "source": "Public Sénat",
+   "titre": "Documentaire — Zola, la vérité en procès",
+   "lien": "https://www.publicsenat.fr/emission/documentaire/zola-la-verite-en-proces-e0",
+   "date": "2026-12-04T17:22Z"
+  },
+  {
+   "source": "Public Sénat",
+   "titre": "Documentaire — DOCUMENTAIRE : Iran, plaidoyer pour la justice",
+   "lien": "https://www.publicsenat.fr/emission/documentaire/documentaire-iran-plaidoyer-pour-la-justice-e0",
+   "date": "2026-12-04T17:22Z"
+  },
+  {
+   "source": "Public Sénat",
+   "titre": "Documentaire — Amours virtuelles",
+   "lien": "https://www.publicsenat.fr/emission/documentaire/amours-virtuelles-e0",
+   "date": "2026-12-04T17:22Z"
+  },
+  {
+   "source": "Libération",
+   "titre": "«On est en train de faire les logements sociaux les plus chers de France» : à Briançon, le village olympique des Jeux 2030 visé par un nouveau recours",
+   "lien": "https://www.liberation.fr/sports/jeux-olympiques/on-est-en-train-de-faire-les-logements-sociaux-les-plus-chers-de-france-a-briancon-le-village-olympique-des-jeux-2030-vise-par-un-nouveau-recours-20261204_6FLCQTB3ANE63JVE7ESUWTI22I/",
+   "date": "2026-12-04T17:22Z"
+  },
+  {
+   "source": "Le Monde · politique",
+   "titre": "Frais de campagne du RN : Axel Loustau et Frédéric Chatillon mis en examen, soupçonnés d’avoir gonflé des factures de leurs prestations",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/04/frais-de-campagne-du-rn-axel-loustau-et-frederic-chatillon-mis-en-examen-soupconnes-d-avoir-gonfle-des-factures-de-leurs-prestations_6818280_823448.html",
+   "date": "2026-12-04T17:08Z"
+  },
+  {
+   "source": "Public Sénat",
+   "titre": "Documentaire — Élégie pour Les Lilas",
+   "lien": "https://www.publicsenat.fr/emission/documentaire/elegie-pour-les-lilas-e0",
+   "date": "2026-12-04T17:00Z"
+  },
+  {
+   "source": "Libération",
+   "titre": "Cadeaux de Noël 2026 : une BD pour adultes attardés, des recettes déjantées, une réédition de Brigitte Fontaine… Les recommandations de Marie Klock",
+   "lien": "https://www.liberation.fr/culture/bd/cadeaux-de-noel-2026-une-bd-pour-adultes-attardes-des-recettes-dejantees-une-reedition-de-brigitte-fontaine-les-recommandations-de-marie-klock-20261204_6XLH6MJY3RGI5GJEIMSCVAECLA/",
+   "date": "2026-12-04T16:47Z"
+  },
+  {
+   "source": "Public Sénat",
+   "titre": "Documentaire — Abysses, le nouveau front diplomatique",
+   "lien": "https://www.publicsenat.fr/emission/documentaire/abysses-le-nouveau-front-diplomatique-e0",
+   "date": "2026-12-04T16:40Z"
+  },
+  {
+   "source": "Public Sénat",
+   "titre": "Handicap : pourquoi le rejet de la prolongation du cumul entre ASS et AAH, voté au Sénat, inquiète les personnes concernées",
+   "lien": "https://www.publicsenat.fr/actualites/politique/handicap-pourquoi-le-rejet-de-la-prolongation-du-cumul-entre-ass-et-aah-vote-au-senat-inquiete-les-personnes-concernees",
+   "date": "2026-12-04T16:35Z"
+  },
+  {
+   "source": "Public Sénat",
+   "titre": "Documentaire — La haine en stage",
+   "lien": "https://www.publicsenat.fr/emission/documentaire/la-haine-en-stage-e0",
+   "date": "2026-12-04T16:31Z"
+  },
+  {
+   "source": "Libération",
+   "titre": "Périscolaire à Paris : 281 animateurs suspendus, dont 108 pour suspicions de violences sexuelles, depuis début 2026",
+   "lien": "https://www.liberation.fr/societe/periscolaire-a-paris-281-animateurs-suspendus-dont-108-pour-suspicions-de-violences-sexuelles-depuis-debut-2026-20261204_JQ6ERDPWZ5H77KQN54SXUXYPEE/",
+   "date": "2026-12-04T16:13Z"
+  },
+  {
+   "source": "Libération",
+   "titre": "«Quand le portable sonne dans la poche de son peignoir, je me dis que c’est un gag» : les coulisses de l’affaire Sarkozy-Kadhafi racontées par l’enquêteur",
+   "lien": "https://www.liberation.fr/societe/police-justice/trois-ex-ministres-de-linterieur-sur-ecoute-ce-nest-pas-rien-les-coulisses-de-laffaire-sarkozy-kadhafi-racontees-par-le-policier-au-coeur-de-lenquete-20261204_5UNBRODEONDO5GZEF6SXCTAHP4/",
+   "date": "2026-12-04T16:12Z"
+  },
+  {
+   "source": "Public Sénat",
+   "titre": "« Les enseignants français sont devenus les smicards de l’école européenne ! » : les sénateurs votent une revalorisation des enseignants dans le budget 2027",
+   "lien": "https://www.publicsenat.fr/actualites/education/les-enseignants-francais-sont-devenus-les-smicards-de-lecole-europeenne-les-senateurs-votent-une-revalorisation-des-enseignants-dans-le-budget-2027",
+   "date": "2026-12-04T15:42Z"
+  },
+  {
+   "source": "franceinfo · économie",
+   "titre": "Paris : les émeutes de l'automne ont-elles refroidi les touristes étrangers pour Noël ?",
+   "lien": "https://www.franceinfo.fr/economie/tourisme/paris-les-emeutes-de-l-automne-ont-elles-refroidi-les-touristes-etrangers-pour-noel_8314977.html",
+   "date": "2026-12-04T15:41Z"
+  },
+  {
+   "source": "Le Monde · économie",
+   "titre": "En « colère », les pompiers professionnels manifestent devant les préfectures",
+   "lien": "https://www.lemonde.fr/societe/article/2026/12/04/en-colere-les-pompiers-professionnels-manifestent-devant-les-prefectures_6818261_3224.html",
+   "date": "2026-12-04T15:37Z"
+  },
+  {
+   "source": "Le Figaro · politique",
+   "titre": "« Il aura ma voix ! » : sur ses terres du Limousin, François Hollande cultive sa candidature",
+   "lien": "https://www.lefigaro.fr/politique/il-aura-ma-voix-sur-ses-terres-du-limousin-francois-hollande-cultive-sa-candidature-20261204",
+   "date": "2026-12-04T15:28Z"
+  },
+  {
+   "source": "Libération",
+   "titre": "Cristo Fernández, figure de «Ted Lasso» : soccer tendre",
+   "lien": "https://www.liberation.fr/portraits/cristo-fernandez-figure-de-ted-lasso-soccer-tendre-20261205_DRSWILVUSBCIXLHBGMK5OMEMFI/",
+   "date": "2026-12-04T15:13Z"
+  },
+  {
+   "source": "franceinfo · économie",
+   "titre": "\"On avait 100 tonnes par semaine, aujourd'hui, on en a zéro\" : l'aéroport de Vatry, dans la Marne, va cesser son activité de fret, mise à mal par la taxe sur les petits colis",
+   "lien": "https://www.franceinfo.fr/economie/on-avait-100-tonnes-par-semaine-aujourd-hui-on-en-a-zero-l-aeroport-de-vatry-dans-la-marne-va-cesser-son-activite-de-fret-mise-a-mal-par-la-taxe-sur-les-petits-colis_8314905.html",
+   "date": "2026-12-04T15:06Z"
+  },
+  {
+   "source": "Le Monde · économie",
+   "titre": "Les « entreprises de l’arrière » profitent de la montée en cadence de l’industrie de la défense",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/04/les-entreprises-de-l-arriere-profitent-de-la-montee-en-cadence-de-l-industrie-de-la-defense_6818258_3234.html",
+   "date": "2026-12-04T15:00Z"
+  },
+  {
+   "source": "franceinfo · économie",
+   "titre": "\"Il y a quelque chose qui ne va pas\" : des matelas chinois vendus à des prix imbattables font polémique",
+   "lien": "https://www.franceinfo.fr/economie/il-y-a-quelque-chose-qui-ne-va-pas-des-matelas-chinois-vendus-a-des-prix-imbattables-font-polemique_8314890.html",
+   "date": "2026-12-04T14:53Z"
+  },
+  {
+   "source": "franceinfo · économie",
+   "titre": "\"Les poules, je voudrais qu'elles soient en liberté\" : bras de fer dans l'Ain autour de l'installation d'un poulailler industriel pouvant accueillir près de 40 000 animaux",
+   "lien": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/les-poules-je-voudrais-qu-elles-soient-en-liberte-bras-de-fer-dans-l-ain-autour-de-l-installation-d-un-poulailler-industriel-pouvant-accueillir-pres-de-40-000-animaux_8314779.html",
+   "date": "2026-12-04T14:30Z"
+  },
+  {
+   "source": "Le Monde · économie",
+   "titre": "La planète finance bousculée par les cyberattaques dopées à l’IA : « C’est une course contre la montre entre les banques et leurs attaquants »",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/04/la-planete-finance-bousculee-par-les-cyberattaques-dopees-a-l-ia-c-est-une-course-contre-la-montre-entre-les-banques-et-leurs-attaquants_6818252_3234.html",
+   "date": "2026-12-04T14:13Z"
+  },
+  {
+   "source": "Le Monde · économie",
+   "titre": "Climat : l’agence maritime de l’ONU repousse son projet mondial de décarbonation du secteur maritime",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/04/climat-l-agence-maritime-de-l-onu-repousse-son-projet-mondial-de-decarbonation-du-secteur-maritime_6818251_3234.html",
+   "date": "2026-12-04T14:07Z"
+  },
+  {
+   "source": "franceinfo · économie",
+   "titre": "Les frais d'entretien des voitures ont augmenté de 20 % en trois ans, selon une étude",
+   "lien": "https://www.franceinfo.fr/economie/automobile/les-frais-d-entretien-des-voitures-ont-augmente-de-20-en-trois-ans-selon-une-etude_8314494.html",
+   "date": "2026-12-04T13:35Z"
+  },
+  {
+   "source": "Le Monde · économie",
+   "titre": "La Suède confrontée à une nouvelle envolée des prix de l’électricité",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/04/la-suede-confrontee-a-une-nouvelle-envolee-des-prix-de-l-electricite_6818240_3234.html",
+   "date": "2026-12-04T13:00Z"
+  },
+  {
+   "source": "Le Monde · économie",
+   "titre": "Le BHV Marais, fermé depuis le 9 novembre, rouvrira samedi",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/04/le-bhv-marais-ferme-depuis-le-9-novembre-rouvrira-samedi_6818234_3234.html",
+   "date": "2026-12-04T12:42Z"
+  },
+  {
+   "source": "Le Monde · économie",
+   "titre": "En Chine, le numérique règne sur le marché des produits de beauté, entre live streaming et influenceurs aux 100 millions d’adeptes",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/04/en-chine-le-numerique-regne-sur-le-marche-des-produits-de-beaute-entre-live-streaming-et-influenceurs-aux-100-millions-d-adeptes_6818230_3234.html",
+   "date": "2026-12-04T12:00Z"
+  },
+  {
+   "source": "franceinfo · économie",
+   "titre": "L'OCDE relève sa prévision de croissance mondiale pour 2026, mais l'abaisse pour la France",
+   "lien": "https://www.franceinfo.fr/economie/croissance/l-ocde-releve-sa-prevision-de-croissance-mondiale-pour-2026-mais-l-abaisse-pour-la-france_8314209.html",
+   "date": "2026-12-04T11:54Z"
+  },
+  {
+   "source": "Libération",
+   "titre": "«Je suis abasourdi qu’elle ait été récompensée» : Mona Jafarian, agitatrice pro-chah d’Iran, histoire d’une décoration officielle qui ne passe pas",
+   "lien": "https://www.liberation.fr/societe/police-justice/je-suis-abasourdi-quelle-ait-ete-recompensee-mona-jafarian-agitatrice-pro-chah-diran-histoire-dune-decoration-officielle-qui-ne-passe-pas-20261204_TD2E4F7FRJAULFCY6WMP354VHA/",
+   "date": "2026-12-04T11:52Z"
+  },
+  {
+   "source": "Public Sénat",
+   "titre": "Sens Public — SENS PUBLIC 26/12/07 Lu P1",
+   "lien": "https://www.publicsenat.fr/emission/sens-public/sens-public-26-12-07-lu-p1-e0",
+   "date": "2026-12-04T11:23Z"
+  },
+  {
+   "source": "Public Sénat",
+   "titre": "Sondage : 87 % des Français pensent que la Présidence de la République exerce des pressions sur les journalistes",
+   "lien": "https://www.publicsenat.fr/actualites/politique/sondage-87-des-francais-pensent-que-la-presidence-de-la-republique-exerce-des-pressions-sur-les-journalistes",
+   "date": "2026-12-04T11:15Z"
+  },
+  {
+   "source": "Public Sénat",
+   "titre": "« Notre fils a été assassiné parce qu’il était noir. Dix balles contre un homme qui ne faisait que vivre », l’hommage émouvant de la mère de Pengo Bossio Wangi aux Invalides",
+   "lien": "https://www.publicsenat.fr/actualites/politique/notre-fils-a-ete-assassine-parce-quil-etait-noir-dix-balles-contre-un-homme-qui-ne-faisait-que-vivre-lhommage-emouvant-de-la-mere-de-pengo-bossio-wangi-aux-inval",
+   "date": "2026-12-04T11:00Z"
+  },
+  {
+   "source": "Le Monde · économie",
+   "titre": "Transports : le grand soir des mobilités du quotidien bute toujours sur le financement",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/04/transports-le-grand-soir-des-mobilites-du-quotidien-bute-toujours-sur-le-financement_6818221_3234.html",
+   "date": "2026-12-04T10:50Z"
+  },
+  {
+   "source": "Public Sénat",
+   "titre": "Hommage national aux victimes de l’attentat raciste de Trappes et La Verrière : Sébastien Lecornu appelle à « regarder en face le racisme qui tue en France »",
+   "lien": "https://www.publicsenat.fr/actualites/politique/hommage-national-aux-victimes-de-lattentat-raciste-de-trappes-et-la-verriere-sebastien-lecornu-appelle-a-regarder-en-face-le-racisme-qui-tue-en-france",
+   "date": "2026-12-04T10:49Z"
+  },
+  {
+   "source": "franceinfo · économie",
+   "titre": "Maisons fissurées : trois habitations individuelles sur cinq sont exposées au retrait-gonflement des argiles en France",
+   "lien": "https://www.franceinfo.fr/economie/immobilier/maisons-fissurees-trois-habitations-individuelles-sur-cinq-sont-exposees-au-retrait-gonflement-des-argiles-en-france_8314068.html",
+   "date": "2026-12-04T10:40Z"
+  },
+  {
+   "source": "Public Sénat",
+   "titre": "Sens Public — Sens Public",
+   "lien": "https://www.publicsenat.fr/emission/sens-public/sens-public-e74",
+   "date": "2026-12-04T10:11Z"
+  },
+  {
+   "source": "franceinfo · économie",
+   "titre": "VIDEO. Au printemps 2024, un \"deal\" entre le ministre de l'Économie et des Finances Bruno Le Maire et Emmanuel Macron, au détriment de la dette publique",
+   "lien": "https://www.franceinfo.fr/replay-magazine/france-2/complement-d-enquete/video-au-printemps-2024-un-deal-entre-le-ministre-de-l-economie-et-des-finances-bruno-le-maire-et-emmanuel-macron-au-detriment-de-la-dette-publique_8311608.html",
+   "date": "2026-12-04T10:02Z"
+  },
+  {
+   "source": "Le Monde · économie",
+   "titre": "Bug informatique à la DGFiP : de nouvelles retenues sur salaires à venir pour les fonctionnaires grévistes",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/04/bug-informatique-a-la-dgfip-de-nouvelles-retenues-sur-salaires-a-venir-pour-les-fonctionnaires-grevistes_6818213_823448.html",
+   "date": "2026-12-04T10:00Z"
+  },
+  {
+   "source": "franceinfo · économie",
+   "titre": "Les wrapped Spotify sont sortis et tout le monde cherche son \"sosie audio\"",
+   "lien": "https://www.franceinfo.fr/replay-radio/l-il-de-julie/les-wrapped-spotify-sont-sortis-et-tout-le-monde-cherche-son-sosie-audio_8290997.html",
+   "date": "2026-12-04T09:39Z"
+  },
+  {
+   "source": "franceinfo · économie",
+   "titre": "VRAI OU FAUX. Le coût des niches fiscales a-t-il doublé en 20 ans ?",
+   "lien": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/vrai-ou-faux-le-cout-des-niches-fiscales-a-t-il-double-en-20-ans_8291006.html",
+   "date": "2026-12-04T09:08Z"
+  },
+  {
+   "source": "Public Sénat",
+   "titre": "« Sans garde-fous, on va vers des risques majeurs » : la mise en garde de Laurence Devillers sur l’IA",
+   "lien": "https://www.publicsenat.fr/actualites/societe/sans-garde-fous-on-va-vers-des-risques-majeurs-la-mise-en-garde-de-laurence-devillers-sur-lia",
+   "date": "2026-12-04T06:45Z"
+  },
+  {
+   "source": "Public Sénat",
+   "titre": "Dans une lettre au Premier ministre, les sénateurs socialistes enjoignent le gouvernement à « renouer avec la promesse républicaine d’égalité des chances »",
+   "lien": "https://www.publicsenat.fr/actualites/politique/dans-une-lettre-au-premier-ministre-les-senateurs-socialistes-enjoignent-le-gouvernement-a-renouer-avec-la-promesse-republicaine-degalite-des-chances",
+   "date": "2026-12-04T06:30Z"
+  },
+  {
+   "source": "Le Figaro · politique",
+   "titre": "« Il faut parler à tout le monde, même aux méchants » : à l’international, Marine Le Pen veut renverser la table",
+   "lien": "https://www.lefigaro.fr/politique/il-faut-parler-a-tout-le-monde-meme-aux-mechants-a-l-international-marine-le-pen-veut-renverser-la-table-20261204",
+   "date": "2026-12-04T05:15Z"
+  },
   {
    "source": "Le Monde · politique",
    "titre": "Sur quelles sources d’énergie la France pourra-t-elle s’appuyer demain ? Les graphiques pour comprendre le débat",
@@ -6560,1362 +7418,6 @@
    "date": "2026-11-25T13:20Z"
   },
   {
-   "source": "franceinfo · société",
-   "titre": "APPEL A TEMOIGNAGES. Vous êtes lycéen ou parent d'élève d'un établissement bloqué ? Racontez-nous comment vous palliez le manque de cours",
-   "lien": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/appel-a-temoignages-vous-etes-lyceen-ou-parent-d-eleve-d-un-etablissement-bloque-racontez-nous-comment-vous-palliez-le-manque-de-cours_8299068.html",
-   "date": "2026-11-25T13:11Z"
-  },
-  {
-   "source": "franceinfo · politique",
-   "titre": "Urbanisation sans contrôle, mouillage des yachts, pêche intensive… LFI présente son plan pour en finir avec le \"saccage de la mer\"",
-   "lien": "https://www.franceinfo.fr/elections/urbanisation-sans-controle-mouillage-des-yachts-peche-intensive-lfi-presente-son-plan-pour-en-finir-avec-le-saccage-de-la-mer_8299692.html",
-   "date": "2026-11-25T13:04Z"
-  },
-  {
-   "source": "Le Monde · politique",
-   "titre": "Nathalie Janson, économiste : « Le plan de réforme des retraites du RN s’arrête au milieu du gué »",
-   "lien": "https://www.lemonde.fr/idees/article/2026/11/25/nathalie-janson-economiste-le-plan-de-reforme-des-retraites-du-rn-s-arrete-au-milieu-du-gue_6815097_3232.html",
-   "date": "2026-11-25T13:00Z"
-  },
-  {
-   "source": "Le Monde · économie",
-   "titre": "« Dans la finance, l’IA oblige chacun à être meilleur dans son cœur de métier »",
-   "lien": "https://www.lemonde.fr/argent/article/2026/11/25/dans-la-finance-l-intelligence-artificielle-oblige-chacun-a-etre-meilleur-dans-son-c-ur-de-metier_6815096_1657007.html",
-   "date": "2026-11-25T13:00Z"
-  },
-  {
-   "source": "franceinfo · politique",
-   "titre": "La Coordination rurale va demander à Emmanuel Macron de refuser tout accord sur la PAC qui ne permette pas aux \"agriculteurs de vivre de leur production\"",
-   "lien": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/la-coordination-rurale-va-demander-a-emmanuel-macron-de-refuser-tout-accord-sur-la-pac-qui-ne-permette-pas-aux-agriculteurs-de-vivre-de-leur-production_8299683.html",
-   "date": "2026-11-25T12:50Z"
-  },
-  {
-   "source": "Le Monde · politique",
-   "titre": "David Lisnard, candidat à l’élection présidentielle, réélu à la tête de l’Association des maires de France",
-   "lien": "https://www.lemonde.fr/politique/article/2026/11/25/david-lisnard-candidat-a-l-election-presidentielle-reelu-a-la-tete-de-l-association-des-maires-de-france_6815094_823448.html",
-   "date": "2026-11-25T12:43Z"
-  },
-  {
-   "source": "franceinfo · économie",
-   "titre": "La Cour des comptes alerte sur des risques de fraude et d'abus dans les formations en apprentissage",
-   "lien": "https://www.franceinfo.fr/economie/emploi/la-cour-des-comptes-epingle-des-fraudes-et-des-abus-dans-les-formations-en-apprentissage_8299608.html",
-   "date": "2026-11-25T12:37Z"
-  },
-  {
-   "source": "Libération",
-   "titre": "En campagne pour l’Elysée, David Lisnard réélu à la tête des maires de France",
-   "lien": "https://www.liberation.fr/politique/elections/en-campagne-pour-lelysee-david-lisnard-reelu-a-la-tete-des-maires-de-france-20261125_SGKQEG6H3FHHPMAGJUG2OU2I2Q/",
-   "date": "2026-11-25T12:37Z"
-  },
-  {
-   "source": "Public Sénat",
-   "titre": "David Lisnard largement réélu à la tête de l’AMF : « J’y vois la mobilisation d’une France du terrain qui ne veut plus se laisser dicter son destin »",
-   "lien": "https://www.publicsenat.fr/actualites/politique/david-lisnard-largement-reelu-a-la-tete-de-lassociation-des-maires-de-france",
-   "date": "2026-11-25T12:34Z"
-  },
-  {
-   "source": "franceinfo · politique",
-   "titre": "Jean-Philippe Tanguy ne comprend pas la polémique sur Hugues Moutouh",
-   "lien": "https://www.franceinfo.fr/elections/jean-philippe-tanguy-ne-comprend-pas-la-polemique-sur-hugues-moutouh_8299647.html",
-   "date": "2026-11-25T12:30Z"
-  },
-  {
-   "source": "Le Monde · économie",
-   "titre": "L’Union européenne veut créer un fonds souverain de 50 milliards d’euros pour investir dans l’informatique quantique et l’intelligence artificielle",
-   "lien": "https://www.lemonde.fr/international/article/2026/11/25/l-union-europeenne-veut-creer-un-fonds-souverain-de-50-milliards-d-euros-pour-investir-dans-l-informatique-quantique-et-l-intelligence-artificielle_6815093_3210.html",
-   "date": "2026-11-25T12:29Z"
-  },
-  {
-   "source": "Public Sénat",
-   "titre": "Congrès des maires : « J’appelle à un choc d’investissement et de soutien auprès des communes », déclare Fabien Roussel",
-   "lien": "https://www.publicsenat.fr/actualites/politique/congres-des-maires-jappelle-a-un-choc-dinvestissement-et-de-soutien-aupres-des-communes-declare-fabien-roussel",
-   "date": "2026-11-25T12:20Z"
-  },
-  {
-   "source": "franceinfo · économie",
-   "titre": "Le trafic des trains Eurostar entre Londres et Paris fortement perturbé dans les deux sens en raison d'une \"grève imprévue\"",
-   "lien": "https://www.franceinfo.fr/economie/transports/le-trafic-des-trains-eurostar-entre-londres-et-paris-fortement-perturbe-en-raison-d-une-greve-imprevue_8299053.html",
-   "date": "2026-11-25T12:05Z"
-  },
-  {
-   "source": "Le Monde · politique",
-   "titre": "Les aides à l’apprentissage font l’objet de nombreux abus et fraudes, selon la Cour des comptes",
-   "lien": "https://www.lemonde.fr/politique/article/2026/11/25/les-aides-a-l-apprentissage-font-l-objet-de-nombreux-abus-et-fraudes-selon-la-cour-des-comptes_6815092_823448.html",
-   "date": "2026-11-25T12:05Z"
-  },
-  {
-   "source": "franceinfo · société",
-   "titre": "Patrick Bruel visé par une nouvelle plainte pour un viol remontant à 2006, en marge d'un concert des Enfoirés",
-   "lien": "https://www.franceinfo.fr/culture/musique/patrick-bruel/une-nouvelle-plainte-pour-viol-deposee-contre-patrick-bruel-pour-des-faits-remontant-a-2006-en-marge-d-un-concert-des-enfoires_8299338.html",
-   "date": "2026-11-25T11:52Z"
-  },
-  {
-   "source": "franceinfo · politique",
-   "titre": "Projet de loi sur le logement : le gouvernement \"ne portera pas la suppression\" de l'interdiction de louer des passoires thermiques",
-   "lien": "https://www.franceinfo.fr/politique/projet-de-loi-sur-le-logement-le-gouvernement-ne-portera-pas-la-suppression-de-l-interdiction-de-louer-des-passoires-thermiques_8299518.html",
-   "date": "2026-11-25T11:41Z"
-  },
-  {
-   "source": "Le Monde · politique",
-   "titre": "La présence d’un procureur au siège du RN suscite l’émoi au sein de la magistrature et du ministère de la justice",
-   "lien": "https://www.lemonde.fr/societe/article/2026/11/25/la-presence-d-un-procureur-au-siege-du-rn-suscite-l-emoi-au-sein-de-la-magistrature_6815091_3224.html",
-   "date": "2026-11-25T11:39Z"
-  },
-  {
-   "source": "franceinfo · politique",
-   "titre": "La Ligue des droits de l'homme saisit la justice contre la suspension des aides aux auteurs de dégradations dans les lycées, voulue par Valérie Pécresse",
-   "lien": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/la-ldh-saisit-la-justice-contre-la-suspension-des-aides-aux-auteurs-de-degradations-dans-les-lycees-voulue-par-valerie-pecresse_8299473.html",
-   "date": "2026-11-25T11:38Z"
-  },
-  {
-   "source": "franceinfo · politique",
-   "titre": "Enquête sur des soupçons de fuites vers le RN : Hugues Moutouh a été officiellement démis de ses fonctions et remplacé par le préfet Pierre Ory",
-   "lien": "https://www.franceinfo.fr/politique/front-national/enquete-sur-des-soupcons-de-fuites-vers-le-rn-hugues-moutouh-a-ete-officiellement-demis-de-ses-fonctions-remplace-par-le-prefet-pierre-ory_8299428.html",
-   "date": "2026-11-25T11:36Z"
-  },
-  {
-   "source": "Le Monde · politique",
-   "titre": "Hugues Moutouh, le préfet soupçonné de fuites d’informations confidentielles vers le RN, a été démis de ses fonctions en conseil des ministres",
-   "lien": "https://www.lemonde.fr/politique/article/2026/11/25/hugues-moutouh-le-prefet-soupconne-de-fuites-d-informations-confidentielles-vers-le-rn-a-ete-demis-de-ses-fonctions-en-conseil-des-ministres_6815089_823448.html",
-   "date": "2026-11-25T11:32Z"
-  },
-  {
-   "source": "Libération",
-   "titre": "Procès de l’agression de Michel Zecler : «Cette condamnation est exceptionnelle mais elle ne va pas changer la façon de faire de la police»",
-   "lien": "https://www.liberation.fr/societe/police-justice/proces-de-lagression-de-michel-zecler-cette-condamnation-est-exceptionnelle-mais-elle-ne-va-pas-changer-la-facon-de-faire-de-la-police-20261125_OL66AO6KMVDC7HYC2KZWLJKZFE/",
-   "date": "2026-11-25T11:32Z"
-  },
-  {
-   "source": "Mediapart",
-   "titre": "Bruel, Depardieu, Caubère… «Mediapart» a répondu à vos questions sur son traitement des affaires de violences sexuelles",
-   "lien": "https://www.mediapart.fr/journal/france/251126/bruel-depardieu-caubere-mediapart-repondu-vos-questions-sur-son-traitement-des-affaires-de-violences-sexue",
-   "date": "2026-11-25T11:29Z"
-  },
-  {
-   "source": "Le Monde · politique",
-   "titre": "Budget 2027 : au Sénat, un vote inattendu sur la mise à contribution des retraités",
-   "lien": "https://www.lemonde.fr/politique/article/2026/11/25/budget-2027-au-senat-un-vote-inattendu-sur-la-mise-a-contribution-des-retraites_6815088_823448.html",
-   "date": "2026-11-25T11:28Z"
-  },
-  {
-   "source": "franceinfo · société",
-   "titre": "La Marine française saisit plus de 3 tonnes de méthamphétamine dans le Pacifique",
-   "lien": "https://www.franceinfo.fr/societe/drogue/la-marine-francaise-saisit-plus-de-3-tonnes-de-methamphetamine-dans-le-pacifique_8299515.html",
-   "date": "2026-11-25T11:24Z"
-  },
-  {
-   "source": "Le Monde · politique",
-   "titre": "L’indépendantiste catalan Carles Puigdemont rentrera en Espagne le 12 décembre",
-   "lien": "https://www.lemonde.fr/international/article/2026/11/25/l-independantiste-catalan-carles-puigdemont-rentrera-en-espagne-le-12-decembre_6815086_3210.html",
-   "date": "2026-11-25T11:21Z"
-  },
-  {
-   "source": "Le Monde · politique",
-   "titre": "EN DIRECT, congrès des maires 2026 : suivez le rassemblement après la réélection de David Lisnard à la tête de l’AMF",
-   "lien": "https://www.lemonde.fr/politique/live/2026/11/25/en-direct-congres-des-maires-2026-david-lisnard-va-t-il-etre-reelu-a-la-tete-des-maires-de-france-suivez-la-journee-et-posez-nous-vos-questions_6815062_823448.html",
-   "date": "2026-11-25T11:17Z"
-  },
-  {
-   "source": "franceinfo · politique",
-   "titre": "Le youtubeur Tibo InShape porte plainte après l’intimidation d’identitaires devant son domicile",
-   "lien": "https://www.franceinfo.fr/l-actu-pour-les-jeunes/le-youtubeur-tibo-inshape-porte-plainte-apres-l-intimidation-d-identitaires-devant-son-domicile_8299452.html",
-   "date": "2026-11-25T11:02Z"
-  },
-  {
-   "source": "Mediapart",
-   "titre": "«On s’est sentis abandonnés»: à Ceuta, des habitants espèrent «dégager» les socialistes",
-   "lien": "https://www.mediapart.fr/journal/international/251126/s-est-sentis-abandonnes-ceuta-des-habitants-esperent-degager-les-socialistes",
-   "date": "2026-11-25T11:02Z"
-  },
-  {
-   "source": "Le Monde · politique",
-   "titre": "Malgré des financements ténus, le programme « Savoir rouler à vélo » veut mettre les enfants en selle",
-   "lien": "https://www.lemonde.fr/economie/article/2026/11/25/malgre-des-financements-tenus-le-programme-savoir-rouler-a-velo-veut-mettre-les-enfants-en-selle_6815084_3234.html",
-   "date": "2026-11-25T11:00Z"
-  },
-  {
-   "source": "franceinfo · politique",
-   "titre": "franceinfo au Congrès des maires : après les incendies et les inondations, comment mieux protéger les communes ?",
-   "lien": "https://www.franceinfo.fr/faits-divers/incendie/franceinfo-au-congres-des-maires-apres-les-incendies-et-les-inondations-comment-mieux-proteger-les-communes_8299410.html",
-   "date": "2026-11-25T10:48Z"
-  },
-  {
-   "source": "franceinfo · économie",
-   "titre": "VIDEO. Economies demandées aux collectivités : \"Je vais sanctuariser mon budget lycée, et les travaux seront faits quoi qu'il en soit\", assure Valérie Pécresse, présidente de la région Ile-de-France",
-   "lien": "https://www.franceinfo.fr/politique/budget-2027-je-vais-sanctuariser-mon-budget-lycee-et-les-travaux-seront-faits-quoi-qu-il-en-soit-annonce-valerie-pecresse_8298933.html",
-   "date": "2026-11-25T10:47Z"
-  },
-  {
-   "source": "Libération",
-   "titre": "Niche fiscale des retraités : le Sénat ne supprime pas les 10 % d’abattement mais révise le plafond à la baisse",
-   "lien": "https://www.liberation.fr/economie/social/niche-fiscale-des-retraites-le-senat-ne-supprime-pas-les-10-dabattement-mais-revise-le-plafond-a-la-baisse-20261125_FLJKLKBJHBHDBJLFSK6NP3TBVE/",
-   "date": "2026-11-25T10:43Z"
-  },
-  {
-   "source": "franceinfo · politique",
-   "titre": "\"C'est peut-être problématique d'avoir le président d'une association de tous les maires de France qui est candidat très marqué dans une présidentielle\", pointe le politologue Olivier Rouquan à propos de David Lisnard",
-   "lien": "https://www.franceinfo.fr/elections/c-est-peut-etre-problematique-d-avoir-le-president-d-une-association-de-tous-les-maires-de-france-qui-est-candidat-tres-marque-dans-une-presidentielle-pointe-le-politologue-olivier-rouquan-a-propos-de-david-lisnard_8299074.html",
-   "date": "2026-11-25T10:42Z"
-  },
-  {
-   "source": "Libération",
-   "titre": "Latte, pâtisseries… Après le matcha, le thé hojicha s’installe en France",
-   "lien": "https://www.liberation.fr/lifestyle/gastronomie/latte-patisseries-apres-le-matcha-le-the-hojicha-sinstalle-en-france-20261125_WTPP6OZIC5COPBPBW35SSAEQ2A/",
-   "date": "2026-11-25T10:42Z"
-  },
-  {
-   "source": "franceinfo · politique",
-   "titre": "franceinfo au Congrès des maires : comment rendre attractives les communes rurales ?",
-   "lien": "https://www.franceinfo.fr/politique/franceinfo-au-congres-des-maires-comment-rendre-attractives-les-communes-rurales_8299362.html",
-   "date": "2026-11-25T10:39Z"
-  },
-  {
-   "source": "franceinfo · politique",
-   "titre": "Enquête sur des soupçons de fuites vers le RN : le préfet Hugues Moutouh dénonce \"une opération de nature politique\"",
-   "lien": "https://www.franceinfo.fr/politique/front-national/enquete-sur-des-fuites-presumees-vers-le-rn-le-prefet-hugues-moutouh-denonce-une-operation-de-nature-politique_8299188.html",
-   "date": "2026-11-25T10:36Z"
-  },
-  {
-   "source": "Libération",
-   "titre": "Le départ progressif des Casques bleus ouvre une bataille diplomatique au Sud-Liban",
-   "lien": "https://www.liberation.fr/international/moyen-orient/le-depart-progressif-des-casques-bleus-ouvre-une-bataille-diplomatique-au-sud-liban-20261125_3Q57DHXFHZGAVKFMCQKPDRK7IA/",
-   "date": "2026-11-25T10:32Z"
-  },
-  {
-   "source": "Le Monde · économie",
-   "titre": "Les dangereuses complaisances de Donald Trump envers Nvidia",
-   "lien": "https://www.lemonde.fr/idees/article/2026/11/25/les-dangereuses-complaisances-de-donald-trump-envers-nvidia_6815082_3232.html",
-   "date": "2026-11-25T10:30Z"
-  },
-  {
-   "source": "franceinfo · politique",
-   "titre": "franceinfo au Congrès des maires : les équations difficiles de la fiscalité locale",
-   "lien": "https://www.franceinfo.fr/economie/impots/reforme-fiscale/franceinfo-au-congres-des-maires-les-equations-difficiles-de-la-fiscalite-locale_8299326.html",
-   "date": "2026-11-25T10:25Z"
-  },
-  {
-   "source": "Le Monde · économie",
-   "titre": "Au Paris Nautic Show, l’industrie espère confirmer la reprise observée depuis septembre",
-   "lien": "https://www.lemonde.fr/economie/article/2026/11/25/au-paris-nautic-show-l-industrie-espere-confirmer-la-reprise-observee-depuis-septembre_6815081_3234.html",
-   "date": "2026-11-25T10:20Z"
-  },
-  {
-   "source": "franceinfo · politique",
-   "titre": "franceinfo au Congrès des maires : faut-il armer les polices municipales ?",
-   "lien": "https://www.franceinfo.fr/politique/franceinfo-au-congres-des-maires-faut-il-armer-les-polices-municipales_8299077.html",
-   "date": "2026-11-25T10:15Z"
-  },
-  {
-   "source": "franceinfo · société",
-   "titre": "\"Je sais quelle joie c'est, pour un enfant, d'imaginer un ami comme lui\" : l'autrice Nadja donne une suite à \"Chien Bleu\", presque quarante ans après le premier tome",
-   "lien": "https://www.franceinfo.fr/culture/livres/je-sais-quelle-joie-c-est-pour-un-enfant-d-imaginer-un-ami-comme-lui-l-autrice-nadja-donne-une-suite-a-chien-bleu-presque-quarante-ans-apres-le-premier-tome_8299011.html",
-   "date": "2026-11-25T10:15Z"
-  },
-  {
-   "source": "Le Monde · économie",
-   "titre": "La Malaisie poursuit Google pour ne pas avoir retiré des contenus « nocifs » sur YouTube",
-   "lien": "https://www.lemonde.fr/economie/article/2026/11/25/la-malaisie-poursuit-google-pour-ne-pas-avoir-retire-des-contenus-nocifs-sur-youtube_6815080_3234.html",
-   "date": "2026-11-25T10:10Z"
-  },
-  {
-   "source": "franceinfo · économie",
-   "titre": "\"On espère que ça attirera de nouveau du monde\" : le Black Friday peut-il redonner des couleurs aux commerces avant Noël ?",
-   "lien": "https://www.franceinfo.fr/economie/commerce/on-espere-que-ca-attirera-de-nouveau-du-monde-le-black-friday-peut-il-redonner-des-couleurs-aux-commerces-avant-noel_8299047.html",
-   "date": "2026-11-25T10:09Z"
-  },
-  {
-   "source": "franceinfo · société",
-   "titre": "1 femme sur 5 touchée par des violences économiques",
-   "lien": "https://www.franceinfo.fr/societe/violences-faites-aux-femmes/1-femme-sur-5-touchee-par-des-violences-economiques_8299257.html",
-   "date": "2026-11-25T10:04Z"
-  },
-  {
-   "source": "franceinfo · société",
-   "titre": "Deux adolescents de 17 ans en garde à vue après l'incendie d'un lycée à Aix-en-Provence",
-   "lien": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/deux-jeunes-de-17ans-en-garde-a-vue-apres-l-incendie-d-un-lycee-a-aix-en-provence_8299137.html",
-   "date": "2026-11-25T10:02Z"
-  },
-  {
-   "source": "Le Monde · économie",
-   "titre": "La RDC impose un nouvel embargo sur les exportations de cobalt pour faire monter les cours",
-   "lien": "https://www.lemonde.fr/afrique/article/2026/11/25/la-rdc-impose-un-nouvel-embargo-sur-les-exportations-de-cobalt-pour-faire-monter-les-cours_6815079_3212.html",
-   "date": "2026-11-25T10:00Z"
-  },
-  {
-   "source": "Le Monde · économie",
-   "titre": "Elle réclame 2,6 milliards d’euros à son ex-mari : « Londres n’est pas surnommée la capitale mondiale du divorce pour rien »",
-   "lien": "https://www.lemonde.fr/economie/article/2026/11/25/elle-reclame-2-6-milliards-d-euros-a-son-ex-mari-londres-n-est-pas-surnommee-la-capitale-mondiale-du-divorce-pour-rien_6815077_3234.html",
-   "date": "2026-11-25T10:00Z"
-  },
-  {
-   "source": "franceinfo · politique",
-   "titre": "Les informés du matin du mercredi 25 novembre 2026",
-   "lien": "https://www.franceinfo.fr/replay-radio/les-informes-du-matin/les-informes-du-matin-du-mercredi-25-novembre-2026_8277104.html",
-   "date": "2026-11-25T09:57Z"
-  },
-  {
-   "source": "franceinfo · société",
-   "titre": "\"Leurs vies sont devenues du jour au lendemain un enfer\" : pour protéger la CPI des pressions étrangères, le Parlement européen exige de la Commission une \"stratégie globale\"",
-   "lien": "https://www.franceinfo.fr/monde/europe/union-europeenne/leurs-vies-sont-devenues-du-jour-au-lendemain-un-enfer-pour-proteger-la-cpi-des-pressions-etrangeres-le-parlement-europeen-exige-de-la-commission-une-strategie-globale_8298972.html",
-   "date": "2026-11-25T09:54Z"
-  },
-  {
-   "source": "Libération",
-   "titre": "Présentéisme : près d’un salarié sur deux continue de travailler tout en étant malade, en majorité pour des raisons financières",
-   "lien": "https://www.liberation.fr/societe/sante/presenteisme-pres-dun-salarie-sur-deux-continue-de-travailler-tout-en-etant-malade-en-majorite-pour-des-raisons-financieres-20261125_LVISUTS2XBH5DKBSTFNLQJX6ZU/",
-   "date": "2026-11-25T09:54Z"
-  },
-  {
-   "source": "Mediapart",
-   "titre": "Affaire Patrick Bruel: une nouvelle plainte pour viol déposée",
-   "lien": "https://www.mediapart.fr/journal/france/251126/affaire-patrick-bruel-une-nouvelle-plainte-pour-viol-deposee",
-   "date": "2026-11-25T09:51Z"
-  },
-  {
-   "source": "Le Monde · économie",
-   "titre": "Une grève surprise à Eurostar provoque plusieurs annulations de trains entre Paris et Londres",
-   "lien": "https://www.lemonde.fr/economie/article/2026/11/25/une-greve-surprise-a-eurostar-provoque-plusieurs-annulations-de-trains-entre-paris-et-londres_6815076_3234.html",
-   "date": "2026-11-25T09:44Z"
-  },
-  {
-   "source": "Le Monde · économie",
-   "titre": "L’Union européenne veut se doter d’une stratégie industrielle sur l’informatique quantique",
-   "lien": "https://www.lemonde.fr/economie/article/2026/11/25/l-union-europeenne-veut-se-doter-d-une-strategie-industrielle-sur-l-informatique-quantique_6815075_3234.html",
-   "date": "2026-11-25T09:39Z"
-  },
-  {
-   "source": "franceinfo · économie",
-   "titre": "Près d'un salarié sur deux travaille en étant malade : une pratique risquée, selon une représentante syndicale, alors que le mal-être au travail progresse",
-   "lien": "https://www.franceinfo.fr/economie/emploi/carriere/vie-professionnelle/sante-au-travail/pres-d-un-salarie-sur-deux-travaille-en-etant-malade-une-pratique-risquee-selon-une-representante-syndicale-alors-que-le-mal-etre-au-travail-progresse_8299038.html",
-   "date": "2026-11-25T09:38Z"
-  },
-  {
-   "source": "franceinfo · société",
-   "titre": "Mouvement lycéen : bons élèves,  milieux privilégiés... L'Inspection générale de l'Éducation nationale esquisse un profil des \"meneurs\"",
-   "lien": "https://www.franceinfo.fr/replay-radio/histoire-du-jour/mouvement-lyceen-bons-eleves-milieux-privilegies-l-inspection-generale-de-l-education-nationale-esquisse-un-profil-des-meneurs_8295899.html",
-   "date": "2026-11-25T09:29Z"
-  },
-  {
-   "source": "Public Sénat",
-   "titre": "« David Lisnard, c’est massacre à la tronçonneuse dans les services publics », tacle Michaël Delafosse (PS)",
-   "lien": "https://www.publicsenat.fr/actualites/politique/david-lisnard-cest-massacre-a-la-tronconneuse-dans-les-services-publics-tacle-michael-delafosse-ps",
-   "date": "2026-11-25T09:15Z"
-  },
-  {
-   "source": "franceinfo · politique",
-   "titre": "Laure Lavalette accusée d'antisémitisme : \"Une erreur de jeunesse\", estime Jean-Philippe Tanguy",
-   "lien": "https://www.franceinfo.fr/politique/front-national/laure-lavalette-accusee-d-antisemitisme-une-erreur-de-jeunesse-estime-jean-philippe-tanguy_8298996.html",
-   "date": "2026-11-25T09:12Z"
-  },
-  {
-   "source": "franceinfo · société",
-   "titre": "Enfants retrouvés dans une cave dans les Yvelines : \"Ça faisait une semaine que les cours avaient repris et ils n'étaient pas à l'école\", raconte la maire de Meulan",
-   "lien": "https://www.franceinfo.fr/faits-divers/enfants-retrouves-dans-une-cave-dans-les-yvelines-ca-faisait-une-semaine-que-les-cours-avaient-repris-et-ils-n-etaient-pas-a-l-ecole-raconte-la-maire-de-meulan_8299017.html",
-   "date": "2026-11-25T09:08Z"
-  },
-  {
-   "source": "franceinfo · société",
-   "titre": "Des féministes rendent hommage aux victimes de féminicides sur la tombe du Soldat inconnu",
-   "lien": "https://www.franceinfo.fr/societe/feminicides/des-feministes-rendent-hommage-aux-victimes-de-feminicides-sur-la-tombe-du-soldat-inconnu_8299005.html",
-   "date": "2026-11-25T09:06Z"
-  },
-  {
-   "source": "Le Monde · économie",
-   "titre": "De quel « pouvoir » parle-t-on à propos du « pouvoir d’achat » ?",
-   "lien": "https://www.lemonde.fr/idees/article/2026/11/25/de-quel-pouvoir-parle-t-on-a-propos-du-pouvoir-d-achat_6815070_3232.html",
-   "date": "2026-11-25T09:00Z"
-  },
-  {
-   "source": "franceinfo · politique",
-   "titre": "Présence d'un procureur au siège du RN : le député RN Jean-Philippe Tanguy juge l'affaire \"totalement insignifiante\"",
-   "lien": "https://www.franceinfo.fr/politique/front-national/presence-d-un-procureur-au-siege-du-rn-le-depute-rn-jean-philippe-tanguy-juge-l-affaire-totalement-insignifiante_8298999.html",
-   "date": "2026-11-25T08:56Z"
-  },
-  {
-   "source": "franceinfo · société",
-   "titre": "Plus de trois tonnes de méthamphétamine : l'impressionnante saisie de l'armée française au large du Pacifique",
-   "lien": "https://www.franceinfo.fr/societe/drogue/plus-de-trois-tonnes-de-methamphetamine-l-impressionnante-saisie-de-l-armee-francaise-au-large-du-pacifique_8299002.html",
-   "date": "2026-11-25T08:52Z"
-  },
-  {
-   "source": "Mediapart",
-   "titre": "Face à des accusations de violences sexistes et racistes, le rectorat de Créteil déplace le mis en cause et les lanceuses d’alerte",
-   "lien": "https://www.mediapart.fr/journal/france/251126/face-des-accusations-de-violences-sexistes-et-racistes-le-rectorat-de-creteil-deplace-le-mis-en-cause-et-l",
-   "date": "2026-11-25T08:49Z"
-  },
-  {
-   "source": "franceinfo · politique",
-   "titre": "Face à la dynamique de David Lisnard, Édouard Philippe assume le match et appuie sur leurs désaccords",
-   "lien": "https://www.franceinfo.fr/elections/face-a-la-dynamique-de-david-lisnard-edouard-philippe-assume-le-match-et-appuie-sur-leurs-desaccords_8298915.html",
-   "date": "2026-11-25T08:45Z"
-  },
-  {
-   "source": "franceinfo · société",
-   "titre": "Harcèlement, agressions, viols… Trois pharmaciennes sur dix se disent victimes de violences sexistes et sexuelles",
-   "lien": "https://www.franceinfo.fr/societe/harcelement-sexuel/harcelement-agressions-viols-30-des-pharmaciennes-se-disent-victimes-de-violences-sexistes-et-sexuelles_8298648.html",
-   "date": "2026-11-25T08:44Z"
-  },
-  {
-   "source": "Libération",
-   "titre": "Il était une fois une candidate qu’on n’avait pas essayée, par Tania de Montaigne",
-   "lien": "https://www.liberation.fr/idees-et-debats/opinions/il-etait-une-fois-une-candidate-quon-navait-pas-essayee-par-tania-de-montaigne-20261125_BEP7QALV5NG2JDKVCFJCPHI7UA/",
-   "date": "2026-11-25T08:31Z"
-  },
-  {
-   "source": "Libération",
-   "titre": "Racisme : que dit vraiment l’étude citée par Marine Le Pen pour affirmer qu’il n’existe «pas de discrimination» à l’embauche ?",
-   "lien": "https://www.liberation.fr/checknews/racisme-que-dit-vraiment-letude-citee-par-marine-le-pen-pour-affirmer-quil-nexiste-pas-de-discrimination-a-lembauche-20261125_6PS6DFE5GRFK3HGE4XXWTKUVB4/",
-   "date": "2026-11-25T08:30Z"
-  },
-  {
-   "source": "Libération",
-   "titre": "Procureur au siège du RN : Gérald Darmanin saisit l’Inspection générale de la Justice",
-   "lien": "https://www.liberation.fr/politique/procureur-au-siege-du-rn-gerald-darmanin-saisit-linspection-generale-de-la-justice-20261125_EU7CDIDAZFD6PPTT3ORXBFSSZQ/",
-   "date": "2026-11-25T08:30Z"
-  },
-  {
-   "source": "franceinfo · politique",
-   "titre": "Eric Zemmour définitivement condamné pour \"contestation de l'existence de crime contre l'humanité\"",
-   "lien": "https://www.franceinfo.fr/politique/eric-zemmour-definitivement-condamne-pour-contestation-de-l-existence-de-crime-contre-l-humanite_8298975.html",
-   "date": "2026-11-25T08:29Z"
-  },
-  {
-   "source": "Le Monde · économie",
-   "titre": "Christel Heydemann (Orange) : « A 20 ans, je n’avais aucune idée de ce qu’était le monde de l’entreprise »",
-   "lien": "https://www.lemonde.fr/podcasts/article/2026/11/25/christel-heydemann-orange-a-20-ans-je-n-avais-aucune-idee-de-ce-qu-etait-le-monde-de-l-entreprise_6815068_5463015.html",
-   "date": "2026-11-25T08:25Z"
-  },
-  {
-   "source": "franceinfo · économie",
-   "titre": "Réforme des retraites, présence d'un procureur au siège du RN...  Le \"8h30 franceinfo\" de Jean-Philippe Tanguy",
-   "lien": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/reforme-des-retraites-presence-d-un-procureur-au-siege-du-rn-le-8h30-franceinfo-de-jean-philippe-tanguy_8277152.html",
-   "date": "2026-11-25T08:22Z"
-  },
-  {
-   "source": "franceinfo · économie",
-   "titre": "La Coordination rurale continue de bloquer des plateformes E.Leclerc dans l'Aude et dans l'Allier",
-   "lien": "https://www.franceinfo.fr/economie/crise/blocus-des-agriculteurs/la-coordination-rurale-continue-de-bloquer-des-plateformes-e-leclerc-dans-l-aude-et-l-allier_8298927.html",
-   "date": "2026-11-25T08:07Z"
-  },
-  {
-   "source": "Le Monde · économie",
-   "titre": "IA et travail : « On peut se borner à remplacer les emplois existants, mais on peut aussi repenser le travail et la formation professionnelle »",
-   "lien": "https://www.lemonde.fr/idees/article/2026/11/25/ia-et-travail-on-peut-se-borner-a-remplacer-les-emplois-existants-mais-on-peut-aussi-repenser-le-travail-et-la-formation-professionnelle_6815063_3232.html",
-   "date": "2026-11-25T08:00Z"
-  },
-  {
-   "source": "Le Monde · politique",
-   "titre": "Procureur présent au siège du RN lors d’une perquisition : Gérald Darmanin annonce saisir l’inspection générale de la justice « pour faire toute la lumière »",
-   "lien": "https://www.lemonde.fr/societe/article/2026/11/25/procureur-present-lors-d-une-perquisition-au-rn-gerald-darmanin-annonce-saisir-l-inspection-generale-de-la-justice-pour-faire-toute-la-lumiere_6815060_3224.html",
-   "date": "2026-11-25T07:55Z"
-  },
-  {
-   "source": "Le Monde · politique",
-   "titre": "Les anciens de la gauche plurielle, en colloque à Paris, nostalgiques de la méthode Jospin",
-   "lien": "https://www.lemonde.fr/politique/article/2026/11/25/les-anciens-de-la-gauche-plurielle-en-colloque-a-paris-nostalgiques-de-la-methode-jospin_6815058_823448.html",
-   "date": "2026-11-25T07:30Z"
-  },
-  {
-   "source": "franceinfo · économie",
-   "titre": "VIDEO. Le ministre de l'Industrie salue la capacité de la France à attirer des investisseurs alors que le chinois BYD envisage de racheter une usine en Moselle",
-   "lien": "https://www.franceinfo.fr/economie/industrie/video-le-ministre-de-l-industrie-salue-la-capacite-de-la-france-a-attirer-des-investisseurs-alors-que-le-chinois-byd-envisage-de-racheter-une-usine-en-moselle_8298897.html",
-   "date": "2026-11-25T07:28Z"
-  },
-  {
-   "source": "franceinfo · économie",
-   "titre": "Au Yémen, la bataille d'Aden va commencer : en jeu le contrôle du pays et de la mer Rouge",
-   "lien": "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/au-yemen-la-bataille-d-aden-va-commencer-en-jeu-le-controle-du-pays-et-de-la-mer-rouge_8277113.html",
-   "date": "2026-11-25T07:25Z"
-  },
-  {
-   "source": "franceinfo · économie",
-   "titre": "Le géant chinois Huawei reconnu coupable de vol de secrets industriels aux Etats-Unis",
-   "lien": "https://www.franceinfo.fr/monde/chine/le-geant-chinois-huawei-reconnu-coupable-de-vol-de-secrets-industriels-aux-etats-unis_8298741.html",
-   "date": "2026-11-25T07:20Z"
-  },
-  {
-   "source": "Mediapart",
-   "titre": "Un procès pour Nicolas Sarkozy, Carla Bruni et Michèle Marchand: la charge des juges dans l’affaire de la fausse rétractation de Ziad Takieddine",
-   "lien": "https://www.mediapart.fr/journal/france/251126/un-proces-pour-nicolas-sarkozy-carla-bruni-et-michele-marchand-la-charge-des-juges-dans-l-affaire-de-la-fa",
-   "date": "2026-11-25T07:13Z"
-  },
-  {
-   "source": "franceinfo · économie",
-   "titre": "Emmanuel Macron reçoit les agriculteurs et défend une \"sanctuarisation\" de la Politique agricole commune",
-   "lien": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/emmanuel-macron-recoit-les-agriculteurs-et-defend-une-sanctuarisation-de-la-politique-agricole-commune_8298876.html",
-   "date": "2026-11-25T07:10Z"
-  },
-  {
-   "source": "franceinfo · économie",
-   "titre": "BYD en Moselle, un cheval de Troie pour l'industrie automobile française ?",
-   "lien": "https://www.franceinfo.fr/replay-radio/le-decryptage-eco/byd-en-moselle-un-cheval-de-troie-pour-l-industrie-automobile-francaise_8277131.html",
-   "date": "2026-11-25T07:08Z"
-  },
-  {
-   "source": "Libération",
-   "titre": "A Paris, sortie de route programmée pour les panneaux directionnels",
-   "lien": "https://www.liberation.fr/lifestyle/design/a-paris-sortie-de-route-programmee-pour-les-panneaux-directionnels-20261125_ZVRBJOXTSVGJHCEH7U7GQ7CVEE/",
-   "date": "2026-11-25T06:55Z"
-  },
-  {
-   "source": "Le Monde · économie",
-   "titre": "Stellantis supprime l’équipe de nuit de l’usine de Sochaux, 500 emplois concernés dès janvier",
-   "lien": "https://www.lemonde.fr/economie-francaise/article/2026/11/25/stellantis-supprime-l-equipe-de-nuit-de-l-usine-de-sochaux-500-emplois-concernes-des-janvier_6815054_1656968.html",
-   "date": "2026-11-25T06:42Z"
-  },
-  {
-   "source": "franceinfo · économie",
-   "titre": "Près d’un salarié sur deux continue de travailler tout en étant malade pour des raisons financières, selon un baromètre",
-   "lien": "https://www.franceinfo.fr/economie/emploi/carriere/vie-professionnelle/sante-au-travail/pres-d-un-salarie-sur-deux-continue-de-travailler-tout-en-etant-malade-pour-des-raisons-financieres-selon-un-barometre_8298771.html",
-   "date": "2026-11-25T06:38Z"
-  },
-  {
-   "source": "Mediapart",
-   "titre": "Micro-organismes génétiquement modifiés: «On joue aux apprentis sorciers»",
-   "lien": "https://www.mediapart.fr/journal/ecologie/251126/micro-organismes-genetiquement-modifies-joue-aux-apprentis-sorciers",
-   "date": "2026-11-25T06:38Z"
-  },
-  {
-   "source": "franceinfo · économie",
-   "titre": "Le groupe pharmaceutique Sanofi s'apprête à réaliser la plus grosse acquisition de son histoire",
-   "lien": "https://www.franceinfo.fr/replay-radio/le-brief-eco/le-groupe-pharmaceutique-sanofi-s-apprete-a-realiser-la-plus-grosse-acquisition-de-son-histoire_8277128.html",
-   "date": "2026-11-25T06:27Z"
-  },
-  {
-   "source": "Libération",
-   "titre": "Violences conjugales : le podcast «A petit feu» décortique le mécanisme terrifiant des suicides forcés",
-   "lien": "https://www.liberation.fr/societe/droits-des-femmes/violences-conjugales-le-podcast-a-petit-feu-decortique-le-mecanisme-terrifiant-des-suicides-forces-20261125_L6WJOBKVFZBX3KME7QPWGPEEQY/",
-   "date": "2026-11-25T06:26Z"
-  },
-  {
-   "source": "Libération",
-   "titre": "Le chemin de croix d’Elif Eralp pour conquérir la mairie de Berlin",
-   "lien": "https://www.liberation.fr/international/europe/le-chemin-de-croix-delif-eralp-pour-conquerir-la-mairie-de-berlin-20261125_FELBLLBDWFBLVOX4V5M4436OXY/",
-   "date": "2026-11-25T06:15Z"
-  },
-  {
-   "source": "Libération",
-   "titre": "Budget européen : le soutien financier à l’Ukraine complique les tractations",
-   "lien": "https://www.liberation.fr/international/europe/budget-europeen-lukraine-complique-les-tractations-20261125_WAVYHSRFTVC2PDY2KAYO5LHUME/",
-   "date": "2026-11-25T05:50Z"
-  },
-  {
-   "source": "Le Monde · économie",
-   "titre": "Prix Penser le travail 2026 : les nouveaux visages de la subordination des salariés",
-   "lien": "https://www.lemonde.fr/vie-au-travail/article/2026/11/25/prix-penser-le-travail-2026-les-nouveaux-visages-de-la-subordination-des-salaries_6815051_6768900.html",
-   "date": "2026-11-25T05:30Z"
-  },
-  {
-   "source": "Le Monde · économie",
-   "titre": "Le succès des IA chinoises auprès des entreprises met les leaders Anthropic et OpenAI sous pression",
-   "lien": "https://www.lemonde.fr/economie/article/2026/11/25/le-succes-des-ia-chinoises-aupres-des-entreprises-met-les-leaders-anthropic-et-openai-sous-pression_6815050_3234.html",
-   "date": "2026-11-25T05:30Z"
-  },
-  {
-   "source": "Libération",
-   "titre": "«J’ai tous les espoirs» : Edwige Alessandri poursuit le combat pour la révision de son procès, défendue par les avocats de Dany Leprince",
-   "lien": "https://www.liberation.fr/societe/jai-tous-les-espoirs-edwige-alessandri-poursuit-le-combat-pour-la-revision-de-son-proces-defendue-par-les-avocats-de-dany-leprince-20261125_5ZRMG3JBJJCETFF2ENESWUX2RA/",
-   "date": "2026-11-25T05:30Z"
-  },
-  {
-   "source": "Le Monde · économie",
-   "titre": "Au Bangladesh, les ouvriers du textile, secteur-clé de l’économie nationale, obtiennent une revalorisation du salaire minimum",
-   "lien": "https://www.lemonde.fr/international/article/2026/11/25/au-bangladesh-les-ouvriers-du-textile-secteur-cle-de-l-economie-nationale-obtiennent-une-revalorisation-du-salaire-minimum_6815049_3210.html",
-   "date": "2026-11-25T05:26Z"
-  },
-  {
-   "source": "Libération",
-   "titre": "Manque d’hébergements d’urgence, climat d’impunité, moyens insuffisants : la lente reconnaissance des violences conjugales",
-   "lien": "https://www.liberation.fr/societe/droits-des-femmes/manque-dhebergements-durgence-climat-dimpunite-moyens-insuffisants-la-lente-reconnaissance-des-violences-conjugales-20261125_BD4V76YS3NDNVPEJVXBHBR4HJU/",
-   "date": "2026-11-25T05:09Z"
-  },
-  {
-   "source": "Le Figaro · politique",
-   "titre": "« On a beaucoup échangé » : Macron-Lisnard, les coulisses d’un rendez-vous manqué qui a viré à la guerre froide",
-   "lien": "https://www.lefigaro.fr/elections/presidentielles/on-a-beaucoup-echange-macron-lisnard-les-coulisses-d-un-rendez-vous-manque-qui-a-vire-a-la-guerre-froide-20261125",
-   "date": "2026-11-25T05:05Z"
-  },
-  {
-   "source": "Le Monde · politique",
-   "titre": "Michaël Zemmour, économiste : « La réforme des retraites proposée par le RN ne rétablit pas un départ à 62 ans et n’en garantit pas le droit à 64 ans »",
-   "lien": "https://www.lemonde.fr/idees/article/2026/11/25/michael-zemmour-economiste-la-reforme-des-retraites-proposee-par-le-rn-ne-retablit-pas-un-depart-a-62-ans-et-n-en-garantit-pas-le-droit-a-64-ans_6815038_3232.html",
-   "date": "2026-11-25T04:46Z"
-  },
-  {
-   "source": "Le Monde · politique",
-   "titre": "Présidentielle 2027 : LFI, force d’attraction à gauche",
-   "lien": "https://www.lemonde.fr/politique/article/2026/11/25/presidentielle-2027-lfi-force-d-attraction-a-gauche_6815035_823448.html",
-   "date": "2026-11-25T04:29Z"
-  },
-  {
-   "source": "Le Monde · politique",
-   "titre": "Présidentielle 2027 : au RN, la certitude de la victoire enivre les élus et inquiète Marine Le Pen",
-   "lien": "https://www.lemonde.fr/politique/article/2026/11/25/presidentielle-2027-au-rn-la-certitude-de-la-victoire-enivre-les-elus-et-inquiete-marine-le-pen_6815034_823448.html",
-   "date": "2026-11-25T04:15Z"
-  },
-  {
-   "source": "Public Sénat",
-   "titre": "Budget 2027 : le Sénat exclut les chambres d’hôtes du régime fiscal des meublés touristiques",
-   "lien": "https://www.publicsenat.fr/actualites/politique/budget-2027-le-senat-exclut-les-chambres-dhotes-du-regime-fiscal-des-meubles-touristiques",
-   "date": "2026-11-24T23:13Z"
-  },
-  {
-   "source": "Le Monde · politique",
-   "titre": "Présidentielle 2027 : les maires s’inquiètent du « ras-le-bol général » des électeurs",
-   "lien": "https://www.lemonde.fr/politique/article/2026/11/24/presidentielle-2027-les-maires-s-inquietent-du-ras-le-bol-general-des-electeurs_6814869_823448.html",
-   "date": "2026-11-24T22:36Z"
-  },
-  {
-   "source": "Libération",
-   "titre": "«C’est absolument génial» : Sylvie Vartan de retour dans les charts grâce à «GTA VI»",
-   "lien": "https://www.liberation.fr/culture/musique/cest-absolument-genial-sylvie-vartan-de-retour-dans-les-charts-grace-a-gta-vi-20261124_2D32V7WNNFB6BFVNPCNBEXY7SA/",
-   "date": "2026-11-24T20:32Z"
-  },
-  {
-   "source": "Le Monde · politique",
-   "titre": "Présidentielle 2027 : Gabriel Attal presse Edouard Philippe de « proposer une autre modalité de départage », face à son refus de la primaire",
-   "lien": "https://www.lemonde.fr/politique/article/2026/11/24/presidentielle-2027-gabriel-attal-presse-edouard-philippe-de-proposer-une-autre-modalite-de-departage-face-a-son-refus-de-la-primaire_6814848_823448.html",
-   "date": "2026-11-24T19:56Z"
-  },
-  {
-   "source": "Libération",
-   "titre": "Violences sexistes et sexuelles dans l’édition : dix ans d’alerte et de résistance au changement",
-   "lien": "https://www.liberation.fr/societe/violences-sexistes-et-sexuelles-dans-ledition-dix-ans-dalerte-et-de-resistance-au-changement-20261124_ODAREBRLLFDIBENTO2FOVFBR54/",
-   "date": "2026-11-24T19:31Z"
-  },
-  {
-   "source": "Libération",
-   "titre": "Guerre en Ukraine : pourquoi les pertes russes pourraient s’élever à 700 000 soldats tués",
-   "lien": "https://www.liberation.fr/checknews/guerre-en-ukraine-pourquoi-les-pertes-russes-pourraient-selever-a-700-000-soldats-tues-20261124_Z3QV66Z26RFPZDQZSVADZFWJEY/",
-   "date": "2026-11-24T19:27Z"
-  },
-  {
-   "source": "Public Sénat",
-   "titre": "Budget 2027 : le Sénat élargit le prêt à taux zéro natalité à chaque nouvelle naissance",
-   "lien": "https://www.publicsenat.fr/actualites/politique/budget-2027-le-senat-elargit-le-pret-a-taux-zero-natalite-a-chaque-nouvelle-naissance",
-   "date": "2026-11-24T19:21Z"
-  },
-  {
-   "source": "Le Monde · politique",
-   "titre": "Budget : un premier texte adopté par le Parlement, Sébastien Lecornu rêve désormais d’un compromis pour 2027",
-   "lien": "https://www.lemonde.fr/politique/article/2026/11/24/budget-un-premier-texte-adopte-par-le-parlement-sebastien-lecornu-reve-desormais-d-un-compromis-pour-2027_6814842_823448.html",
-   "date": "2026-11-24T18:59Z"
-  },
-  {
-   "source": "Mediapart",
-   "titre": "Le projet de loi «logement» du gouvernement adopté avec les voix de l’extrême droite",
-   "lien": "https://www.mediapart.fr/journal/ecologie/241126/le-projet-de-loi-logement-du-gouvernement-adopte-avec-les-voix-de-l-extreme-droite",
-   "date": "2026-11-24T18:59Z"
-  },
-  {
-   "source": "Le Figaro · politique",
-   "titre": "« Il est déjà élu à l’applaudimètre »: dans les coulisses du match entre David Lisnard et Philippe Laurent pour la présidence de l’AMF",
-   "lien": "https://www.lefigaro.fr/elections/presidentielles/il-est-deja-elu-a-l-applaudimetre-dans-les-coulisses-du-match-entre-david-lisnard-et-philippe-laurent-pour-la-presidence-de-l-amf-20261124",
-   "date": "2026-11-24T18:52Z"
-  },
-  {
-   "source": "Mediapart",
-   "titre": "En Cisjordanie occupée, une systématique politique israélienne de terreur coloniale",
-   "lien": "https://www.mediapart.fr/journal/international/241126/en-cisjordanie-occupee-une-systematique-politique-israelienne-de-terreur-coloniale",
-   "date": "2026-11-24T18:50Z"
-  },
-  {
-   "source": "Le Monde · politique",
-   "titre": "La Commission européenne se montre indulgente sur la situation budgétaire française",
-   "lien": "https://www.lemonde.fr/economie/article/2026/11/24/la-commission-europeenne-se-montre-indulgente-sur-la-situation-budgetaire-francaise_6814840_3234.html",
-   "date": "2026-11-24T18:42Z"
-  },
-  {
-   "source": "Public Sénat",
-   "titre": "Budget 2027 : la gauche du Sénat échoue à supprimer la flat tax",
-   "lien": "https://www.publicsenat.fr/actualites/politique/budget-2027-la-gauche-du-senat-echoue-a-supprimer-la-flat-tax",
-   "date": "2026-11-24T18:41Z"
-  },
-  {
-   "source": "Le Monde · politique",
-   "titre": "Présidentielle 2027 : devant des maires, Marine Le Pen promet plus de « liberté » pour les communes et veut s’attaquer au « millefeuille territorial »",
-   "lien": "https://www.lemonde.fr/politique/article/2026/11/24/presidentielle-2027-devant-des-maires-marine-le-pen-promet-plus-de-liberte-pour-les-communes-et-veut-s-attaquer-au-millefeuille-territorial_6814839_823448.html",
-   "date": "2026-11-24T18:33Z"
-  },
-  {
-   "source": "Libération",
-   "titre": "A Saint-Nazaire, avec les travailleurs ukrainiens des chantiers navals : «Si je rentrais chez moi, je serais tout de suite mobilisé»",
-   "lien": "https://www.liberation.fr/societe/a-saint-nazaire-avec-les-travailleurs-ukrainiens-des-chantiers-navals-si-je-rentrais-chez-moi-je-serais-tout-de-suite-mobilise-20261124_TZZEDEQAVNCZJOLPRPXILTA6IA/",
-   "date": "2026-11-24T18:23Z"
-  },
-  {
-   "source": "Mediapart",
-   "titre": "La justice ouvre une nouvelle enquête visant la communauté urbaine dirigée par Édouard Philippe",
-   "lien": "https://www.mediapart.fr/journal/france/241126/la-justice-ouvre-une-nouvelle-enquete-visant-la-communaute-urbaine-dirigee-par-edouard-philippe",
-   "date": "2026-11-24T18:18Z"
-  },
-  {
-   "source": "Public Sénat",
-   "titre": "Justice : pour la loi intégrale, « il faudra des moyens très importants et un budget rectificatif, ça me paraît évident », affirme Gérald Darmanin",
-   "lien": "https://www.publicsenat.fr/actualites/societe/justice-pour-la-loi-integrale-il-faudra-des-moyens-tres-importants-et-un-budget-rectificatif-ca-me-parait-evident-affirme-gerald-darmanin",
-   "date": "2026-11-24T18:01Z"
-  },
-  {
-   "source": "Public Sénat",
-   "titre": "Budget 2027 : les sénateurs étrillent la « lettre au Père Noël » de Sébastien Lecornu, qui appelle les parlementaires au « compromis »",
-   "lien": "https://www.publicsenat.fr/actualites/politique/budget-2027-les-senateurs-etrillent-la-lettre-au-pere-noel-de-sebastien-lecornu-qui-appelle-les-parlementaires-au-compromis",
-   "date": "2026-11-24T17:07Z"
-  },
-  {
-   "source": "Public Sénat",
-   "titre": "« On peut aimer les tronçonneuses et ne pas savoir trancher ! » : le tacle d’Edouard Philippe à David Lisnard, accusé de pas être assez « étanche à l’extrême droite »",
-   "lien": "https://www.publicsenat.fr/actualites/politique/on-peut-aimer-les-tronconneuses-et-ne-pas-savoir-trancher-le-tacle-dedouard-philippe-a-david-lisnard-accuse-de-pas-etre-assez-etanche-a-l",
-   "date": "2026-11-24T16:58Z"
-  },
-  {
-   "source": "Public Sénat",
-   "titre": "Budget 2027 : coup de théâtre, le Sénat renonce à supprimer l’abattement de 10 % des retraités, mais le plafonne à 1000 euros",
-   "lien": "https://www.publicsenat.fr/actualites/politique/budget-2027-coup-de-theatre-le-senat-renonce-a-supprimer-labattement-de-10-des-retraites",
-   "date": "2026-11-24T16:17Z"
-  },
-  {
-   "source": "Public Sénat",
-   "titre": "« Il aurait fallu qu’il fasse la part des choses » : les maires, premiers juges du cumul de candidatures de David Lisnard",
-   "lien": "https://www.publicsenat.fr/actualites/politique/il-aurait-fallu-quil-fasse-la-part-des-choses-les-maires-premiers-juges-du-cumul-de-candidatures-de-david-lisnard",
-   "date": "2026-11-24T16:06Z"
-  },
-  {
-   "source": "Public Sénat",
-   "titre": "Rivalité Lisnard – Retailleau : « La présidentielle est une course de fond », tempère Mathieu Darnaud (LR)",
-   "lien": "https://www.publicsenat.fr/actualites/politique/rivalite-lisnard-retailleau-la-presidentielle-est-une-course-de-fond-tempere-mathieu-darnaud-lr",
-   "date": "2026-11-24T15:56Z"
-  },
-  {
-   "source": "Public Sénat",
-   "titre": "Fustigeant « l’Etat profond » et la « bureaucratie », Bruno Retailleau veut « remettre la mairie au milieu du village »",
-   "lien": "https://www.publicsenat.fr/actualites/politique/fustigeant-letat-profond-et-la-bureaucratie-bruno-retailleau-veut-remettre-la-mairie-au-milieu-du-village",
-   "date": "2026-11-24T15:26Z"
-  },
-  {
-   "source": "Public Sénat",
-   "titre": "Main tendue des écologistes à Mélenchon : « Je suis candidate aujourd’hui, je serai candidate demain jusqu’à ce qu’on en décide autrement au sein du mouvement », déclare Marine Tondelier",
-   "lien": "https://www.publicsenat.fr/actualites/politique/main-tendue-des-ecologistes-a-melenchon-je-suis-candidate-aujourdhui-je-serai-candidate-demain-jusqua-ce-quon-en-decide-autrement-au-sein-du-mouvement",
-   "date": "2026-11-24T15:24Z"
-  },
-  {
-   "source": "franceinfo · société",
-   "titre": "Au Royaume-Uni, une tentative de cambriolage signalée dans l'une des résidences de William et Kate, deux hommes arrêtés",
-   "lien": "https://www.franceinfo.fr/monde/royaume-uni/au-royaume-uni-une-tentative-de-cambriolage-signalee-dans-l-une-des-residences-de-william-et-kate-deux-hommes-arretes_8297766.html",
-   "date": "2026-11-24T14:45Z"
-  },
-  {
-   "source": "Libération",
-   "titre": "Enquête RN : Laurent Nuñez dit avoir proposé un successeur au préfet Moutouh",
-   "lien": "https://www.liberation.fr/societe/police-justice/enquete-rn-laurent-nunez-dit-avoir-propose-un-successeur-au-prefet-moutouh-20261124_33QBUEBHAFFEZLPAQJ2OZLWZKI/",
-   "date": "2026-11-24T14:38Z"
-  },
-  {
-   "source": "Le Figaro · politique",
-   "titre": "Le gouvernement peut-il encore changer la date de l’élection présidentielle ?",
-   "lien": "https://www.lefigaro.fr/politique/le-gouvernement-peut-il-encore-changer-la-date-de-l-election-presidentielle-20261123",
-   "date": "2026-11-24T14:36Z"
-  },
-  {
-   "source": "franceinfo · politique",
-   "titre": "\"Il n'y aura plus d'étrangers\" chante une exposante devant E. Zemmour",
-   "lien": "https://www.franceinfo.fr/elections/il-n-y-aura-plus-d-etrangers-chante-une-exposante-devant-e-zemmour_8297877.html",
-   "date": "2026-11-24T14:30Z"
-  },
-  {
-   "source": "Public Sénat",
-   "titre": "« Edouard Philippe n’est pas Emmanuel Macron », défend Christophe Béchu",
-   "lien": "https://www.publicsenat.fr/actualites/politique/edouard-philippe-nest-pas-emmanuel-macron-defend-christophe-bechu",
-   "date": "2026-11-24T14:29Z"
-  },
-  {
-   "source": "franceinfo · économie",
-   "titre": "Projet français, dépendance chinoise, exemple américain… Quatre questions sur les \"stocks stratégiques de terres rares et métaux\" voulus par Emmanuel Macron",
-   "lien": "https://www.franceinfo.fr/economie/projet-francais-dependance-chinoise-exemple-americain-quatre-questions-sur-les-stocks-strategiques-de-terres-rares-et-metaux_8297829.html",
-   "date": "2026-11-24T14:27Z"
-  },
-  {
-   "source": "franceinfo · économie",
-   "titre": "\"On sera des communes mortes\" : les maires affichent des rubans noirs pour manifester leur colère contre les coupes budgétaires",
-   "lien": "https://www.franceinfo.fr/economie/budget/on-sera-des-communes-mortes-les-maires-affichent-des-rubans-noirs-pour-manifester-leur-colere-contre-les-coupes-budgetaires_8297790.html",
-   "date": "2026-11-24T14:26Z"
-  },
-  {
-   "source": "Libération",
-   "titre": "EN DIRECT - Le Sénégal finalement désigné vainqueur de la CAN par le Tribunal arbitral du sport",
-   "lien": "https://www.liberation.fr/sports/football/en-direct-le-senegal-finalement-designe-vainqueur-de-la-coupe-dafrique-des-nations-par-le-tribunal-arbitral-du-sport-20261124_6QE42ZZHLJHRLGIKSQRVNGIAA4/",
-   "date": "2026-11-24T14:25Z"
-  },
-  {
-   "source": "Public Sénat",
-   "titre": "Budget 2027 : le Sénat écarte à nouveau la taxe Zucman et le rétablissement de l’ISF",
-   "lien": "https://www.publicsenat.fr/actualites/economie/budget-2027-le-senat-ecarte-a-nouveau-la-taxe-zucman-et-le-retablissement-de-lisf",
-   "date": "2026-11-24T14:25Z"
-  },
-  {
-   "source": "franceinfo · économie",
-   "titre": "Pulmoll, Valda… La fin des ventes de pastilles en pharmacie surprend et inquiète la filière",
-   "lien": "https://www.franceinfo.fr/economie/pulmoll-valda-la-fin-des-ventes-de-pastilles-et-autres-confiseries-en-pharmacie-surprend-et-inquiete-la-filiere_8297733.html",
-   "date": "2026-11-24T14:24Z"
-  },
-  {
-   "source": "Libération",
-   "titre": "J’ai soigné un ado avec GTA IV",
-   "lien": "https://www.liberation.fr/idees-et-debats/tribunes/jai-soigne-un-ado-avec-gta-iv-20261124_DA46UALPO5CDZGTAM542UHZMQ4/",
-   "date": "2026-11-24T14:23Z"
-  },
-  {
-   "source": "Public Sénat",
-   "titre": "« Nous les aurons à date » : Bally Bagayoko (LFI) se montre confiant sur les 500 parrainages pour la présidentielle",
-   "lien": "https://www.publicsenat.fr/actualites/politique/nous-les-aurons-a-date-bally-bagayoko-lfi-se-montre-confiant-sur-les-500-parrainages-pour-la-presidentielle",
-   "date": "2026-11-24T14:17Z"
-  },
-  {
-   "source": "franceinfo · politique",
-   "titre": "REPLAY. Police municipale, incendie, fiscalité… Quinze maires répondent à vos questions depuis le congrès de l'Association des maires de France",
-   "lien": "https://www.franceinfo.fr/politique/direct-police-municipale-incendie-fiscalite-quinze-maires-repondent-a-vos-questions-depuis-le-congres-de-l-association-des-maires-de-france_8295998.html",
-   "date": "2026-11-24T14:16Z"
-  },
-  {
-   "source": "franceinfo · société",
-   "titre": "Dans les Yvelines, deux enfants de 3 et 4 ans découverts enfermés dans la cave d'un pavillon, la mère de famille placée en garde à vue",
-   "lien": "https://www.franceinfo.fr/faits-divers/dans-les-yvelines-deux-enfants-de-3-et-4-ans-decouverts-enfermes-dans-la-cave-d-un-pavillon-la-mere-de-famille-placee-en-garde-a-vue_8297799.html",
-   "date": "2026-11-24T14:14Z"
-  },
-  {
-   "source": "Le Monde · politique",
-   "titre": "Slovaquie : le gouvernement supprime le vote par correspondance, l’opposition affirme que la coalition « a peur de perdre les prochaines élections »",
-   "lien": "https://www.lemonde.fr/international/article/2026/11/24/slovaquie-le-gouvernement-supprime-le-vote-par-correspondance-l-opposition-affirme-que-la-coalition-a-peur-de-perdre-les-prochaines-elections_6814773_3210.html",
-   "date": "2026-11-24T13:58Z"
-  },
-  {
-   "source": "franceinfo · économie",
-   "titre": "Pourquoi la France veut se doter de stocks stratégiques de terres rares ?",
-   "lien": "https://www.franceinfo.fr/replay-radio/histoire-du-jour/pourquoi-la-france-veut-se-doter-de-stocks-strategiques-de-terres-rares_8295902.html",
-   "date": "2026-11-24T13:54Z"
-  },
-  {
-   "source": "franceinfo · économie",
-   "titre": "Seuls six étudiants sur dix ont reçu une proposition de master en 2026",
-   "lien": "https://www.franceinfo.fr/societe/education/seuls-six-etudiants-sur-dix-ont-recu-une-proposition-de-master-en-2026_8297694.html",
-   "date": "2026-11-24T13:52Z"
-  },
-  {
-   "source": "franceinfo · politique",
-   "titre": "La maire de Fontenay-aux-Roses souhaite la \"mise en retrait\" de David Lisnard de la présidence de l'Association des maires de France",
-   "lien": "https://www.franceinfo.fr/politique/la-maire-de-fontenay-aux-roses-souhaite-la-mise-en-retrait-de-david-lisnard-de-la-presidence-de-l-association-des-maires-de-france_8297787.html",
-   "date": "2026-11-24T13:48Z"
-  },
-  {
-   "source": "franceinfo · économie",
-   "titre": "Transports : Uber se lance dans la vente de billets de trains",
-   "lien": "https://www.franceinfo.fr/economie/transports/transports-uber-se-lance-dans-la-vente-de-billets-de-trains_8297769.html",
-   "date": "2026-11-24T13:48Z"
-  },
-  {
-   "source": "Mediapart",
-   "titre": "Manifestation du 17 octobre: un adolescent blessé par balle place de la Nation, une enquête ouverte pour tentative de meurtre",
-   "lien": "https://www.mediapart.fr/journal/france/241126/manifestation-du-17-octobre-un-adolescent-blesse-par-balle-place-de-la-nation-une-enquete-ouverte-pour-ten",
-   "date": "2026-11-24T13:10Z"
-  },
-  {
-   "source": "franceinfo · politique",
-   "titre": "Une enquête ouverte après un signalement pour détournement de fonds publics à l'agglomération du Havre présidée par Edouard Philippe",
-   "lien": "https://www.franceinfo.fr/politique/edouard-philippe/une-enquete-ouverte-apres-un-signalement-pour-detournement-de-fonds-publics-a-l-agglomeration-du-havre-presidee-par-edouard-philippe_8297676.html",
-   "date": "2026-11-24T13:03Z"
-  },
-  {
-   "source": "Le Monde · économie",
-   "titre": "Assurance-vie : que penser des fonds euros nouvelle génération ?",
-   "lien": "https://www.lemonde.fr/argent/article/2026/11/24/assurance-vie-que-penser-des-fonds-euros-nouvelle-generation_6814767_1657007.html",
-   "date": "2026-11-24T13:00Z"
-  },
-  {
-   "source": "franceinfo · politique",
-   "titre": "Nicolas Sarkozy et Carla Bruni renvoyés en procès dans l'affaire de la fausse rétractation de Ziad Takieddine, notamment pour association de malfaiteurs",
-   "lien": "https://www.franceinfo.fr/societe/justice/nicolas-sarkozy-et-carla-bruni-sont-renvoyes-en-proces-dans-l-affaire-de-la-fausse-retractation-de-ziad-takieddine-notamment-pour-association-de-malfaiteurs_8297655.html",
-   "date": "2026-11-24T12:49Z"
-  },
-  {
-   "source": "Le Monde · politique",
-   "titre": "Jean-Luc Mélenchon tiendra un meeting le samedi 9 janvier à Montpellier",
-   "lien": "https://www.lemonde.fr/politique/article/2026/11/24/jean-luc-melenchon-tiendra-un-meeting-le-samedi-9-janvier-a-montpellier_6814763_823448.html",
-   "date": "2026-11-24T12:43Z"
-  },
-  {
-   "source": "Libération",
-   "titre": "Palmarès du Fooding 2027 : Paris revient en grâce, le Sud se défend bien",
-   "lien": "https://www.liberation.fr/lifestyle/gastronomie/palmares-du-fooding-2027-paris-revient-en-grace-le-sud-se-defend-bien-20261124_FPTNARF44VGXDPEG7MOLDXGBME/",
-   "date": "2026-11-24T12:43Z"
-  },
-  {
-   "source": "franceinfo · société",
-   "titre": "Le policier qui a tué Nahel sera jugé pour meurtre",
-   "lien": "https://www.franceinfo.fr/l-actu-pour-les-jeunes/le-policier-qui-a-tue-nahel-sera-juge-pour-meurtre_8297709.html",
-   "date": "2026-11-24T12:42Z"
-  },
-  {
-   "source": "Libération",
-   "titre": "Détournement de fonds publics : enquête ouverte à l’agglomération du Havre, présidée par Edouard Philippe",
-   "lien": "https://www.liberation.fr/politique/detournement-de-fonds-publics-une-enquete-ouverte-a-lagglomeration-du-havre-presidee-par-edouard-philippe-20261124_YVGEWXKHJBE2JCNJ2GLT242A7E/",
-   "date": "2026-11-24T12:40Z"
-  },
-  {
-   "source": "Le Monde · politique",
-   "titre": "« La crise de l’engagement local tient à la place laissée à l’opposition dans les conseils municipaux »",
-   "lien": "https://www.lemonde.fr/idees/article/2026/11/24/la-crise-de-l-engagement-local-tient-a-la-place-laissee-a-l-opposition-dans-les-conseils-municipaux_6814762_3232.html",
-   "date": "2026-11-24T12:30Z"
-  },
-  {
-   "source": "Libération",
-   "titre": "Fausse rétractation de Takieddine : Nicolas Sarkozy et Carla Bruni renvoyés en procès en 2027",
-   "lien": "https://www.liberation.fr/societe/police-justice/fausse-retractation-de-takieddine-nicolas-sarkozy-et-carla-bruni-renvoyes-en-proces-en-2027-20261124_MVCMLYLVGBGMHPN4YEIXMXLYEY/",
-   "date": "2026-11-24T12:30Z"
-  },
-  {
-   "source": "franceinfo · politique",
-   "titre": "ÉDITO. David Lisnard propose-t-il du neuf aux Français ?",
-   "lien": "https://www.franceinfo.fr/elections/edito-david-lisnard-propose-t-il-du-neuf-aux-francais_8297697.html",
-   "date": "2026-11-24T12:27Z"
-  },
-  {
-   "source": "franceinfo · économie",
-   "titre": "\"Les ménages ont été amenés à puiser dans leur épargne\" : on vous explique pourquoi le livret A est laissé pour compte",
-   "lien": "https://www.franceinfo.fr/economie/votre-argent/livret-a/les-menages-ont-ete-amenes-a-puiser-dans-leur-epargne-on-vous-explique-pourquoi-le-livret-a-est-laisse-pour-compte_8297343.html",
-   "date": "2026-11-24T12:21Z"
-  },
-  {
-   "source": "franceinfo · économie",
-   "titre": "Stocks stratégiques de terres rares et métaux : \"L'objectif n'est pas de se couper de la Chine, mais d'augmenter notre résilience\", selon un spécialiste",
-   "lien": "https://www.franceinfo.fr/economie/industrie/stocks-strategiques-de-terres-rares-et-metaux-l-objectif-n-est-pas-de-se-couper-de-la-chine-mais-d-augmenter-notre-resilience-selon-un-specialiste_8297661.html",
-   "date": "2026-11-24T12:20Z"
-  },
-  {
-   "source": "Le Monde · économie",
-   "titre": "Sanofi, en s’offrant l’américain Insmed, se lance dans la plus importante acquisition de son histoire depuis 2004",
-   "lien": "https://www.lemonde.fr/economie/article/2026/11/24/sanofi-pret-a-debourser-37-6-milliards-d-euros-pour-l-americain-insmed-un-specialiste-du-traitement-des-maladies-respiratoires_6814758_3234.html",
-   "date": "2026-11-24T12:08Z"
-  },
-  {
-   "source": "Public Sénat",
-   "titre": "Congrès des maires : « L’AMF n’est pas un plan B qu’on reprend une fois qu’on n’a pas été élu à la présidentielle », tacle Philippe Laurent visant David Lisnard",
-   "lien": "https://www.publicsenat.fr/actualites/politique/congres-des-maires-lamf-nest-pas-un-plan-b-quon-reprend-une-fois-quon-na-pas-ete-elu-a-la-presidentielle-tacle-philippe-laurent-visan",
-   "date": "2026-11-24T12:08Z"
-  },
-  {
-   "source": "Le Monde · politique",
-   "titre": "Mayotte : 80 gendarmes et 20 policiers supplémentaires face à la recrudescence des violences",
-   "lien": "https://www.lemonde.fr/societe/article/2026/11/24/mayotte-80-gendarmes-et-20-policiers-supplementaires-face-a-la-recrudescence-des-violences_6814757_3224.html",
-   "date": "2026-11-24T12:01Z"
-  },
-  {
-   "source": "Le Monde · économie",
-   "titre": "Nvidia : Donald Trump aurait gagné jusqu’à 15 millions de dollars grâce à ses actions après le retour de Jensen Huang, selon le « Financial Times »",
-   "lien": "https://www.lemonde.fr/international/article/2026/11/24/nvidia-donald-trump-aurait-gagne-jusqu-a-15-millions-de-dollars-grace-a-ses-actions-apres-le-retour-de-jensen-huang-selon-le-financial-times_6814756_3210.html",
-   "date": "2026-11-24T11:56Z"
-  },
-  {
-   "source": "franceinfo · économie",
-   "titre": "Prisé par les Français, le billet de 5 euros est pourtant une \"denrée rare\", selon la Banque de France",
-   "lien": "https://www.franceinfo.fr/economie/prise-par-les-francais-le-billet-de-cinq-euros-est-pourtant-une-denree-rare-selon-la-banque-de-france_8297589.html",
-   "date": "2026-11-24T11:54Z"
-  },
-  {
-   "source": "Mediapart",
-   "titre": "«Pour Israël, l’argument de la “lutte contre le terrorisme” ne permettra pas d’éluder l’intention génocidaire»",
-   "lien": "https://www.mediapart.fr/journal/international/241126/pour-israel-l-argument-de-la-lutte-contre-le-terrorisme-ne-permettra-pas-d-eluder-l-intention-genoc",
-   "date": "2026-11-24T11:52Z"
-  },
-  {
-   "source": "Mediapart",
-   "titre": "À Mayotte, les «chocs de sécurité» de l’État ne font plus illusion",
-   "lien": "https://www.mediapart.fr/journal/france/241126/mayotte-les-chocs-de-securite-de-l-etat-ne-font-plus-illusion",
-   "date": "2026-11-24T11:52Z"
-  },
-  {
-   "source": "Libération",
-   "titre": "«Simulateur de cocu» : «GTA VI» ou la panique des mascus",
-   "lien": "https://www.liberation.fr/lifestyle/hightech/simulateur-de-cocu-gta-vi-ou-la-panique-des-mascus-20261124_E2GLEWWHLRAQZAX3BRXH6J7SMQ/",
-   "date": "2026-11-24T11:51Z"
-  },
-  {
-   "source": "Libération",
-   "titre": "Arrêts de travail injustifiés : les médecins, des délinquants statistiques, vraiment ?",
-   "lien": "https://www.liberation.fr/societe/sante/arrets-de-travail-injustifies-les-medecins-des-delinquants-statistiques-vraiment-20261124_EPCSKN3BPVFIHF4HGBO5ZNJRXU/",
-   "date": "2026-11-24T11:49Z"
-  },
-  {
-   "source": "franceinfo · politique",
-   "titre": "Yaël Braun-Pivet condamne une vidéo contre les violences policières tournée à l’Assemblée",
-   "lien": "https://www.franceinfo.fr/politique/parlement-francais/assemblee-nationale/yael-braun-pivet-condamne-une-video-contre-les-violences-policieres-tournee-a-l-assemblee_8297637.html",
-   "date": "2026-11-24T11:47Z"
-  },
-  {
-   "source": "franceinfo · société",
-   "titre": "Les collèges et lycées accueillent près de 50 000 élèves de moins que l'an dernier",
-   "lien": "https://www.franceinfo.fr/societe/education/les-colleges-et-lycees-accueillent-pres-de-50-000-eleves-de-moins-que-l-an-dernier_8297508.html",
-   "date": "2026-11-24T11:32Z"
-  },
-  {
-   "source": "Public Sénat",
-   "titre": "Heures supplémentaires défiscalisées : mis en minorité au Sénat, le gouvernement veut un nouveau vote",
-   "lien": "https://www.publicsenat.fr/actualites/politique/heures-supplementaires-defiscalisees-mis-en-minorite-au-senat-le-gouvernement-veut-un-nouveau-vote",
-   "date": "2026-11-24T11:30Z"
-  },
-  {
-   "source": "Libération",
-   "titre": "Laboratoires pharmaceutiques : avec le rachat de l’américain Insmed, Sanofi réalise la plus grosse acquisition de son histoire",
-   "lien": "https://www.liberation.fr/economie/laboratoires-pharmaceutiques-avec-le-rachat-de-lamericain-insmed-sanofi-realise-la-plus-grosse-acquisition-de-son-histoire-20261124_JZ6D6TECL5AXPP7EY3F3BRMZSI/",
-   "date": "2026-11-24T11:26Z"
-  },
-  {
-   "source": "Libération",
-   "titre": "Avec le retour de Jensen Huang à Nvidia, Donald Trump et ses amis patrons de la tech empochent des millions",
-   "lien": "https://www.liberation.fr/international/amerique/avec-le-retour-de-jensen-huang-a-nvidia-donald-trump-et-ses-amis-patrons-de-la-tech-empochent-des-millions-20261124_4RZPCSUUCRAD5G6WK6ZIIDUQOI/",
-   "date": "2026-11-24T11:24Z"
-  },
-  {
-   "source": "franceinfo · société",
-   "titre": "\"Les Mahorais sont terrorisés\" : les maires de Mayotte appellent l'État à l'aide pour endiguer une criminalité devenue incontrôlable",
-   "lien": "https://www.franceinfo.fr/france/mayotte/les-mahorais-sont-terrorises-les-maires-de-mayotte-appellent-l-etat-a-l-aide-pour-endiguer-une-criminalite-devenue-incontrolable_8297352.html",
-   "date": "2026-11-24T11:18Z"
-  },
-  {
-   "source": "franceinfo · société",
-   "titre": "Seuls six parents sur dix font confiance à l'école, selon un sondage, \"un niveau historiquement bas\"",
-   "lien": "https://www.franceinfo.fr/societe/education/seuls-six-parents-sur-dix-font-confiance-a-l-ecole-selon-un-sondage-un-niveau-historiquement-bas_8297481.html",
-   "date": "2026-11-24T11:16Z"
-  },
-  {
-   "source": "Le Monde · politique",
-   "titre": "François Bayrou fustige la posture de David Lisnard, qui souhaite une primaire de la droite et du centre",
-   "lien": "https://www.lemonde.fr/politique/article/2026/11/24/presidentielle-2027-francois-bayrou-fustige-la-posture-de-david-lisnard-qui-souhaite-une-primaire-de-la-droite-et-du-centre_6814751_823448.html",
-   "date": "2026-11-24T11:11Z"
-  },
-  {
-   "source": "franceinfo · politique",
-   "titre": "Congrès des maires : \"Il faut réfléchir à l'anonymat des parrainages, pour inciter les maires non cartés, ruraux, à parrainer des candidats\", estime le politologue Brice Soccol",
-   "lien": "https://www.franceinfo.fr/politique/congres-des-maires-il-faut-reflechir-a-l-anonymat-des-parrainages-pour-inciter-les-maires-non-cartes-ruraux-a-parrainer-des-candidats-estime-le-politologue-brice-soccol_8297511.html",
-   "date": "2026-11-24T11:09Z"
-  },
-  {
-   "source": "Libération",
-   "titre": "Tarek Daher, délégué général d’Emmaüs : «Le RN veut détruire le tissu associatif parce qu’il déteste voir des gens se mettre ensemble»",
-   "lien": "https://www.liberation.fr/societe/tarek-daher-delegue-general-demmaus-le-rn-veut-detruire-le-tissu-associatif-parce-quil-deteste-voir-des-gens-se-mettre-ensemble-20261124_NZCAPAGCI5F5DKVG6PQ4YZC3VM/",
-   "date": "2026-11-24T11:05Z"
-  },
-  {
-   "source": "franceinfo · économie",
-   "titre": "Tiktok a tué nos hobbies",
-   "lien": "https://www.franceinfo.fr/replay-radio/l-il-de-constance/tiktok-a-tue-nos-hobbies_8275376.html",
-   "date": "2026-11-24T10:55Z"
-  },
-  {
-   "source": "franceinfo · économie",
-   "titre": "L'Union européenne va plafonner les importations de voitures hybrides chinoises à partir du 1er décembre",
-   "lien": "https://www.franceinfo.fr/economie/automobile/l-union-europeenne-va-plafonner-les-importations-de-voitures-hybrides-chinoises-a-partir-du-1er-decembre_8297406.html",
-   "date": "2026-11-24T10:55Z"
-  },
-  {
-   "source": "Mediapart",
-   "titre": "Le policier qui a tué Nahel Merzouk doit bien être jugé pour meurtre",
-   "lien": "https://www.mediapart.fr/journal/france/241126/le-policier-qui-tue-nahel-merzouk-doit-bien-etre-juge-pour-meurtre",
-   "date": "2026-11-24T10:46Z"
-  },
-  {
-   "source": "franceinfo · politique",
-   "titre": "Budget 2027 : \"Tout le monde fait des efforts. Il n'y a pas un ciblage des retraités\", assure Serge Papin, ministre du Commerce et du Pouvoir d'achat",
-   "lien": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/budget-2027-tout-le-monde-fait-des-efforts-il-n-y-a-pas-un-ciblage-des-retraites-assure-serge-papin-ministre-du-commerce-et-du-pouvoir-d-achat_8291498.html",
-   "date": "2026-11-24T10:37Z"
-  },
-  {
-   "source": "Le Monde · économie",
-   "titre": "Arnaque aux sentiments : la banque doit-elle rembourser la victime ?",
-   "lien": "https://www.lemonde.fr/argent/article/2026/11/24/arnaque-aux-sentiments-la-banque-doit-elle-rembourser-la-victime_6814746_1657007.html",
-   "date": "2026-11-24T10:30Z"
-  },
-  {
-   "source": "franceinfo · société",
-   "titre": "Mobilisation des étudiants et lycéens : le dilemme des universités en cette rentrée pour sauver l'année",
-   "lien": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/mobilisation-des-etudiants-et-lyceens-le-dilemme-des-universites-en-cette-rentree-pour-sauver-l-annee_8297466.html",
-   "date": "2026-11-24T10:28Z"
-  },
-  {
-   "source": "Le Monde · économie",
-   "titre": "L’UE limite les importations de voitures hybrides en provenance de Chine, comme convenu le mois dernier avec Pékin",
-   "lien": "https://www.lemonde.fr/economie/article/2026/11/24/l-ue-limite-les-importations-de-voitures-hybrides-en-provenance-de-chine-comme-convenu-le-mois-dernier-avec-pekin_6814744_3234.html",
-   "date": "2026-11-24T10:26Z"
-  },
-  {
-   "source": "Le Monde · économie",
-   "titre": "Jensen Huang de retour à la tête de Nvidia, sous l’influence de Donald Trump",
-   "lien": "https://www.lemonde.fr/international/video/2026/11/24/jensen-huang-de-retour-a-la-tete-de-nvidia-sous-l-influence-de-donald-trump_6814742_3210.html",
-   "date": "2026-11-24T10:22Z"
-  },
-  {
-   "source": "franceinfo · société",
-   "titre": "\"Ils ont une lassitude du lycée\" : un nombre inédit de proviseurs envisagent leur mutation, alerte le principal syndicat des chefs d'établissement",
-   "lien": "https://www.franceinfo.fr/societe/education/ils-ont-une-lassitude-du-lycee-un-nombre-inedit-proviseurs-demandent-leur-mutation-alerte-le-principal-syndicat-des-chefs-d-etablissement_8297274.html",
-   "date": "2026-11-24T10:00Z"
-  },
-  {
-   "source": "Le Monde · économie",
-   "titre": "« Lego a posé une brique de plus dans sa conquête du monde des jeux »",
-   "lien": "https://www.lemonde.fr/economie/article/2026/11/24/lego-a-pose-une-brique-de-plus-dans-sa-conquete-du-monde-des-jeux_6814737_3234.html",
-   "date": "2026-11-24T10:00Z"
-  },
-  {
-   "source": "franceinfo · politique",
-   "titre": "On vous résume la polémique autour de la députée RN Laure Lavalette, accusée d'avoir cautionné des écrits antisémites",
-   "lien": "https://www.franceinfo.fr/societe/antisemitisme/on-vous-resume-la-polemique-autour-de-la-deputee-rn-laure-lavalette-accusee-d-avoir-cautionne-des-ecrits-antisemites_8297214.html",
-   "date": "2026-11-24T09:59Z"
-  },
-  {
-   "source": "franceinfo · politique",
-   "titre": "Polémique après une vidéo sur les violences policières tournée dans l'Hémicycle : que dit le règlement de l'Assemblée nationale ?",
-   "lien": "https://www.franceinfo.fr/politique/parlement-francais/assemblee-nationale/polemique-apres-une-video-sur-les-violences-policieres-tournee-dans-l-hemicycle-que-dit-le-reglement-de-l-assemblee-nationale_8297412.html",
-   "date": "2026-11-24T09:58Z"
-  },
-  {
-   "source": "Le Monde · politique",
-   "titre": "Guadeloupe : le parquet de Paris ouvre une enquête à la suite de la cyberattaque contre le CHU",
-   "lien": "https://www.lemonde.fr/pixels/article/2026/11/24/guadeloupe-le-parquet-de-paris-ouvre-une-enquete-a-la-suite-de-la-cyberattaque-contre-le-chu_6814735_4408996.html",
-   "date": "2026-11-24T09:58Z"
-  },
-  {
-   "source": "Libération",
-   "titre": "Le libéralisme hémiplégique de David Lisnard",
-   "lien": "https://www.liberation.fr/idees-et-debats/tribunes/le-liberalisme-hemiplegique-de-david-lisnard-20261124_26ZVAVEKXFGD5DUFUM3A7IHXQM/",
-   "date": "2026-11-24T09:50Z"
-  },
-  {
-   "source": "franceinfo · société",
-   "titre": "REPORTAGE. \"On ne peut pas juste être neutres\" : les futurs médecins se préparent à l'entrée en vigueur de l'aide à mourir",
-   "lien": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/reportage-on-ne-peut-pas-juste-etre-neutres-les-futurs-medecins-se-preparent-a-l-entree-en-vigueur-de-l-aide-a-mourir_8289863.html",
-   "date": "2026-11-24T09:48Z"
-  },
-  {
-   "source": "franceinfo · société",
-   "titre": "Mort de Nahel : une décision cruciale ce mardi pour le jugement de l'affaire",
-   "lien": "https://www.franceinfo.fr/faits-divers/adolescent-tue-par-un-policier-a-nanterre/mort-de-nahel-une-decision-cruciale-ce-mardi-pour-le-jugement-de-l-affaire_8297394.html",
-   "date": "2026-11-24T09:47Z"
-  },
-  {
-   "source": "franceinfo · économie",
-   "titre": "Face à la sous-représentation des femmes aux postes d'encadrement dans le cinéma, le CNC va mettre en place un nouveau système de bonus-malus",
-   "lien": "https://www.franceinfo.fr/culture/cinema/face-a-la-sous-representation-des-femmes-aux-postes-d-encadrement-dans-le-cinema-le-cnc-va-mettre-en-place-un-nouveau-systeme-de-bonus-malus_8297346.html",
-   "date": "2026-11-24T09:41Z"
-  },
-  {
-   "source": "Le Monde · politique",
-   "titre": "Métropole du Havre : une enquête préliminaire ouverte par le parquet après un signalement pour « détournement de fonds publics »",
-   "lien": "https://www.lemonde.fr/societe/article/2026/11/24/metropole-du-havre-une-enquete-preliminaire-ouverte-par-le-parquet-apres-un-signalement-pour-detournement-de-fonds-publics_6814732_3224.html",
-   "date": "2026-11-24T09:33Z"
-  },
-  {
-   "source": "Libération",
-   "titre": "En frappant des navires russes en Libye, l’Ukraine s’attaque à la stratégie méditerranéenne du Kremlin",
-   "lien": "https://www.liberation.fr/international/afrique/en-frappant-des-navires-russes-en-libye-lukraine-sattaque-a-la-strategie-mediterraneenne-du-kremlin-20261124_NKBLWQ4NYRHZBAEYFINC5KQQCM/",
-   "date": "2026-11-24T09:31Z"
-  },
-  {
-   "source": "Le Monde · économie",
-   "titre": "La difficile quête de souveraineté de la filière drones, dépendante de composants critiques chinois",
-   "lien": "https://www.lemonde.fr/economie/article/2026/11/24/la-difficile-quete-de-souverainete-de-la-filiere-drones-dependante-de-composants-critiques-chinois_6814731_3234.html",
-   "date": "2026-11-24T09:30Z"
-  },
-  {
-   "source": "Mediapart",
-   "titre": "Cédric Herrou interpellé sous la menace des armes pour un post Facebook",
-   "lien": "https://www.mediapart.fr/journal/france/241126/cedric-herrou-interpelle-sous-la-menace-des-armes-pour-un-post-facebook",
-   "date": "2026-11-24T09:27Z"
-  },
-  {
-   "source": "franceinfo · société",
-   "titre": "Des bâtiments officiels détruits dans l'explosion d'une voiture piégée dans le centre de la Colombie",
-   "lien": "https://www.franceinfo.fr/monde/ameriques/des-batiments-officiels-detruits-dans-l-explosion-d-une-voiture-piegee-dans-le-centre-de-la-colombie_8297034.html",
-   "date": "2026-11-24T09:09Z"
-  },
-  {
-   "source": "Le Figaro · politique",
-   "titre": "Règle d’or budgétaire : Emmanuel Macron face à la faisabilité d’un ultime défi",
-   "lien": "https://www.lefigaro.fr/politique/regle-d-or-budgetaire-emmanuel-macron-face-a-la-faisabilite-d-un-ultime-defi-20261123",
-   "date": "2026-11-24T09:05Z"
-  },
-  {
-   "source": "Public Sénat",
-   "titre": "Budget : « Hormis les 5 % de déficit et la stabilité fiscale, tout est négociable », estime le porte-parole du gouvernement",
-   "lien": "https://www.publicsenat.fr/actualites/politique/budget-hormis-les-5-de-deficit-et-la-stabilite-fiscale-tout-est-negociable-estime-le-porte-parole-du-gouvernement",
-   "date": "2026-11-24T09:02Z"
-  },
-  {
-   "source": "franceinfo · politique",
-   "titre": "La France veut son stock de terres rares",
-   "lien": "https://www.franceinfo.fr/politique/emmanuel-macron/la-france-veut-sont-stock-de-terres-rares_8297328.html",
-   "date": "2026-11-24T09:00Z"
-  },
-  {
-   "source": "Le Monde · économie",
-   "titre": "Photovoltaïque : en Moselle, le projet de méga-usine Holosolis cherche à ressusciter l’industrie française des panneaux solaires",
-   "lien": "https://www.lemonde.fr/economie/article/2026/11/24/photovoltaique-en-moselle-le-projet-de-mega-usine-holosolis-cherche-a-ressusciter-l-industrie-francaise-des-panneaux-solaires_6814729_3234.html",
-   "date": "2026-11-24T09:00Z"
-  },
-  {
-   "source": "franceinfo · économie",
-   "titre": "Lego investit plus d’un milliard d’euros dans une nouvelle usine au Portugal",
-   "lien": "https://www.franceinfo.fr/replay-radio/le-decryptage-eco/lego-investit-plus-d-un-milliard-d-euros-dans-une-nouvelle-usine-au-portugal_8275343.html",
-   "date": "2026-11-24T08:59Z"
-  },
-  {
-   "source": "franceinfo · société",
-   "titre": "L'Iran a infligé 74 coups de fouet à une chanteuse qui s'est produite sur YouTube sans voile",
-   "lien": "https://www.franceinfo.fr/monde/iran/l-iran-a-inflige-74-coups-de-fouet-a-une-chanteuse-qui-s-est-produite-sur-youtube-sans-voile_8297238.html",
-   "date": "2026-11-24T08:58Z"
-  },
-  {
-   "source": "franceinfo · politique",
-   "titre": "François Bayrou opte pour le \"ni ni\" en cas de second tour Le Pen-Mélenchon \"qui serait mortel pour notre pays\"",
-   "lien": "https://www.franceinfo.fr/elections/francois-bayrou-opte-pour-le-ni-ni-en-cas-de-second-tour-le-pen-melenchon-qui-serait-mortel-pour-notre-pays_8297313.html",
-   "date": "2026-11-24T08:53Z"
-  },
-  {
-   "source": "Le Monde · politique",
-   "titre": "PAC : Emmanuel Macron recevra les syndicats agricoles mercredi pour faire le point sur le prochain budget européen",
-   "lien": "https://www.lemonde.fr/politique/article/2026/11/24/pac-emmanuel-macron-recevra-les-syndicats-agricoles-mercredi-pour-faire-le-point-sur-le-prochain-budget-europeen_6814725_823448.html",
-   "date": "2026-11-24T08:52Z"
-  },
-  {
-   "source": "Le Monde · politique",
-   "titre": "A l’Assemblée nationale, les niches parlementaires menacées d’embouteillage",
-   "lien": "https://www.lemonde.fr/politique/article/2026/11/24/a-l-assemblee-nationale-les-niches-parlementaires-menacees-d-embouteillage_6814723_823448.html",
-   "date": "2026-11-24T08:45Z"
-  },
-  {
-   "source": "franceinfo · économie",
-   "titre": "Des pommes de terre vendues chez Auchan, E.Leclerc et Lidl rappelées dans toute la France en raison d'un risque d'intoxication",
-   "lien": "https://www.franceinfo.fr/sante/alimentation/des-pommes-de-terre-vendues-chez-auchan-e-leclerc-et-lidl-rappelees-dans-toute-la-france-en-raison-d-un-risque-d-intoxication_8297298.html",
-   "date": "2026-11-24T08:37Z"
-  },
-  {
-   "source": "franceinfo · politique",
-   "titre": "Présidentielle, primaire du bloc central, règle d'or budgétaire... Le \"8h30 franceinfo\" de François Bayrou",
-   "lien": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/presidentielle-primaire-du-bloc-central-regle-d-or-budgetaire-le-8h30-franceinfo-de-francois-bayrou_8275349.html",
-   "date": "2026-11-24T08:30Z"
-  },
-  {
-   "source": "franceinfo · politique",
-   "titre": "Suppression de l'abattement fiscal de 10% appliqué aux pensions de retraites : \"Je salue le choix courageux du Sénat\", confie David Amiel, ministre des Comptes publics",
-   "lien": "https://www.franceinfo.fr/politique/suppression-de-l-abattement-fiscal-de-10-applique-aux-pensions-de-retraites-je-salue-le-choix-courageux-du-senat-confie-david-amiel-ministre-des-comptes-publics_8297268.html",
-   "date": "2026-11-24T08:27Z"
-  },
-  {
-   "source": "franceinfo · politique",
-   "titre": "Congrès des maires : des consignes transmises aux candidats à l'élection présidentielle pour éviter que l'événement ne se transforme en \"meeting\"",
-   "lien": "https://www.franceinfo.fr/politique/congres-des-maires-des-consignes-transmises-aux-candidats-a-l-election-presidentielle-pour-eviter-que-l-evenement-ne-se-transforme-en-meeting_8297280.html",
-   "date": "2026-11-24T08:21Z"
-  },
-  {
-   "source": "Libération",
-   "titre": "En finir avec le «syndrome du grenier», ennemi de la démocratie, par Dominique Rousseau",
-   "lien": "https://www.liberation.fr/idees-et-debats/tribunes/en-finir-avec-le-syndrome-du-grenier-ennemi-de-la-democratie-par-dominique-rousseau-20261124_4XU2K7J6DFDMHILVZTH5O4TDEA/",
-   "date": "2026-11-24T08:00Z"
-  },
-  {
-   "source": "franceinfo · société",
-   "titre": "\"Il faut se battre contre la banalisation des douleurs des femmes\", exige Salomé Saqué",
-   "lien": "https://www.franceinfo.fr/sante/il-faut-se-battre-contre-la-banalisation-des-douleurs-des-femmes-exige-salome-saque_8297262.html",
-   "date": "2026-11-24T07:59Z"
-  },
-  {
-   "source": "franceinfo · économie",
-   "titre": "PODCAST. Violences à Mayotte, stock français de terres rares et fini les \"tourne et retourne\" : ça dit quoi ce 24 novembre ?",
-   "lien": "https://www.franceinfo.fr/replay-radio/ca-dit-quoi/podcast-violences-a-mayotte-stock-francais-de-terres-rares-et-fini-les-tourne-et-retourne-ca-dit-quoi-ce-24-novembre_8287208.html",
-   "date": "2026-11-24T07:55Z"
-  },
-  {
-   "source": "franceinfo · économie",
-   "titre": "Stellantis quitte la compétition sportive",
-   "lien": "https://www.franceinfo.fr/replay-radio/le-brief-eco/stellantis-quitte-la-competition-sportive_8275340.html",
-   "date": "2026-11-24T07:51Z"
-  },
-  {
-   "source": "Le Monde · politique",
-   "titre": "Affaire Hugues Moutouh : la préfectorale oscille entre soutien affiché et étonnement mesuré",
-   "lien": "https://www.lemonde.fr/politique/article/2026/11/24/affaire-hugues-moutouh-la-prefectorale-oscille-entre-soutien-affiche-et-etonnement-mesure_6814721_823448.html",
-   "date": "2026-11-24T07:51Z"
-  },
-  {
-   "source": "franceinfo · politique",
-   "titre": "La double candidature de David Lisnard, pour la tête de l'Association des maires de France et la présidentielle, fait grincer des dents",
-   "lien": "https://www.franceinfo.fr/politique/david-lisnard/la-double-candidature-de-david-lisnard-pour-la-tete-de-l-association-des-maires-de-france-et-la-presidentielle-fait-grincer-des-dents_8297235.html",
-   "date": "2026-11-24T07:47Z"
-  },
-  {
-   "source": "franceinfo · politique",
-   "titre": "VRAI OU FAUX. L'âge moyen des premières cotisations retraite est-il vraiment 27 ans en France ?",
-   "lien": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/vrai-ou-faux-l-age-moyen-des-premieres-cotisations-retraite-est-il-vraiment-27-ans-en-france_8275382.html",
-   "date": "2026-11-24T07:41Z"
-  },
-  {
-   "source": "Libération",
-   "titre": "Manifestations du 17 octobre : la «task force» met au jour une enquête difficile pour des services débordés",
-   "lien": "https://www.liberation.fr/societe/police-justice/manifestations-du-17-octobre-la-task-force-met-au-jour-une-enquete-difficile-pour-des-services-debordes-20261124_GUU4RNJTIFGXVHPKP2VXGDDCFE/",
-   "date": "2026-11-24T07:38Z"
-  },
-  {
-   "source": "Libération",
-   "titre": "Etienne C., éborgné par un tir de LBD le 17 octobre à Strasbourg : «Ce qu’ils font, c’est gouverner par la trouille»",
-   "lien": "https://www.liberation.fr/societe/police-justice/etienne-c-eborgne-par-un-tir-de-lbd-le-17-octobre-a-strasbourg-ce-quils-font-cest-gouverner-par-la-trouille-20261124_PHP7SX6A4JGXRD624GQCOZRLKQ/",
-   "date": "2026-11-24T07:30Z"
-  },
-  {
-   "source": "Le Monde · économie",
-   "titre": "Sanofi, groupe pharmaceutique français, va racheter l’américain Insmed pour 37,6 milliards d’euros",
-   "lien": "https://www.lemonde.fr/economie/article/2026/11/24/sanofi-groupe-pharmaceutique-francais-va-racheter-l-americain-insmed-pour-37-6-milliards-d-euros_6814719_3234.html",
-   "date": "2026-11-24T07:29Z"
-  },
-  {
-   "source": "franceinfo · politique",
-   "titre": "Assemblée nationale : de jeunes militants LFI filmés dans l'hémicycle",
-   "lien": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/assemblee-nationale-de-jeunes-militants-lfi-filmes-dans-l-hemicycle_8297184.html",
-   "date": "2026-11-24T07:22Z"
-  },
-  {
-   "source": "Le Monde · politique",
-   "titre": "Le congrès des maires de France s’ouvre sur fond de course à la présidentielle et de protestations autour de la double candidature de David Lisnard",
-   "lien": "https://www.lemonde.fr/politique/article/2026/11/24/le-congres-des-maires-de-france-s-ouvre-sur-fond-de-course-a-la-presidentielle-et-de-protestations-autour-de-la-double-candidature-de-david-lisnard_6814718_823448.html",
-   "date": "2026-11-24T07:09Z"
-  },
-  {
-   "source": "Le Monde · économie",
-   "titre": "Jensen Huang réintégré chez Nvidia : ce qu’il faut en retenir",
-   "lien": "https://www.lemonde.fr/international/live/2026/11/24/jensen-huang-reintegre-chez-nvidia-ce-qu-il-faut-en-retenir_6814407_3210.html",
-   "date": "2026-11-24T07:04Z"
-  },
-  {
-   "source": "Le Monde · économie",
-   "titre": "Automobile : les ventes de voitures neuves dans l’UE augmentent, tirées par les véhicules électriques",
-   "lien": "https://www.lemonde.fr/economie/article/2026/11/24/automobile-les-ventes-de-voitures-neuves-dans-l-ue-augmentent-tirees-par-les-vehicules-electriques_6814715_3234.html",
-   "date": "2026-11-24T06:52Z"
-  },
-  {
-   "source": "Mediapart",
-   "titre": "Ali, réfugié palestinien détenu en France: l’ONU s’inquiète, la justice s’entête",
-   "lien": "https://www.mediapart.fr/journal/france/241126/ali-refugie-palestinien-detenu-en-france-l-onu-s-inquiete-la-justice-s-entete",
-   "date": "2026-11-24T06:48Z"
-  },
-  {
-   "source": "Mediapart",
-   "titre": "Pour la Chine, le leadership écologique est une affaire de puissance, pas de diplomatie",
-   "lien": "https://www.mediapart.fr/journal/international/241126/pour-la-chine-le-leadership-ecologique-est-une-affaire-de-puissance-pas-de-diplomatie",
-   "date": "2026-11-24T06:26Z"
-  },
-  {
-   "source": "Mediapart",
-   "titre": "Ceuta, «prison» à ciel ouvert pour les derniers migrants dont l’UE ne veut pas",
-   "lien": "https://www.mediapart.fr/journal/international/241126/ceuta-prison-ciel-ouvert-pour-les-derniers-migrants-dont-l-ue-ne-veut-pas",
-   "date": "2026-11-24T06:17Z"
-  },
-  {
    "source": "LCP · Assemblée nationale",
    "titre": "Cybersécurité: pourquoi la France a-t-elle autant tardé pour renforcer sa protection?",
    "lien": "https://lcp.fr/actualites/cybersecurite-pourquoi-la-france-a-t-elle-autant-tarde-pour-renforcer-sa-protection",
@@ -11321,6 +10823,60 @@
    "source": "LCP · Assemblée nationale",
    "titre": "Congé climatique: face à l'aggravation des canicules, les députés écologistes veulent adapter le droit du travail",
    "lien": "https://lcp.fr/actualites/conge-climatique-face-a-l-aggravation-des-canicules-les-deputes-ecologistes-veulent",
+   "date": null
+  },
+  {
+   "source": "LCP · Assemblée nationale",
+   "titre": "En meeting au Havre, Jean-Luc Mélenchon défie Édouard Philippe mais LFI a déjà un autre adversaire en ligne de mire",
+   "lien": "https://lcp.fr/actualites/en-meeting-au-havre-jean-luc-melenchon-defie-edouard-philippe-mais-lfi-a-deja-un-autre",
+   "date": null
+  },
+  {
+   "source": "LCP · Assemblée nationale",
+   "titre": "Intelligence artificielle: fonction publique, modèle social, Europe... Ce qu'il faut retenir du débat présidentiel sur l'IA",
+   "lien": "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir",
+   "date": null
+  },
+  {
+   "source": "LCP · Assemblée nationale",
+   "titre": "Protection de l'enfance: vers l'adoption définitive du projet de loi, après l'accord entre députés et sénateurs",
+   "lien": "https://lcp.fr/actualites/protection-de-l-enfance-vers-l-adoption-definitive-du-projet-de-loi-apres-l-accord-entre",
+   "date": null
+  },
+  {
+   "source": "LCP · Assemblée nationale",
+   "titre": "Ingérences étrangères: à cinq mois de la présidentielle, la France a déjà détecté plus de 150 opérations de déstabilisation",
+   "lien": "https://lcp.fr/actualites/ingerences-etrangeres-a-cinq-mois-de-la-presidentielle-la-france-a-deja-detecte-plus-de",
+   "date": null
+  },
+  {
+   "source": "LCP · Assemblée nationale",
+   "titre": "Des faux Corot aux arnaques à l’IA, l’Assemblée nationale s'attaque à une loi vieille de 131 ans",
+   "lien": "https://lcp.fr/actualites/des-faux-corot-aux-arnaques-a-l-ia-l-assemblee-nationale-s-attaque-a-une-loi-vieille-de",
+   "date": null
+  },
+  {
+   "source": "LCP · Assemblée nationale",
+   "titre": "\"Ce serait une catastrophe\": ce qui pourrait être bloqué jusqu’à l'automne 2027 en cas d'absence de budget",
+   "lien": "https://lcp.fr/actualites/ce-serait-une-catastrophe-ce-qui-pourrait-etre-bloque-jusqu-a-l-automne-2027-en-cas-d",
+   "date": null
+  },
+  {
+   "source": "LCP · Assemblée nationale",
+   "titre": "Banquet à Vannes samedi: le Canon français au cœur d'une bataille politique",
+   "lien": "https://lcp.fr/actualites/banquet-a-vannes-samedi-le-canon-francais-au-coeur-d-une-bataille-politique-446251",
+   "date": null
+  },
+  {
+   "source": "LCP · Assemblée nationale",
+   "titre": "Panier alimentaire à prix coûtant, cancer du sein, esclavage… Les quatre victoires des écologistes à l’Assemblée nationale",
+   "lien": "https://lcp.fr/actualites/panier-alimentaire-a-prix-coutant-cancer-du-sein-esclavage-les-quatre-victoires-des",
+   "date": null
+  },
+  {
+   "source": "LCP · Assemblée nationale",
+   "titre": "Attentat raciste de Trappes: pourquoi l’hommage national aux victimes crispe",
+   "lien": "https://lcp.fr/actualites/attentat-raciste-de-trappes-pourquoi-l-hommage-national-aux-victimes-crispe-446291",
    "date": null
   }
  ]
