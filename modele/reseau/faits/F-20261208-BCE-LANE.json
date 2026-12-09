@@ -1,0 +1,12 @@
+{"id": "F-20261208-BCE-LANE",
+ "fait": "Entretien de Philip Lane, chef économiste de la BCE, publié par la BCE le 8 décembre 2026 : une intervention ne se justifierait pas si le problème de la France est l'absence de plan budgétaire solide, seulement en cas de panique de marché désordonnée et injustifiée",
+ "noeud": "PV-TPI",
+ "issues": ["oui", "non"],
+ "stade": "fait public", "mois": "2026-12",
+ "sources": ["https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261208~e1478da05e.fr.html", "https://www.lemonde.fr/economie/article/2026/12/08/une-intervention-de-la-banque-centrale-europeenne-ne-se-justifie-pas-en-cas-d-absence-de-plan-budgetaire-solide-en-france-estime-philip-lane-chef-economiste-de-la-bce_6819427_3234.html"],
+ "elicitation": "E46 et E47 (opus), E48 (sonnet), indépendants, sans accès aux tables, aux registres ni aux prévisions ; une ronde le 9 décembre 2026",
+ "avis": [
+  {"evaluateur": "E46", "modele": "opus", "p": {"oui": 0.35, "non": 0.45}, "motif": {"oui": "La doctrine de la BCE reste de refuser publiquement de couvrir un dérapage budgétaire, même dans les mondes où le TPI finit activé après une panique.", "non": "Rappel de conditionnalité exactement attendu sans activation, mais position constante et peu informative."}},
+  {"evaluateur": "E47", "modele": "opus", "p": {"oui": 0.30, "non": 0.37}, "motif": {"oui": "Conditionnalité habituelle répétée même si une activation survient plus tard ; ton dissuasif un peu moins probable dans ce scénario.", "non": "Message cohérent avec l'absence d'activation, un peu plus probable, mais discours standard dans les deux scénarios."}},
+  {"evaluateur": "E48", "modele": "sonnet", "p": {"oui": 0.55, "non": 0.60}, "motif": {"oui": "Ligne habituelle compatible avec une activation ultérieure ; le flou politique jusqu'en 2027 rend un épisode de stress plausible.", "non": "Déclaration prudente tout aussi probable sans intervention ; rapport proche de 1."}}
+ ]}
