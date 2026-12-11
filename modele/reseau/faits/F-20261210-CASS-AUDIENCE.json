@@ -1,0 +1,12 @@
+{"id": "F-20261210-CASS-AUDIENCE",
+ "fait": "Communiqué de la Cour de cassation du 10 décembre 2026 : l'examen des pourvois de Marine Le Pen et de ses coprévenus devrait se tenir le 4 mars 2027, date maintenue si aucune QPC n'est transmise au Conseil constitutionnel (sinon audience repoussée, vers juin 2027) ; décision environ quatre semaines après l'audience",
+ "noeud": "PV-AUDIENCE",
+ "issues": ["oui", "non"],
+ "stade": "fait public", "mois": "2026-12",
+ "sources": ["https://www.courdecassation.fr/toutes-les-actualites/2026/12/10/communique-affaire-dite-des-assistants-parlementaires-du-front", "https://actu.orange.fr/politique/affaire-des-assistants-au-parlement-europeen-le-pourvoi-en-cassation-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-l-express-via-6medias-CNT000002ugnSc.html", "https://publicsenat.fr/actualites/politique/presidentielle-2027-le-calendrier-judiciaire-de-marine-le-pen-laisse-au-conseil-constitutionnel-le-soin-de-trancher-la-question-de-son-ineligibilite"],
+ "elicitation": "E49 et E50 (opus), E51 (sonnet), indépendants, sans accès aux tables, aux registres ni aux prévisions ; une ronde le 11 décembre 2026",
+ "avis": [
+  {"evaluateur": "E49", "modele": "opus", "p": {"oui": 0.03, "non": 0.25}, "motif": {"oui": "La Cour avance très rarement une audience annoncée : l'annonce n'apparaît dans un monde « oui » que par un avancement exceptionnel ou un communiqué mal rapporté.", "non": "Annonce cohérente avec une audience en mars ou plus tard, mais une forme d'annonce parmi d'autres possibles."}},
+  {"evaluateur": "E50", "modele": "opus", "p": {"oui": 0.02, "non": 0.20}, "motif": {"oui": "Il faudrait que la Cour avance une date annoncée publiquement, ce qu'elle ne fait presque jamais.", "non": "Annonce plausible en décembre dans ces mondes, mais la date, le jour et la réserve sur les QPC ne forment qu'un scénario parmi d'autres."}},
+  {"evaluateur": "E51", "modele": "sonnet", "p": {"oui": 0.01, "non": 0.60}, "motif": {"oui": "Une audience fixée au 4 mars, ou plus tard en cas de QPC, est hors fenêtre ; l'avancer serait quasi impossible.", "non": "C'est le scénario central des mondes où l'audience n'a pas lieu avant le 28 février."}}
+ ]}
