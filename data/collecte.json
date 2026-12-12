@@ -1,12 +1,12 @@
 {
- "execution": "2026-12-11T20:51:44Z",
+ "execution": "2026-12-12T19:38:38Z",
  "series": {
   "dette_trimestrielle_FR": {
    "nom": "Dette publique, % du PIB (trimestrielle)",
    "lie": "SI-01-01",
    "source": "Eurostat gov_10q_ggdebt",
    "statut": "ok",
-   "maj": "2026-12-11T20:51:44Z",
+   "maj": "2026-12-12T19:38:38Z",
    "donnees": [
     [
      "2024-Q3",
@@ -47,7 +47,7 @@
    "lie": "SI-01-05",
    "source": "BCE IRS.M.FR.L.L40.CI.0000.EUR.N.Z",
    "statut": "ok",
-   "maj": "2026-12-11T20:51:44Z",
+   "maj": "2026-12-12T19:38:38Z",
    "donnees": [
     [
      "2024-12",
@@ -152,7 +152,7 @@
    "lie": "SI-01-04",
    "source": "BCE IRS.M.DE.L.L40.CI.0000.EUR.N.Z",
    "statut": "ok",
-   "maj": "2026-12-11T20:51:44Z",
+   "maj": "2026-12-12T19:38:38Z",
    "donnees": [
     [
      "2024-12",
@@ -257,7 +257,7 @@
    "lie": null,
    "source": "Eurostat HICP (jeu le plus récent disponible)",
    "statut": "ok",
-   "maj": "2026-12-11T20:51:44Z",
+   "maj": "2026-12-12T19:38:38Z",
    "donnees": [
     [
      "2025-12",
@@ -314,12 +314,8 @@
    "lie": null,
    "source": "BCE FM.D.U2.EUR.4F.KR.DFR.LEV",
    "statut": "ok",
-   "maj": "2026-12-11T20:51:44Z",
+   "maj": "2026-12-12T19:38:38Z",
    "donnees": [
-    [
-     "2026-12-07",
-     2.5
-    ],
     [
      "2026-12-08",
      2.5
@@ -335,6 +331,10 @@
     [
      "2026-12-11",
      2.5
+    ],
+    [
+     "2026-12-12",
+     2.5
     ]
    ]
   },
@@ -343,14 +343,14 @@
    "lie": "Q-PV02-A",
    "source": "Polymarket (API publique)",
    "statut": "ok",
-   "maj": "2026-12-11T20:51:44Z",
+   "maj": "2026-12-12T19:38:38Z",
    "donnees": [
     {
      "evenement": "2027 French Presidential Election: 1st round turnout?",
      "marche": "Will voter turnout in the first round of the 2027 France presidential election be less than 68%?",
      "issues": {
-      "Yes": 5.6,
-      "No": 94.4
+      "Yes": 5.5,
+      "No": 94.5
      },
      "volume": null,
      "url": "https://polymarket.com/event/2027-french-presidential-election-1st-round-turnout"
@@ -359,8 +359,8 @@
      "evenement": "2027 French Presidential Election: 1st round turnout?",
      "marche": "Will voter turnout in the first round of the 2027 France presidential election be 68-70%?",
      "issues": {
-      "Yes": 6.5,
-      "No": 93.5
+      "Yes": 6.0,
+      "No": 94.0
      },
      "volume": "728.21165",
      "url": "https://polymarket.com/event/2027-french-presidential-election-1st-round-turnout"
@@ -369,8 +369,8 @@
      "evenement": "2027 French Presidential Election: 1st round turnout?",
      "marche": "Will voter turnout in the first round of the 2027 France presidential election be 70-72%?",
      "issues": {
-      "Yes": 4.8,
-      "No": 95.2
+      "Yes": 5.0,
+      "No": 95.0
      },
      "volume": "277.23614099999996",
      "url": "https://polymarket.com/event/2027-french-presidential-election-1st-round-turnout"
@@ -399,8 +399,8 @@
      "evenement": "2027 French Presidential Election: 1st round turnout?",
      "marche": "Will voter turnout in the first round of the 2027 France presidential election be 76-78%?",
      "issues": {
-      "Yes": 27.5,
-      "No": 72.5
+      "Yes": 27.0,
+      "No": 73.0
      },
      "volume": "272.650652",
      "url": "https://polymarket.com/event/2027-french-presidential-election-1st-round-turnout"
@@ -409,90 +409,90 @@
      "evenement": "2027 French Presidential Election: 1st round turnout?",
      "marche": "Will voter turnout in the first round of the 2027 France presidential election be 78% or more?",
      "issues": {
-      "Yes": 37.0,
-      "No": 63.0
+      "Yes": 37.5,
+      "No": 62.5
      },
      "volume": "580.069472",
      "url": "https://polymarket.com/event/2027-french-presidential-election-1st-round-turnout"
     },
     {
+     "evenement": "French Presidential Election First Round: 1st Place in Hauts-de-France",
+     "marche": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Hauts-de-France?",
+     "issues": {
+      "Yes": 86.5,
+      "No": 13.5
+     },
+     "volume": "2778.63102",
+     "url": "https://polymarket.com/event/french-presidential-election-first-round-1st-place-in-hauts-de-france"
+    },
+    {
+     "evenement": "French Presidential Election First Round: 1st Place in Hauts-de-France",
+     "marche": "Will Édouard Philippe win the most votes in the first round of the 2027 French presidential election from Hauts-de-France?",
+     "issues": {
+      "Yes": 5.1,
+      "No": 95.0
+     },
+     "volume": "84.019999999999996",
+     "url": "https://polymarket.com/event/french-presidential-election-first-round-1st-place-in-hauts-de-france"
+    },
+    {
+     "evenement": "French Presidential Election First Round: 1st Place in Hauts-de-France",
+     "marche": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Hauts-de-France?",
+     "issues": {
+      "Yes": 9.0,
+      "No": 91.0
+     },
+     "volume": "152.925264",
+     "url": "https://polymarket.com/event/french-presidential-election-first-round-1st-place-in-hauts-de-france"
+    },
+    {
+     "evenement": "French Presidential Election First Round: 1st Place in Hauts-de-France",
+     "marche": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Hauts-de-France?",
+     "issues": {
+      "Yes": 7.9,
+      "No": 92.1
+     },
+     "volume": "20.02",
+     "url": "https://polymarket.com/event/french-presidential-election-first-round-1st-place-in-hauts-de-france"
+    },
+    {
+     "evenement": "French Presidential Election First Round: 1st Place in Hauts-de-France",
+     "marche": "Will Jordan Bardella win the most votes in the first round of the 2027 French presidential election from Hauts-de-France?",
+     "issues": {
+      "Yes": 4.5,
+      "No": 95.5
+     },
+     "volume": "77",
+     "url": "https://polymarket.com/event/french-presidential-election-first-round-1st-place-in-hauts-de-france"
+    },
+    {
+     "evenement": "French Presidential Election First Round: 1st Place in Hauts-de-France",
+     "marche": "Will someone else win the most votes in the first round of the 2027 French presidential election from Hauts-de-France?",
+     "issues": {
+      "Yes": 50.0,
+      "No": 50.0
+     },
+     "volume": "0",
+     "url": "https://polymarket.com/event/french-presidential-election-first-round-1st-place-in-hauts-de-france"
+    },
+    {
      "evenement": "French Presidential Election First Round: 1st Place in Île-de-France",
      "marche": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Île-de-France?",
      "issues": {
-      "Yes": 11.5,
-      "No": 88.5
+      "Yes": 8.0,
+      "No": 92.0
      },
-     "volume": "1670.726902",
+     "volume": "1736.266902",
      "url": "https://polymarket.com/event/french-presidential-election-first-round-1st-place-in-ile-de-france"
     },
     {
      "evenement": "French Presidential Election First Round: 1st Place in Île-de-France",
      "marche": "Will Édouard Philippe win the most votes in the first round of the 2027 French presidential election from Île-de-France?",
      "issues": {
-      "Yes": 1.5,
-      "No": 98.6
+      "Yes": 1.1,
+      "No": 98.9
      },
-     "volume": "132.484949",
-     "url": "https://polymarket.com/event/french-presidential-election-first-round-1st-place-in-ile-de-france"
-    },
-    {
-     "evenement": "French Presidential Election First Round: 1st Place in Île-de-France",
-     "marche": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Île-de-France?",
-     "issues": {
-      "Yes": 10.5,
-      "No": 89.5
-     },
-     "volume": "219.501266",
-     "url": "https://polymarket.com/event/french-presidential-election-first-round-1st-place-in-ile-de-france"
-    },
-    {
-     "evenement": "French Presidential Election First Round: 1st Place in Île-de-France",
-     "marche": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Île-de-France?",
-     "issues": {
-      "Yes": 78.0,
-      "No": 22.0
-     },
-     "volume": "896.0722400000001",
-     "url": "https://polymarket.com/event/french-presidential-election-first-round-1st-place-in-ile-de-france"
-    },
-    {
-     "evenement": "French Presidential Election First Round: 1st Place in Île-de-France",
-     "marche": "Will François Hollande win the most votes in the first round of the 2027 French presidential election from Île-de-France?",
-     "issues": {
-      "Yes": 9.7,
-      "No": 90.3
-     },
-     "volume": "146.5",
-     "url": "https://polymarket.com/event/french-presidential-election-first-round-1st-place-in-ile-de-france"
-    },
-    {
-     "evenement": "French Presidential Election First Round: 1st Place in Île-de-France",
-     "marche": "Will Raphaël Glucksmann win the most votes in the first round of the 2027 French presidential election from Île-de-France?",
-     "issues": {
-      "Yes": 6.7,
-      "No": 93.3
-     },
-     "volume": "147.83482",
-     "url": "https://polymarket.com/event/french-presidential-election-first-round-1st-place-in-ile-de-france"
-    },
-    {
-     "evenement": "French Presidential Election First Round: 1st Place in Île-de-France",
-     "marche": "Will Jordan Bardella win the most votes in the first round of the 2027 French presidential election from Île-de-France?",
-     "issues": {
-      "Yes": 2.6,
-      "No": 97.4
-     },
-     "volume": "132.484949",
-     "url": "https://polymarket.com/event/french-presidential-election-first-round-1st-place-in-ile-de-france"
-    },
-    {
-     "evenement": "French Presidential Election First Round: 1st Place in Île-de-France",
-     "marche": "Will someone else win the most votes in the first round of the 2027 French presidential election from Île-de-France?",
-     "issues": {
-      "Yes": 50.0,
-      "No": 50.0
-     },
-     "volume": "0",
+     "volume": "142.484949",
      "url": "https://polymarket.com/event/french-presidential-election-first-round-1st-place-in-ile-de-france"
     }
    ]
@@ -502,7 +502,7 @@
    "lie": "SI-01-04",
    "source": "Calcul à partir des séries BCE",
    "statut": "ok",
-   "maj": "2026-12-11T20:51:44Z",
+   "maj": "2026-12-12T19:38:38Z",
    "donnees": [
     [
      "2024-12",
