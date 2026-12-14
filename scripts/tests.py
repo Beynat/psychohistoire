@@ -636,6 +636,11 @@ def test_jalons():
         # Passe du 16 novembre 2026 : la comparaison se fait contre le même calcul sans J-001 observé, et non plus
         # contre la référence sans indices, que les autres jalons en cours (fenêtres entamées sans fait) font
         # baisser à mesure que le temps passe (EV-15 : 27,8 contre 26,8 le 16 novembre, test en échec).
+        # Routine du 14 décembre 2026 : J-001 est réellement observé (11 décembre) ; la copie retire son statut pour
+        # que le calcul « avant » soit bien sans J-001 observé.
+        st = tmp / "modele/jalons/statuts.jsonl"
+        st.write_text("".join(l + chr(10) for l in st.read_text().splitlines()
+                              if l.strip() and json.loads(l)["jalon"] != "J-001"))
         run("scripts/jalons.py", "fantome", "registre/essai_j.jsonl", "--tirages", "20", "--trajectoires", "100")
         avant = [json.loads(l) for l in (tmp / "registre/fantome.jsonl").read_text().splitlines() if l.strip()][-1]
         r = subprocess.run([sys.executable, "scripts/jalons.py", "statut"], cwd=tmp, env=env, capture_output=True, text=True,
@@ -1090,7 +1095,12 @@ def test_processus_etape6():
     résolues par script ; réseau témoin gelé une seule fois et protégé par empreintes ; gel de 48 heures avant un cycle."""
     import rapides, reseau
     import unittest.mock as um
-    qs = rapides.generer("2026-11-01", "2026-11")
+    # Routine du 14 décembre 2026 : J-001 réellement observé le 11 décembre ; on rejoue la génération du 1er novembre
+    # sans son statut, comme elle s'est faite à cette date.
+    _lire = rapides.lire_jsonl
+    with um.patch.object(rapides, "lire_jsonl",
+                         lambda f: [s for s in _lire(f) if s.get("jalon") != "J-001"] if "statuts" in f else _lire(f)):
+        qs = rapides.generer("2026-11-01", "2026-11")
     assert any(q["details"]["rapide"] == "jalon" for q in qs) and sum(q["details"]["rapide"] == "variable" for q in qs) == len(json.loads((Path(__file__).resolve().parent.parent / "modele/reseau/structure_v0.json").read_text())["variables_etat"])
     assert all(q["pool"] == "PR" and q["type"] == "rapide" for q in qs)
     racine = Path(__file__).resolve().parent.parent
