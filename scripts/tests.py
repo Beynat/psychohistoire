@@ -1250,15 +1250,19 @@ def test_controles_du_16_octobre():
     assert derive.empreinte([S, t2, cal]) != emp
     # Nombres aléatoires communs : mêmes entrées, mêmes sorties ; un changement de PV-TPI ne bouge pas PV-ECOLO.
     qs = []
-    a = derive.sorties(S, T, cal, qs, 3, 40)
-    assert a == derive.sorties(S, T, cal, qs, 3, 40)
+    # Observations du jour sans les pivots tranchés (PV-ECOLO et PV-SOUTIEN le sont depuis le 14 décembre 2026) : le
+    # contrôle ne dépend pas des faits inscrits par le tri.
+    O = L("modele/reseau/observations.json")
+    O = {**O, "etats": {n: d for n, d in O.get("etats", {}).items() if not n.startswith("PV-")}}
+    a = derive.sorties(S, T, cal, qs, 3, 40, O)
+    assert a == derive.sorties(S, T, cal, qs, 3, 40, O)
     t3 = cp.deepcopy(T)
     c = t3["noeuds"]["PV-TPI"]["cas"] if "cas" in t3["noeuds"]["PV-TPI"] else None
     if c:
         for k in c:
             if not isinstance(c[k], dict):
                 c[k] = min(.95, c[k] * 3)
-    b = derive.sorties(S, t3, cal, qs, 3, 40)
+    b = derive.sorties(S, t3, cal, qs, 3, 40, O)
     assert a[("PV-ECOLO", "candidature autonome")] == b[("PV-ECOLO", "candidature autonome")], "bruit de simulation dans la dérive"
     assert b[("PV-TPI", "oui")] > a[("PV-TPI", "oui")]
     ch = derive.noeuds_changes((S, T, cal), (S, t3, cal))
