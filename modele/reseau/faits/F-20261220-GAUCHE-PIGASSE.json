@@ -1,0 +1,68 @@
+{
+ "id": "F-20261220-GAUCHE-PIGASSE",
+ "fait": "Matthieu Pigasse, personnalité hors partis qui avait envisagé une candidature à gauche, renonce le 20 décembre 2026 à se présenter et prône une coalition de la gauche autour de Jean-Luc Mélenchon",
+ "noeud": "PV-GAUCHE",
+ "issues": [
+  "3 ou moins",
+  "4",
+  "5",
+  "6 ou plus"
+ ],
+ "stade": "fait public",
+ "mois": "2026-12",
+ "sources": [
+  "https://www.sudradio.fr/societe/presidentielle-matthieu-pigasse-prone-une-coalition-autour-de-melenchon",
+  "https://www.lemonde.fr/politique/article/2026/12/20/presidentielle-2027-matthieu-pigasse-renonce-a-se-presenter-et-prone-une-coalition-autour-de-jean-luc-melenchon_6823731_823448.html"
+ ],
+ "elicitation": "E52 et E53 (opus), E54 (sonnet), indépendants, sans accès aux tables, aux registres ni aux prévisions ; une ronde le 21 décembre 2026",
+ "avis": [
+  {
+   "evaluateur": "E52",
+   "modele": "opus",
+   "p": {
+    "3 ou moins": 0.28,
+    "4": 0.26,
+    "5": 0.24,
+    "6 ou plus": 0.22
+   },
+   "motif": {
+    "3 ou moins": "Le retrait d'un candidat potentiel hors partis au profit d'une coalition autour de Mélenchon va dans le sens d'une consolidation maximale.",
+    "4": "Cohérent avec une consolidation autour de deux pôles, mais l'indice est faible, faute de parrainages probables.",
+    "5": "Presque aussi probable : un candidat sans parti ni parrainages renonce de toute façon.",
+    "6 ou plus": "Un peu moins probable, un climat fragmenté encourageant les candidatures personnelles, mais l'écart reste faible."
+   }
+  },
+  {
+   "evaluateur": "E53",
+   "modele": "opus",
+   "p": {
+    "3 ou moins": 0.5,
+    "4": 0.47,
+    "5": 0.43,
+    "6 ou plus": 0.38
+   },
+   "motif": {
+    "3 ou moins": "Le retrait et l'appel au rassemblement vont dans le sens d'une forte consolidation, mais le fait est peu discriminant.",
+    "4": "Cohérent avec un champ resserré.",
+    "5": "Même avec plusieurs candidatures, une personnalité sans parti ni parrainages renoncerait probablement.",
+    "6 ou plus": "Dans un champ très éclaté, elle serait un peu plus tentée de se maintenir ; le renoncement reste dominant."
+   }
+  },
+  {
+   "evaluateur": "E54",
+   "modele": "sonnet",
+   "p": {
+    "3 ou moins": 0.28,
+    "4": 0.28,
+    "5": 0.24,
+    "6 ou plus": 0.2
+   },
+   "motif": {
+    "3 ou moins": "Le renoncement au profit d'une coalition autour de Mélenchon va avec une dynamique d'unification.",
+    "4": "Compatible avec 4 candidats, Pigasse n'étant qu'un candidat marginal hypothétique.",
+    "5": "Quasi neutre : une candidature hors partis en moins change peu le décompte.",
+    "6 ou plus": "Un peu moins probable dans un monde très éclaté, mais le signal est faible."
+   }
+  }
+ ]
+}

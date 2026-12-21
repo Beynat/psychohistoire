@@ -1,0 +1,69 @@
+{
+ "id": "F-20261218-GAUCHE-CAZENEUVE",
+ "fait": "Bernard Cazeneuve, ancien Premier ministre qui avait envisagé une candidature, annonce le 18 décembre 2026, en conférence de presse commune, son soutien à la candidature de Raphaël Glucksmann et appelle à un large rassemblement",
+ "noeud": "PV-GAUCHE",
+ "issues": [
+  "3 ou moins",
+  "4",
+  "5",
+  "6 ou plus"
+ ],
+ "stade": "fait public",
+ "mois": "2026-12",
+ "sources": [
+  "https://lcp.fr/actualites/presidentielle-bernard-cazeneuve-officialise-son-soutien-a-la-candidature-de-raphael",
+  "https://www.sudradio.fr/societe/presidentielle-bernard-cazeneuve-veut-aider-la-candidature-de-raphael-glucksmann",
+  "https://www.franceinfo.fr/elections/presidentielle/bernard-cazeneuve-apporte-son-soutien-a-la-candidature-de-raphael-glucksmann-pour-la-presidentielle_8335101.html"
+ ],
+ "elicitation": "E52 et E53 (opus), E54 (sonnet), indépendants, sans accès aux tables, aux registres ni aux prévisions ; une ronde le 21 décembre 2026",
+ "avis": [
+  {
+   "evaluateur": "E52",
+   "modele": "opus",
+   "p": {
+    "3 ou moins": 0.3,
+    "4": 0.27,
+    "5": 0.23,
+    "6 ou plus": 0.19
+   },
+   "motif": {
+    "3 ou moins": "Un ralliement public d'un ancien Premier ministre à Glucksmann, avec appel au rassemblement, colle bien à une gauche modérée qui se regroupe.",
+    "4": "Plutôt cohérent avec une recomposition en deux blocs (Mélenchon et Glucksmann) plus l'extrême gauche, où le centre-gauche s'unit tôt.",
+    "5": "Reste plausible : le ralliement n'empêche ni le PCF, ni un dissident, ni Hollande de se présenter ; il pèse un peu moins dans ce sens.",
+    "6 ou plus": "Moins typique : un monde fragmenté s'accorde mal avec un rassemblement précoce et visible du centre-gauche."
+   }
+  },
+  {
+   "evaluateur": "E53",
+   "modele": "opus",
+   "p": {
+    "3 ou moins": 0.55,
+    "4": 0.5,
+    "5": 0.42,
+    "6 ou plus": 0.32
+   },
+   "motif": {
+    "3 ou moins": "Dans un monde à 3 candidats ou moins, la gauche non mélenchoniste se regroupe fortement : ce ralliement précoce en est un signe typique.",
+    "4": "Un pôle social-démocrate unifié derrière Glucksmann colle bien à un champ à 4.",
+    "5": "Regroupement partiel : le ralliement reste assez probable mais pèse moins dans un champ fragmenté.",
+    "6 ou plus": "Peu de regroupement : Cazeneuve aurait plus de chances de rester en réserve ou de se présenter, mais le ralliement reste possible."
+   }
+  },
+  {
+   "evaluateur": "E54",
+   "modele": "sonnet",
+   "p": {
+    "3 ou moins": 0.3,
+    "4": 0.3,
+    "5": 0.22,
+    "6 ou plus": 0.18
+   },
+   "motif": {
+    "3 ou moins": "Ralliement et appel au rassemblement vont avec une gauche très consolidée, sans écarter l'extrême gauche ni le PCF.",
+    "4": "Tout à fait compatible avec un paysage à 4 candidats.",
+    "5": "Quasi neutre : un candidat potentiel du centre-gauche en moins change peu les petites candidatures.",
+    "6 ou plus": "Le fait réduit un peu la dispersion, donc légèrement moins probable dans les mondes très éclatés."
+   }
+  }
+ ]
+}
