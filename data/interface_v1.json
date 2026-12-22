@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-21",
+ "genere_le": "2026-12-22",
  "registre": "registre/v0.jsonl",
  "cycle": "2026-12",
  "version_structure": "structure v0.12 (4 décembre 2026, demande de Nathan : le duel doit mieux réagir — variable VE-TGAUCHE, candidat de gauche en tête des sondages, parent de PV-DUEL par multiplicateurs hors clé) ; structure v0.11 (16 octobre 2026, décisions de Nathan : état « serré » de VE-SOND, pivot PV-SOUTIEN relié au duel et aux sondages) ; structure v0.10.1 (16 octobre 2026, revue de Nathan : définition de l'hypothèse principale de VE-SOND et VE-RN écrite, justification fausse de la feuille PV-GAUCHE corrigée, dérogations déclarées aux contrôles de vraisemblance) ; structure v0.10 (11 octobre 2026, étape 13 : sous-réseau mouvements et ordre public — VE-LYCEE décalé parent de VE-MOBIL, pivot PV-CASSEURS, satellites EV-48, EV-49, EV-03, EV-44, EV-23, EV-14b) ; structure v0.9 (10 octobre 2026, étape 10 : profils de risque élicités sur tranches de dates réelles pour huit pivots « à tout moment », départ immédiat du Premier ministre après censure) ; structure v0.8 (10 octobre 2026, étape 9 : points d'entrée des chocs, nœud rare PV-VACANCE) ; structure v0.7.1 (10 octobre 2026, étape 5 : issue « autre candidat RN », PV-RNAUTRE, hypothèse H-01) ; v0.6 : calendrier sourcé ; v0.5 : verrous de l'article 12 ; v0.7.1 : sens attendus de liens, feuilles assumées, anciens identifiants (étape 7)",
@@ -9316,8 +9316,8 @@
    {
     "fait": "budget-2027-censure-49-3",
     "premier_jour": "2026-09-30",
-    "dernier_jour": "2026-12-18",
-    "titres": 58,
+    "dernier_jour": "2026-12-21",
+    "titres": 63,
     "sources": 6,
     "concerne": [
      "Q-EV-02",
@@ -9333,8 +9333,8 @@
    {
     "fait": "campagne-candidat-droite-lisnard",
     "premier_jour": "2026-12-09",
-    "dernier_jour": "2026-12-18",
-    "titres": 46,
+    "dernier_jour": "2026-12-21",
+    "titres": 55,
     "sources": 7,
     "concerne": [
      "Q-EV-40b",
@@ -9348,10 +9348,26 @@
     "vigilance": "élevé"
    },
    {
+    "fait": "campagne-candidat-glucksmann-ps",
+    "premier_jour": "2026-12-01",
+    "dernier_jour": "2026-12-21",
+    "titres": 30,
+    "sources": 7,
+    "concerne": [
+     "Q-EV-19",
+     "Q-EV-40f"
+    ],
+    "stade": null,
+    "statut": "retombé",
+    "type": "fait public",
+    "allegation": false,
+    "vigilance": "élevé"
+   },
+   {
     "fait": "cassation-pourvoi-date-examen",
     "premier_jour": "2026-12-10",
-    "dernier_jour": "2026-12-18",
-    "titres": 21,
+    "dernier_jour": "2026-12-21",
+    "titres": 24,
     "sources": 5,
     "concerne": [
      "Q-EV-05",
@@ -9364,6 +9380,162 @@
     "type": "mise en cause",
     "allegation": true,
     "vigilance": "élevé"
+   },
+   {
+    "fait": "cyberattaque-eurostar-application-fournisseur",
+    "premier_jour": "2026-12-21",
+    "dernier_jour": "2026-12-21",
+    "titres": 1,
+    "sources": 1,
+    "concerne": [
+     "Q-EV-07"
+    ],
+    "stade": null,
+    "statut": "fait public non vérifié, en observation",
+    "type": "fait public",
+    "allegation": false,
+    "vigilance": "modéré"
+   },
+   {
+    "fait": "revelation-presse-prestataire-campagne-europeenne-rn",
+    "premier_jour": "2026-12-21",
+    "dernier_jour": "2026-12-21",
+    "titres": 1,
+    "sources": 1,
+    "concerne": [
+     "Q-EV-40a"
+    ],
+    "stade": "allégation",
+    "statut": "en observation",
+    "type": "mise en cause",
+    "allegation": true,
+    "vigilance": "modéré"
+   },
+   {
+    "fait": "candidat-centre-appel-presidente-assemblee",
+    "premier_jour": "2026-12-21",
+    "dernier_jour": "2026-12-21",
+    "titres": 1,
+    "sources": 1,
+    "concerne": [
+     "Q-EV-40e",
+     "Q-EV-41"
+    ],
+    "stade": null,
+    "statut": "fait établi",
+    "type": "fait public",
+    "allegation": false,
+    "vigilance": "modéré"
+   },
+   {
+    "fait": "calendrier-presidentielle-question",
+    "premier_jour": "2026-10-19",
+    "dernier_jour": "2026-12-20",
+    "titres": 31,
+    "sources": 6,
+    "concerne": [
+     "Q-EV-05",
+     "Q-EV-23"
+    ],
+    "stade": null,
+    "statut": "retombé",
+    "type": "fait public",
+    "allegation": false,
+    "vigilance": "modéré"
+   },
+   {
+    "fait": "loi-casseurs-payeurs",
+    "premier_jour": "2026-10-12",
+    "dernier_jour": "2026-12-20",
+    "titres": 23,
+    "sources": 6,
+    "concerne": [
+     "Q-EV-48"
+    ],
+    "stade": null,
+    "statut": "retombé",
+    "type": "fait public",
+    "allegation": false,
+    "vigilance": "modéré"
+   },
+   {
+    "fait": "hollande-retour-possible",
+    "premier_jour": "2026-11-01",
+    "dernier_jour": "2026-12-20",
+    "titres": 18,
+    "sources": 7,
+    "concerne": [
+     "Q-EV-05",
+     "Q-EV-19",
+     "Q-EV-40f"
+    ],
+    "stade": null,
+    "statut": "fait public non vérifié, prolongé",
+    "type": "fait public",
+    "allegation": false,
+    "vigilance": "modéré"
+   },
+   {
+    "fait": "campagne-candidat-horizons-difficultes",
+    "premier_jour": "2026-10-10",
+    "dernier_jour": "2026-12-20",
+    "titres": 13,
+    "sources": 3,
+    "concerne": [
+     "Q-EV-40b",
+     "Q-EV-41"
+    ],
+    "stade": null,
+    "statut": "retombé",
+    "type": "fait public",
+    "allegation": false,
+    "vigilance": "modéré"
+   },
+   {
+    "fait": "mobilisation-19-decembre-bilan",
+    "premier_jour": "2026-12-19",
+    "dernier_jour": "2026-12-20",
+    "titres": 12,
+    "sources": 3,
+    "concerne": [
+     "Q-EV-51"
+    ],
+    "stade": null,
+    "statut": "fait public non vérifié, en observation",
+    "type": "fait public",
+    "allegation": false,
+    "vigilance": "modéré"
+   },
+   {
+    "fait": "retrait-candidature-gauche-hors-partis",
+    "premier_jour": "2026-11-21",
+    "dernier_jour": "2026-12-20",
+    "titres": 8,
+    "sources": 5,
+    "concerne": [
+     "Q-EV-19",
+     "Q-EV-40c"
+    ],
+    "stade": null,
+    "statut": "retombé",
+    "type": "fait public",
+    "allegation": false,
+    "vigilance": "modéré"
+   },
+   {
+    "fait": "budget-2027-adoption-definitive",
+    "premier_jour": "2026-12-18",
+    "dernier_jour": "2026-12-19",
+    "titres": 4,
+    "sources": 2,
+    "concerne": [
+     "Q-EV-02"
+    ],
+    "stade": null,
+    "statut": "fait établi",
+    "type": "fait public",
+    "allegation": false,
+    "vigilance": "modéré"
    },
    {
     "fait": "budget-2027-mesures-contributions-copie-finale",
@@ -9381,23 +9553,6 @@
     "type": "fait public",
     "allegation": false,
     "vigilance": "élevé"
-   },
-   {
-    "fait": "hollande-retour-possible",
-    "premier_jour": "2026-11-01",
-    "dernier_jour": "2026-12-18",
-    "titres": 16,
-    "sources": 6,
-    "concerne": [
-     "Q-EV-05",
-     "Q-EV-19",
-     "Q-EV-40f"
-    ],
-    "stade": null,
-    "statut": "fait public non vérifié, prolongé",
-    "type": "fait public",
-    "allegation": false,
-    "vigilance": "modéré"
    },
    {
     "fait": "appels-mobilisation-19-decembre",
@@ -9447,6 +9602,22 @@
     "vigilance": "modéré"
    },
    {
+    "fait": "dette-publique-record-t3-2026",
+    "premier_jour": "2026-12-18",
+    "dernier_jour": "2026-12-18",
+    "titres": 3,
+    "sources": 3,
+    "concerne": [
+     "Q-EV-01",
+     "Q-EV-03"
+    ],
+    "stade": null,
+    "statut": "fait établi",
+    "type": "fait public",
+    "allegation": false,
+    "vigilance": "modéré"
+   },
+   {
     "fait": "restrictions-manifestation-19-decembre",
     "premier_jour": "2026-12-17",
     "dernier_jour": "2026-12-18",
@@ -9477,14 +9648,14 @@
     "vigilance": "modéré"
    },
    {
-    "fait": "dette-publique-record-t3-2026",
+    "fait": "budget-2027-avis-hcfp",
     "premier_jour": "2026-12-18",
     "dernier_jour": "2026-12-18",
     "titres": 2,
     "sources": 2,
     "concerne": [
-     "Q-EV-01",
-     "Q-EV-03"
+     "Q-EV-03",
+     "Q-EV-44"
     ],
     "stade": null,
     "statut": "fait public non vérifié, en observation",
@@ -9540,22 +9711,6 @@
     "vigilance": "modéré"
    },
    {
-    "fait": "budget-2027-avis-hcfp",
-    "premier_jour": "2026-12-18",
-    "dernier_jour": "2026-12-18",
-    "titres": 1,
-    "sources": 1,
-    "concerne": [
-     "Q-EV-03",
-     "Q-EV-44"
-    ],
-    "stade": null,
-    "statut": "fait public non vérifié, en observation",
-    "type": "fait public",
-    "allegation": false,
-    "vigilance": "modéré"
-   },
-   {
     "fait": "conseil-de-defense-mobilisation-19-decembre",
     "premier_jour": "2026-12-18",
     "dernier_jour": "2026-12-18",
@@ -9581,38 +9736,6 @@
      "Q-EV-40d",
      "Q-EV-40e",
      "Q-EV-40g",
-     "Q-EV-41"
-    ],
-    "stade": null,
-    "statut": "retombé",
-    "type": "fait public",
-    "allegation": false,
-    "vigilance": "modéré"
-   },
-   {
-    "fait": "campagne-candidat-glucksmann-ps",
-    "premier_jour": "2026-12-01",
-    "dernier_jour": "2026-12-17",
-    "titres": 27,
-    "sources": 7,
-    "concerne": [
-     "Q-EV-19",
-     "Q-EV-40f"
-    ],
-    "stade": null,
-    "statut": "retombé",
-    "type": "fait public",
-    "allegation": false,
-    "vigilance": "modéré"
-   },
-   {
-    "fait": "campagne-candidat-horizons-difficultes",
-    "premier_jour": "2026-10-10",
-    "dernier_jour": "2026-12-17",
-    "titres": 11,
-    "sources": 3,
-    "concerne": [
-     "Q-EV-40b",
      "Q-EV-41"
     ],
     "stade": null,
@@ -9790,22 +9913,6 @@
     ],
     "stade": null,
     "statut": "fait établi",
-    "type": "fait public",
-    "allegation": false,
-    "vigilance": "modéré"
-   },
-   {
-    "fait": "calendrier-presidentielle-question",
-    "premier_jour": "2026-10-19",
-    "dernier_jour": "2026-12-16",
-    "titres": 30,
-    "sources": 6,
-    "concerne": [
-     "Q-EV-05",
-     "Q-EV-23"
-    ],
-    "stade": null,
-    "statut": "retombé",
     "type": "fait public",
     "allegation": false,
     "vigilance": "modéré"
@@ -10532,21 +10639,6 @@
     ],
     "stade": null,
     "statut": "fait public non vérifié, en observation",
-    "type": "fait public",
-    "allegation": false,
-    "vigilance": "modéré"
-   },
-   {
-    "fait": "retrait-candidature-gauche-hors-partis",
-    "premier_jour": "2026-11-21",
-    "dernier_jour": "2026-12-04",
-    "titres": 7,
-    "sources": 5,
-    "concerne": [
-     "Q-EV-19"
-    ],
-    "stade": null,
-    "statut": "retombé",
     "type": "fait public",
     "allegation": false,
     "vigilance": "modéré"
@@ -11638,21 +11730,6 @@
     "statut": "retombé",
     "type": "mise en cause",
     "allegation": true,
-    "vigilance": "modéré"
-   },
-   {
-    "fait": "loi-casseurs-payeurs",
-    "premier_jour": "2026-10-12",
-    "dernier_jour": "2026-11-12",
-    "titres": 21,
-    "sources": 6,
-    "concerne": [
-     "Q-EV-48"
-    ],
-    "stade": null,
-    "statut": "retombé",
-    "type": "fait public",
-    "allegation": false,
     "vigilance": "modéré"
    },
    {
@@ -13320,47 +13397,74 @@
    },
    {
     "fait": "societe-divers",
-    "titres": 242,
-    "titres_7_derniers_jours": 20,
+    "titres": 249,
+    "titres_7_derniers_jours": 27,
     "sources_distinctes": 6,
     "premier_jour": "2026-10-15",
-    "dernier_jour": "2026-12-17",
-    "emergence": false
-   },
-   {
-    "fait": "culture-medias-divers",
-    "titres": 88,
-    "titres_7_derniers_jours": 19,
-    "sources_distinctes": 5,
-    "premier_jour": "2026-11-04",
-    "dernier_jour": "2026-12-18",
+    "dernier_jour": "2026-12-21",
     "emergence": false
    },
    {
     "fait": "presidentielle-2027-campagne-candidats",
-    "titres": 68,
-    "titres_7_derniers_jours": 12,
+    "titres": 79,
+    "titres_7_derniers_jours": 23,
     "sources_distinctes": 7,
     "premier_jour": "2026-10-05",
-    "dernier_jour": "2026-12-18",
+    "dernier_jour": "2026-12-21",
+    "emergence": false
+   },
+   {
+    "fait": "culture-medias-divers",
+    "titres": 89,
+    "titres_7_derniers_jours": 20,
+    "sources_distinctes": 5,
+    "premier_jour": "2026-11-04",
+    "dernier_jour": "2026-12-21",
     "emergence": false
    },
    {
     "fait": "international-divers",
-    "titres": 152,
-    "titres_7_derniers_jours": 12,
+    "titres": 157,
+    "titres_7_derniers_jours": 17,
     "sources_distinctes": 7,
     "premier_jour": "2026-10-13",
-    "dernier_jour": "2026-12-18",
+    "dernier_jour": "2026-12-21",
+    "emergence": false
+   },
+   {
+    "fait": "projet-cibles-politiques-interpellation-deux-jeunes",
+    "titres": 16,
+    "titres_7_derniers_jours": 16,
+    "sources_distinctes": 5,
+    "premier_jour": "2026-12-20",
+    "dernier_jour": "2026-12-21",
+    "emergence": false
+   },
+   {
+    "fait": "economie-entreprises-divers",
+    "titres": 149,
+    "titres_7_derniers_jours": 14,
+    "sources_distinctes": 4,
+    "premier_jour": "2026-10-21",
+    "dernier_jour": "2026-12-21",
+    "emergence": false
+   },
+   {
+    "fait": "faits-divers-societe",
+    "titres": 57,
+    "titres_7_derniers_jours": 12,
+    "sources_distinctes": 5,
+    "premier_jour": "2026-11-05",
+    "dernier_jour": "2026-12-20",
     "emergence": false
    },
    {
     "fait": "polemique-presence-rn-hommage",
-    "titres": 11,
-    "titres_7_derniers_jours": 11,
+    "titres": 12,
+    "titres_7_derniers_jours": 12,
     "sources_distinctes": 6,
     "premier_jour": "2026-12-16",
-    "dernier_jour": "2026-12-17",
+    "dernier_jour": "2026-12-18",
     "emergence": false
    },
    {
@@ -13374,74 +13478,47 @@
    },
    {
     "fait": "presse-medias-divers",
-    "titres": 37,
-    "titres_7_derniers_jours": 7,
+    "titres": 40,
+    "titres_7_derniers_jours": 10,
     "sources_distinctes": 5,
     "premier_jour": "2026-10-13",
-    "dernier_jour": "2026-12-17",
+    "dernier_jour": "2026-12-19",
     "emergence": false
    },
    {
-    "fait": "proces-bollore-togo",
-    "titres": 10,
-    "titres_7_derniers_jours": 7,
-    "sources_distinctes": 4,
-    "premier_jour": "2026-12-10",
-    "dernier_jour": "2026-12-18",
-    "emergence": false
-   },
-   {
-    "fait": "decisions-judiciaires-divers",
-    "titres": 34,
-    "titres_7_derniers_jours": 6,
-    "sources_distinctes": 6,
-    "premier_jour": "2026-10-05",
-    "dernier_jour": "2026-12-17",
-    "emergence": false
-   },
-   {
-    "fait": "economie-entreprises-divers",
-    "titres": 141,
-    "titres_7_derniers_jours": 6,
-    "sources_distinctes": 4,
-    "premier_jour": "2026-10-21",
-    "dernier_jour": "2026-12-17",
-    "emergence": false
-   },
-   {
-    "fait": "education-hors-lyceens",
-    "titres": 27,
-    "titres_7_derniers_jours": 5,
-    "sources_distinctes": 6,
-    "premier_jour": "2026-10-08",
-    "dernier_jour": "2026-12-16",
-    "emergence": false
-   },
-   {
-    "fait": "societe-justice-faits-divers",
-    "titres": 63,
-    "titres_7_derniers_jours": 5,
-    "sources_distinctes": 4,
-    "premier_jour": "2026-10-12",
-    "dernier_jour": "2026-12-16",
-    "emergence": false
-   },
-   {
-    "fait": "entreprises-licenciements-restructurations",
-    "titres": 26,
-    "titres_7_derniers_jours": 5,
-    "sources_distinctes": 3,
-    "premier_jour": "2026-10-21",
-    "dernier_jour": "2026-12-18",
-    "emergence": false
-   },
-   {
-    "fait": "faits-divers-societe",
-    "titres": 50,
-    "titres_7_derniers_jours": 5,
+    "fait": "culture-pensee-livre",
+    "titres": 57,
+    "titres_7_derniers_jours": 10,
     "sources_distinctes": 5,
-    "premier_jour": "2026-11-05",
-    "dernier_jour": "2026-12-17",
+    "premier_jour": "2026-10-12",
+    "dernier_jour": "2026-12-20",
+    "emergence": false
+   },
+   {
+    "fait": "commercants-impact-mobilisations",
+    "titres": 18,
+    "titres_7_derniers_jours": 10,
+    "sources_distinctes": 2,
+    "premier_jour": "2026-10-30",
+    "dernier_jour": "2026-12-21",
+    "emergence": false
+   },
+   {
+    "fait": "noel-vie-pratique",
+    "titres": 18,
+    "titres_7_derniers_jours": 10,
+    "sources_distinctes": 3,
+    "premier_jour": "2026-12-08",
+    "dernier_jour": "2026-12-21",
+    "emergence": false
+   },
+   {
+    "fait": "societe-sante",
+    "titres": 53,
+    "titres_7_derniers_jours": 9,
+    "sources_distinctes": 5,
+    "premier_jour": "2026-10-16",
+    "dernier_jour": "2026-12-21",
     "emergence": false
    }
   ],
